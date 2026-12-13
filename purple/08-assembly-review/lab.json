@@ -15,5 +15,9 @@
   "professional_depth": "T0",
   "professional_depth_label": "Exposure: recognition or guided reading",
   "estimated_minutes": 30,
-  "prerequisites": "Read simple x86-64 registers."
+  "prerequisites": "Read simple x86-64 registers.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

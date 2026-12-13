@@ -20,6 +20,14 @@ Read `../../src/SAFETY.md`. The exclusive Compose profile is `blue-00`. From the
 3. Explain impact and limits; do not test unrelated systems or devices.
 4. Propose a mitigation or detection and define how to verify the retest.
 
+## Expert gauntlet — provisional D4/T3 stretch
+
+This optional extension is intentionally harder than the base lab; its local D4/T3 rating is provisional, not a certification equivalence. First reproduce the base result. Then create a benign near-match and one missing, delayed, or contradictory evidence item in a disposable copy or worksheet—never alter source evidence or use real systems.
+
+Build a detection that catches the lab's signal while rejecting a benign near-match. Add one synthetic evidence gap or time conflict, preserve uncertainty, and justify reversible containment with measurable outcomes.
+
+Pass only when a second reviewer can reproduce your evidence, the positive and negative cases meet their stated criteria, and the remediation does not create an unexplained regression. Record assumptions and residual uncertainty.
+
 ## Deliverable
 
 A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

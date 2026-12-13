@@ -29,6 +29,9 @@ if ($lab.team -ne $Team -or $lab.number -ne $Number) {
 Write-Output "Lab: $($lab.title)"
 Write-Output "Lab difficulty: $($lab.difficulty)"
 Write-Output "Demonstrated professional depth: $($lab.professional_depth)"
+if ($lab.expert_extension) {
+    Write-Output "Expert extension: $($lab.expert_extension.rating) (provisional optional stretch)"
+}
 Write-Output "Suggested certification path: $($lab.certification_track)"
 if ($lab.certification_focus) {
     Write-Output "Suggested lab focus: $($lab.certification_focus)"

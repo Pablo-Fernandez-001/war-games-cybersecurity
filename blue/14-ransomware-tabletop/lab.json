@@ -17,5 +17,9 @@
   "professional_depth": "T3",
   "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
   "estimated_minutes": 180,
-  "prerequisites": "Read synthetic JSONL, reason about endpoint telemetry gaps, and know incident containment and recovery fundamentals."
+  "prerequisites": "Read synthetic JSONL, reason about endpoint telemetry gaps, and know incident containment and recovery fundamentals.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

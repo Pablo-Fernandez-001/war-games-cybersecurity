@@ -440,6 +440,149 @@ SERVICES_BY_PROFILE = {
 }
 
 
+BASE_SOLUTION_STEPS = {
+    "red": [
+        ("Start Red 00 and request only `http://127.0.0.1:8080/`.", "Record the status, content type, and the exact loopback target.", "Conclude only what the response proves; do not enumerate other routes."),
+        ("Request only `/` and `/health` on the local target.", "Record method, status, and content type for each known route.", "Compare both responses with the guide and stop without guessing additional paths."),
+        ("Request `/public-config` on the local practice service.", "Identify the disclosed debug setting and `DEMO-NOT-A-SECRET` marker.", "Report synthetic configuration exposure, not a real credential or proven compromise."),
+        ("Open `src/labs/synthetic/network/flows.csv` without generating traffic.", "Group rows by source and order them by timestamp.", "Describe the observed pattern and state why metadata cannot identify an actor."),
+        ("Read `src/labs/synthetic/incident/timeline.jsonl` and sort events by time.", "Separate direct observations from decisions and hypotheses.", "Report the fictional timeline with no actor attribution or external validation."),
+        ("Start Red 05 and inspect only the documented local web response headers.", "Record each present and absent security header.", "Recommend the smallest header change and specify a local retest."),
+        ("List the fictional system's assets and trust boundaries.", "For each top risk, write condition, impact, and an existing or proposed control.", "Prioritize by impact and likelihood; do not turn the model into an attack chain."),
+        ("Review the fictional authentication, MFA, session, and recovery requirements.", "Compare each requirement with phishing-resistant MFA, expiry, and auditable recovery.", "List policy gaps and a verification criterion without testing real accounts."),
+        ("Inspect the supplied form-validation pseudocode.", "Check type, length, allowed values, and error handling for every input.", "Recommend server-side allowlisting and a negative test for each invalid category."),
+        ("Read the fictional API contract operation by operation.", "For each method, identify caller, authorization rule, and minimum response fields.", "Mark missing object-level authorization and specify an owner/other-user/anonymous test matrix."),
+        ("Read `compose.yaml` and sketch service-to-network membership.", "Mark host-published loopback ports, internal networks, and networkless services.", "Identify the gateway as the only multi-homed DMZ component and list any unnecessary exposure."),
+        ("Open `src/labs/synthetic/dns/queries.csv` and group rows by client and queried name.", "Compare repetition and timing; keep reserved example domains offline.", "Write one observation and one alternative explanation without making DNS queries."),
+        ("Read `src/labs/synthetic/bluetooth/advertisements.jsonl`.", "Compare synthetic UUID, RSSI, and labels across rows.", "Explain why RSSI does not establish location or identity; do not access a radio."),
+        ("Read `src/labs/synthetic/decoding/message.txt` and identify its encoding.", "Decode the sample locally with a standard Base64 decoder.", "Compare decoded text with source and explain why encoding gives no confidentiality."),
+        ("Read `src/labs/synthetic/reverse/sum_x86_64.s` as text.", "Annotate argument registers, arithmetic instruction, and return register.", "State the function's behavior and analysis limits; do not compile or execute it."),
+        ("Create a table for the fictional cloud roles, resources, and required actions.", "Mark tenant-wide or write permissions that exceed the stated business need.", "Recommend least privilege, approval, and audit evidence without calling a cloud API."),
+        ("Inspect every service in `compose.yaml` for ports, user, mounts, capabilities, networks, and limits.", "Compare each setting with `src/SAFETY.md` and the lab's required behavior.", "Record only concrete configuration gaps and a specific safe retest."),
+        ("Read `src/labs/synthetic/data/records.jsonl` and keep the `SYNTHETIC` labels.", "Classify each field as necessary, sensitive-looking, or redundant.", "Propose minimization, retention, and redaction without exporting values."),
+        ("Use the local observation from the guide as the single finding.", "Write scope, evidence, impact, severity rationale, remediation, and retest.", "Remove unsupported attribution and verify another analyst can reproduce the finding."),
+        ("Run Red 19 at D1, then D2, D3, and D4; note each new evidence complication.", "Compare baseline with `--isolate WS-01 --protect-backup` and count virtual impacts.", "Map only fictional trust edges and submit a scoped test plan; no payloads or real hosts."),
+        ("Run `python src/labs/api-lab/check_matrix.py` against Red 20.", "Compare owner, cross-owner, and anonymous statuses with the expected matrix.", "Record the cross-owner 200 as the single practice finding and verify the hardened reference denies it."),
+        ("Run the fixed Red 20 matrix and write a handoff containing scope, statuses, and event IDs.", "Give Blue the observation and ask Purple to retest the reference matrix.", "Close only when owner access remains allowed and cross-owner access is denied."),
+        ("Read `scope.json`, web/API events, and `flows.csv` in the shared evidence folder.", "Compare versions, timestamps, run IDs, and trace IDs before joining records.", "Report the practice cross-owner 200, reference 403, and unresolved correlations separately."),
+        ("Start Red 23 and run `python src/labs/cert-prep/verify_controls.py --practice`.", "Compare returned web/API outcomes with the acceptance criteria.", "Save fixed-scope evidence and report mismatches without expanding requests."),
+        ("Run `python src/labs/cert-prep/verify_controls.py --full` from Red 24.", "Correlate only records sharing both run and trace identifiers.", "Write the finding, hand it to Blue 24, and require Purple 24's independent positive/negative retest."),
+        ("Start `red-25` and run the DMZ matrix in practice mode.", "Draw gateway and API network membership from Compose.", "Report the cross-owner case and confirm the API has no published host port."),
+        ("Read `branching_demo_x86_64.s` without compiling it.", "Trace input, comparisons, branch destinations, and return values.", "Explain each input class and state that source review does not prove a larger program's behavior."),
+        ("Read `kubernetes-audit.jsonl` and group events by cluster, namespace, and principal.", "Rank broad RBAC, token mounting, workload security, image provenance, and network-policy gaps.", "Recommend least privilege and verification criteria; do not contact a cluster."),
+        ("Group `cloud-identity-events.jsonl` by principal, tenant, time, and ticket.", "Compare the permission before and after each change and locate missing approval evidence.", "Report the unapproved tenant-wide change as a control gap, not proof of misuse."),
+        ("Start Red 29 and run the fixed full DMZ matrix.", "Join gateway/API logs only by trace ID and diagram the two internal zones.", "Report practice/reference differences, hand off to Blue/Purple, and close after independent retest."),
+    ],
+    "blue": [
+        ("Run the Blue 00 analyzer on `src/labs/blue/data/events.jsonl`.", "Check event counts, simulated sensitive-read alerts, and `SYNTHETIC` labels.", "Escalate only the simulated read for context; do not claim a real breach."),
+        ("Run the Blue 01 analyzer and separate health checks from the config-read event.", "Compare event names, counts, and synthetic source fields.", "Triage the read as suspicious but unconfirmed, then state what evidence is missing."),
+        ("Start Blue 02 and inspect the hardened response at `127.0.0.1:8081`.", "Verify CSP, nosniff, and framing headers against the guide.", "Record each control and any gap; do not run a scanner or probe unknown routes."),
+        ("Read the supplied JSONL records one line at a time.", "Check JSON validity and required event fields; count malformed or incomplete rows.", "Preserve the original and report data-quality failures separately from security alerts."),
+        ("Read the synthetic incident timeline and order events by timestamp.", "Label observations, decisions, and unknowns in separate columns.", "Create a concise escalation timeline without actor attribution."),
+        ("Open the synthetic flow CSV and group by client and timestamp.", "Calculate the interval and count for the unknown-route sequence.", "Flag the burst for review, then list benign causes and evidence needed to decide."),
+        ("Read the synthetic BLE advertisement records offline.", "Compare UUID, RSSI, and labels without inferring identity or location.", "Document privacy limits and confirm no radio capture is part of the exercise."),
+        ("Write a detection condition from the synthetic event fields.", "Add a time window and a health-check exclusion; test one signal and one benign case.", "Explain severity, false-positive tradeoff, and which missing field weakens confidence."),
+        ("Review the incident timeline and preserve the original event order.", "Identify evidence sources, notification points, and the next reversible action.", "Record what is known and unknown; do not delete, quarantine, or attribute real systems."),
+        ("Read the synthetic records dataset and classify every field.", "Mark fields that are unnecessary or could expose identity if real.", "Propose redaction, minimum retention, and a context-preserving report format."),
+        ("Inspect Compose service user, ports, mounts, networks, capabilities, and resource limits.", "Compare practice and hardened profiles and identify the intended difference.", "Recommend a measurable retest and confirm no privileged mode or Docker socket."),
+        ("Build a timeline from the fictional authentication/MFA events.", "Group by user, result, time, and device context; identify missing fields.", "Recommend verification steps without collecting or testing credentials."),
+        ("Rank the fictional findings by exposure, impact, exploitability evidence, and mitigation.", "Separate known facts from missing asset/owner data.", "Set an owner and review date; do not use a severity score as the sole decision."),
+        ("Create an asset/event/control/evidence table for the invented service.", "Map one preventive control, one alert, and one response action to each risk.", "Mark control gaps and limitations without drafting operational malware steps."),
+        ("Replay Blue 14 at D1–D4 and preserve event IDs in arrival order.", "Compare the four baseline virtual impacts with `--isolate WS-01 --protect-backup`.", "Treat E003 as benign, E006 as a telemetry gap, E009 as delayed, and absent E012 as uncertainty."),
+        ("Read the sample assembly as source only.", "Trace arguments, comparisons, and return values.", "State what is and is not inferable; do not execute or convert the sample."),
+        ("Run the detection against the original synthetic events.", "Add the documented benign control and compare alert counts before and after.", "Keep the signal, suppress the health-check, and record any false-negative risk."),
+        ("Ask Red for the exact observation and scope before validating it.", "Run the same positive and negative test against the documented practice/reference pair.", "Confirm the control changes the expected result without disabling legitimate behavior."),
+        ("Read the fictional incident timeline and list each evidence source.", "Write a timeline, confidence level, containment decision, and notification.", "Choose reversible actions and identify what evidence must be preserved before closure."),
+        ("Run Blue 19 as a tabletop using only its fictional timeline and synthetic evidence.", "Write the triage decision, escalation message, reversible response, and evidence-preservation actions.", "Assign an owner and follow-up improvement; distinguish confirmed facts from unresolved hypotheses."),
+        ("Complete `blue/20-noisy-telemetry-parser/starter.py` and run its unit tests.", "Normalize timestamps, validate schema, preserve first unique event IDs, and count malformed/duplicate rows.", "Compare output with `data/events.jsonl` and explain discarded records rather than silently dropping them."),
+        ("Read the synthetic ticket and the four API matrix events.", "Verify the observed cross-owner status, scope, fictional owner, and stop condition.", "Write a handoff to Purple with expected denial and owner-access retest criteria."),
+        ("Read the evidence package's scope, API/web events, and flow data.", "Normalize times and compare version/run/trace identifiers before correlation.", "Build a confidence-rated timeline; state which records cannot be joined."),
+        ("Complete `blue/23-multi-source-correlation/starter.py` and run its tests.", "Deduplicate per source and correlate only matching run and trace IDs.", "Run the shared evidence case and retain malformed, invalid, unmatched, and delayed-event statistics."),
+        ("Run the Blue 23 parser on the shared package and Red 24's fixed verifier.", "Correlate only matching identifiers; draft reversible containment and a ticket.", "Hand Purple explicit positive/negative retest criteria and residual risk."),
+        ("Start Blue 25, run the full fixed matrix, and inspect Compose logs.", "Join gateway/API events by trace ID; compare practice and hardened statuses.", "Report the cross-owner practice event, preserve owner success, and keep backend APIs private."),
+        ("Read Kubernetes audit events and sort by time, principal, and namespace.", "Prioritize wildcard cluster permissions, token settings, image provenance, and missing policy.", "Separate posture gaps from evidence of exploitation and list missing logs."),
+        ("Group cloud identity events by principal, time, tenant, and ticket.", "Compare effective permissions and locate the unapproved privilege change.", "Write an alert hypothesis and benign alternative without asserting compromise."),
+        ("Read the synthetic AI-service event file in chronological order.", "Identify authorization denial, redaction, and the event requiring human review.", "Escalate the ambiguous event with minimal metadata; do not test bypasses."),
+        ("Start Blue 29 and run the full fixed matrix.", "Correlate practice/reference logs by trace ID and preserve event IDs.", "Create a ticket with containment decision, corrective control, independent retest, and residual risk."),
+    ],
+    "purple": [
+        ("Start Purple 00 and compare `/public-config` on practice and hardened local services.", "Confirm the practice disclosure is synthetic and the reference returns the controlled result.", "Retest allowed health behavior and document the expected 200-to-404 change."),
+        ("Agree on one observable acceptance criterion before testing.", "Run it against the documented target and record status/evidence.", "Repeat it after remediation and ensure no route outside loopback is contacted."),
+        ("Compare practice and hardened responses for each required header.", "Record present, missing, and intentionally restrictive values.", "Define a regression test that fails if the fix is removed or breaks the documented page."),
+        ("Run the analyzer and preserve the synthetic event output.", "Compare Red's observation with Blue's alert and source event.", "Confirm the alert is reproducible and benign events remain distinguishable."),
+        ("Combine the fictional timeline with Red's finding and Blue's triage.", "Assign owner, decision, stop condition, and independent retest.", "Close only when all claims link to synthetic evidence and a verified control."),
+        ("Test the flow-based hypothesis against the suspicious and benign sample rows.", "Record the rule's positive and negative outcomes.", "Revise the threshold if the benign sequence alerts; keep the conclusion at review, not confirmed attack."),
+        ("Compare Red and Blue interpretations of UUID/RSSI records.", "Check whether either report infers identity or location without evidence.", "Approve only privacy-safe conclusions and preserve the synthetic boundary."),
+        ("Decode the provided sample locally and compare before/after text.", "Ask Red to state the confidentiality claim and Blue to verify the representation.", "Record that reversible encoding is not encryption and verify no data was uploaded."),
+        ("Compare Red's and Blue's static register/branch annotations.", "Resolve disagreement by tracing the source instructions in order.", "Approve a conclusion limited to the function and record that it was not executed."),
+        ("Review the synthetic data fields and each team's proposed report.", "Remove unnecessary values while retaining event IDs and decision context.", "Verify the revised report contains no secrets or personal data."),
+        ("Draw the Compose network graph from service declarations.", "Check published ports, internal networks, and multi-homed components.", "Approve only the documented gateway path and note Docker is not a VM boundary."),
+        ("Compare the fictional MFA policy with Blue's alert criteria.", "Run one allowed and one denied scenario on paper.", "Require audit evidence and recovery safeguards without creating or using accounts."),
+        ("Run Purple 12 D1–D4 baseline and controlled replays.", "Verify only virtual actions touching isolated assets/backup are blocked.", "Record evidence gaps and require a separate authorized real-backup test before claiming recovery."),
+        ("Map each fictional cloud role to minimum resources and actions.", "Match each preventive control to an auditable event and owner.", "Validate the design on paper; make no provider calls and document residual risk."),
+        ("Start Purple 14 and compare hardened headers with the stated policy.", "Check that intended content remains usable while unsafe policy gaps stay closed.", "Run positive/negative acceptance tests and record any compatibility exception."),
+        ("List required event types and their available synthetic sources.", "Mark uncovered controls, missing fields, and alternate evidence sources.", "Approve coverage only when each claim has an owner and measurable retest."),
+        ("Compare candidate findings using impact, likelihood, exposure, and evidence quality.", "Record disagreements and the uncertainty that changes priority.", "Choose a documented owner/date and define what evidence would change severity."),
+        ("Assign fictional Red, Blue, and Purple responsibilities from the timeline.", "Verify handoff fields, escalation point, preservation, and stop criteria.", "Run a tabletop retest and record unresolved decisions; change no real systems."),
+        ("Run each positive and negative regression case before the proposed fix.", "Apply the proposed control in the documented local/synthetic context.", "Repeat all cases and confirm the intended behavior changed without breaking allowed use."),
+        ("Combine Red's bounded assessment with Blue's evidence timeline.", "Check that each finding maps to a control and an independent retest.", "Close only with owner, evidence, residual risk, and an agreed stop condition."),
+        ("Run the fixed API matrix and compare practice with reference.", "Verify owner read remains allowed while cross-owner and anonymous decisions are denied.", "Check that logs expose no tokens and hand off reproducible evidence."),
+        ("Follow the Purple 21 runbook from Red's observed result to Blue's alert.", "Run owner, cross-owner, and anonymous cases against the reference.", "Close the ticket only when owner behavior is preserved and the unsafe case is denied."),
+        ("Read the scope, event, and flow package without merging uncertain records.", "Classify facts, hypotheses, contradictions, and missing evidence separately.", "Have an independent reviewer confirm the confidence level before deciding remediation."),
+        ("Start Purple 23 and run the fixed multi-point test suite.", "Verify each control before and after remediation with one positive and one negative case.", "Record a non-regression result and preserve traceable synthetic evidence."),
+        ("Run the full cert-prep verifier and complete the Red/Blue/Purple handoff.", "Correlate only matching run/trace IDs and verify the API/web reference controls.", "Require an independent retest, a residual-risk statement, and a closure owner."),
+        ("Start Purple 25 and run the full DMZ matrix.", "Verify owner success and cross-owner/anonymous denial on the hardened reference.", "Confirm backend APIs remain unpublished and repeat the matrix as an independent retest."),
+        ("Review each synthetic Kubernetes finding and propose a corrected setting.", "Write positive/negative acceptance tests for RBAC, tokens, workload context, provenance, and network policy.", "Approve the fix plan only when each test maps to evidence; do not deploy a cluster."),
+        ("Compare the synthetic IAM change with approval and least-privilege requirements.", "Have Blue verify the alert and Red check the policy boundary on paper.", "Retest the approval path and record who owns residual risk; call no provider."),
+        ("Test synthetic retrieval, tool authorization, redaction, and human-review cases.", "Compare allow/deny decisions with Blue's evidence and privacy requirements.", "Approve only when allowed cases work, denied cases remain blocked, and logs minimize data."),
+        ("Start Purple 29, run the full matrix, and correlate only matching trace IDs.", "Check network zones, service exposure, detection, and remediation evidence.", "Require an independent positive/negative retest and close with residual-risk ownership."),
+    ],
+}
+
+
+EXPERT_CHALLENGES = {
+    "red": (
+        "Defend the finding against the strongest plausible benign explanation. "
+        "State what evidence would falsify it, choose the least-impact authorized "
+        "control test, and define positive and negative retests without creating "
+        "payloads or expanding scope."
+    ),
+    "blue": (
+        "Build a detection that catches the lab's signal while rejecting a benign "
+        "near-match. Add one synthetic evidence gap or time conflict, preserve "
+        "uncertainty, and justify reversible containment with measurable outcomes."
+    ),
+    "purple": (
+        "Run a blind control validation with one legitimate positive, one denied "
+        "negative, and one benign near-match. Require an independent retest, "
+        "regression check, evidence trail, and explicit residual-risk decision."
+    ),
+}
+
+EXPERT_SOLUTION_STEPS = {
+    "red": (
+        "Separate the observed fact from the vulnerability claim; write the "
+        "strongest benign alternative and the exact evidence that would rule it "
+        "out. Keep the validation within the selected profile or provided artifact. "
+        "Recommend the smallest root-cause fix, then repeat one permitted positive "
+        "and one negative test."
+    ),
+    "blue": (
+        "Correlate only the lab's documented identifiers and timestamps. Record "
+        "missing, late, and contradictory evidence as uncertainty rather than "
+        "proof. Make the detection fire on the expected synthetic signal but not "
+        "the benign control; choose reversible containment and state its scope."
+    ),
+    "purple": (
+        "Give another role the acceptance criteria without revealing the expected "
+        "answer. Verify that the legitimate case still succeeds, the unsafe case "
+        "is blocked, and the benign near-match does not create an unjustified "
+        "alert. Repeat after remediation and document regression results and "
+        "residual risk."
+    ),
+}
+
+
 def build_guide(team, number, title, objective, exercise, artifact, profile):
     index = int(number)
     minutes = ESTIMATED_MINUTES[team][index]
@@ -523,6 +666,14 @@ Read `../../src/SAFETY.md`. {profile_text}{artifact_text}{antivirus_notice}
 2. {exercise}
 3. Explain impact and limits; do not test unrelated systems or devices.
 4. Propose a mitigation or detection and define how to verify the retest.
+
+## Expert gauntlet — provisional D4/T3 stretch
+
+This optional extension is intentionally harder than the base lab; its local D4/T3 rating is provisional, not a certification equivalence. First reproduce the base result. Then create a benign near-match and one missing, delayed, or contradictory evidence item in a disposable copy or worksheet—never alter source evidence or use real systems.
+
+{EXPERT_CHALLENGES[team]}
+
+Pass only when a second reviewer can reproduce your evidence, the positive and negative cases meet their stated criteria, and the remediation does not create an unexplained regression. Record assumptions and residual uncertainty.
 
 ## Deliverable
 
@@ -815,6 +966,58 @@ A strong response respects scope, distinguishes facts from hypotheses, proposes 
 """
 
 
+def build_expert_solution(team, exercise, expected, artifact, profile):
+    if profile:
+        scope = f"the selected Compose profile `{profile}`"
+    elif artifact:
+        scope = f"the supplied artifact `{artifact}`"
+    else:
+        scope = "the exact local or tabletop scope stated in the guide"
+    return f"""## Step-by-step expert gauntlet solution
+
+1. **Lock scope.** Use only {scope}. Record the allowed target or artifact, the permitted actions, and a stop condition. Do not add a host, account, device, or external service.
+2. **Reproduce the base case.** Complete this lab's exercise: {exercise}
+3. **Write the baseline result.** Compare observations to this acceptance statement: {expected} Keep event IDs, outputs, and assumptions; label synthetic evidence.
+4. **Create a stress variant safely.** In a disposable copy or worksheet, add one benign near-match and one missing, delayed, or contradictory evidence item. Preserve the original and do not introduce real data or active payloads.
+5. **Apply the {team.title()} analysis.** {EXPERT_SOLUTION_STEPS[team]}
+6. **Retest both sides.** Re-run the positive case, the negative case, and the benign near-match against the documented scope. Confirm the expected control outcome, no unexplained regression, and that another reviewer can reproduce the result.
+7. **Close with evidence.** Report the decision, control owner, remediation, test results, limitations, and residual uncertainty. Do not claim real-world impact from synthetic or tabletop evidence.
+"""
+
+
+def build_base_solution(team, number, expected, artifact, profile):
+    if profile:
+        scope = f"the Compose profile `{profile}`"
+    elif artifact:
+        scope = f"the supplied artifact `{artifact}`"
+    else:
+        scope = "the local/tabletop scope stated in the guide"
+    closure = {
+        "red": (
+            "Write the finding with reproducible evidence, a benign alternative, "
+            "the minimum root-cause fix, and a positive/negative retest."
+        ),
+        "blue": (
+            "Preserve source IDs and uncertainty, state confidence and reversible "
+            "containment, then identify the evidence needed for closure."
+        ),
+        "purple": (
+            "Record the control owner, expected allowed/denied outcomes, independent "
+            "retest, regression result, and residual risk."
+        ),
+    }[team]
+    steps = BASE_SOLUTION_STEPS[team][int(number)]
+    return f"""## Step-by-step solution to the base lab
+
+1. **Set scope.** Use only {scope}; read the guide's stated stop condition.
+2. **Perform the first task.** {steps[0]}
+3. **Analyze the evidence.** {steps[1]}
+4. **Reach the lab-specific conclusion.** {steps[2]}
+5. **Check the expected result.** {expected} If your evidence differs, report the discrepancy; do not make it fit the expected answer.
+6. **Finish as {team.title()}.** {closure}
+"""
+
+
 def build_team_index(team, entries):
     rows = []
     for number, (folder, title, objective, _exercise, _expected, _artifact, profile) in enumerate(entries):
@@ -825,6 +1028,8 @@ def build_team_index(team, entries):
         rows.append(f"| {number:02d} | [{title}]({folder}/GUIDE.md) | {difficulty} | {depth} | {minutes} min | {mode} |")
 
     new_labs_note = (
+        "Every lab also includes an optional, provisional D4/T3 expert gauntlet with a "
+        "step-by-step solution in `surrender/SOLUTION.md`. "
         "Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), "
         "verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 "
         "remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, "
@@ -864,6 +1069,8 @@ def main():
     for team, entries in LABS.items():
         if len(entries) != 30:
             raise ValueError(f"{team} must have exactly 30 labs")
+        if len(BASE_SOLUTION_STEPS[team]) != len(entries):
+            raise ValueError(f"BASE_SOLUTION_STEPS[{team}] must have {len(entries)} entries")
         for catalog_name, catalog in (
             ("ESTIMATED_MINUTES", ESTIMATED_MINUTES),
             ("DIFFICULTY", DIFFICULTY),
@@ -896,6 +1103,15 @@ def main():
                 solution_text = build_solution(
                     team, number, title, objective, exercise, expected, artifact
                 )
+                solution_text = (
+                    solution_text.rstrip()
+                    + "\n\n"
+                    + build_base_solution(
+                        team, number, expected, artifact, profile
+                    )
+                    + "\n"
+                    + build_expert_solution(team, exercise, expected, artifact, profile)
+                )
                 solution_path.write_text(
                     solution_text,
                     encoding="utf-8",
@@ -919,6 +1135,10 @@ def main():
                 "professional_depth_label": DEPTH_LABELS[PROFESSIONAL_DEPTH[team][expected_number]],
                 "estimated_minutes": ESTIMATED_MINUTES[team][expected_number],
                 "prerequisites": PREREQUISITES_EN[team][expected_number],
+                "expert_extension": {
+                    "rating": "D4/T3",
+                    "status": "Provisional optional stretch; not a certification equivalence",
+                },
             }
             (lab_dir / "lab.json").write_text(
                 json.dumps(metadata, ensure_ascii=False, indent=2) + "\n",

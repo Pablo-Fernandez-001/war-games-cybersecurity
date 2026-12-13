@@ -17,5 +17,9 @@
   "professional_depth": "T0",
   "professional_depth_label": "Exposure: recognition or guided reading",
   "estimated_minutes": 20,
-  "prerequisites": "Know the general purpose of HTTP headers."
+  "prerequisites": "Know the general purpose of HTTP headers.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

@@ -15,5 +15,9 @@
   "professional_depth": "T2",
   "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
   "estimated_minutes": 150,
-  "prerequisites": "Basic Python, JSON, timestamps, and unit tests."
+  "prerequisites": "Basic Python, JSON, timestamps, and unit tests.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

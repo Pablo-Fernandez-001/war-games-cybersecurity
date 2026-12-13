@@ -15,5 +15,9 @@
   "professional_depth": "T0",
   "professional_depth_label": "Exposure: recognition or guided reading",
   "estimated_minutes": 15,
-  "prerequisites": "None; knowing Base64 is reversible encoding is helpful."
+  "prerequisites": "None; knowing Base64 is reversible encoding is helpful.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

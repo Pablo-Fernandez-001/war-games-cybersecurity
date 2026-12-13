@@ -1,3 +1,22 @@
 # Surrender — R26: Original static-analysis CTF
 
 Read `branching_demo_x86_64.s` as source; do not compile or execute it. `%rdi` is the argument; `test` followed by `jl` and `je` separates negative, zero, and positive values. `%eax` returns `-1`, `0`, or `1`, respectively. There are no system calls or memory accesses. Report this interpretation and its limit: reading one function does not establish a larger program's behavior.
+
+## Step-by-step solution to the base lab
+
+1. **Set scope.** Use only the supplied artifact `../../src/labs/synthetic/reverse/branching_demo_x86_64.s`; read the guide's stated stop condition.
+2. **Perform the first task.** Read `branching_demo_x86_64.s` without compiling it.
+3. **Analyze the evidence.** Trace input, comparisons, branch destinations, and return values.
+4. **Reach the lab-specific conclusion.** Explain each input class and state that source review does not prove a larger program's behavior.
+5. **Check the expected result.** The example classifies values and returns constants; it contains no payload, exploit, or system behavior. If your evidence differs, report the discrepancy; do not make it fit the expected answer.
+6. **Finish as Red.** Write the finding with reproducible evidence, a benign alternative, the minimum root-cause fix, and a positive/negative retest.
+
+## Step-by-step expert gauntlet solution
+
+1. **Lock scope.** Use only the supplied artifact `../../src/labs/synthetic/reverse/branching_demo_x86_64.s`. Record the allowed target or artifact, the permitted actions, and a stop condition. Do not add a host, account, device, or external service.
+2. **Reproduce the base case.** Complete this lab's exercise: Read `branching_demo_x86_64.s` without compiling or executing; identify inputs, branches, returns, and trust limits.
+3. **Write the baseline result.** Compare observations to this acceptance statement: The example classifies values and returns constants; it contains no payload, exploit, or system behavior. Keep event IDs, outputs, and assumptions; label synthetic evidence.
+4. **Create a stress variant safely.** In a disposable copy or worksheet, add one benign near-match and one missing, delayed, or contradictory evidence item. Preserve the original and do not introduce real data or active payloads.
+5. **Apply the Red analysis.** Separate the observed fact from the vulnerability claim; write the strongest benign alternative and the exact evidence that would rule it out. Keep the validation within the selected profile or provided artifact. Recommend the smallest root-cause fix, then repeat one permitted positive and one negative test.
+6. **Retest both sides.** Re-run the positive case, the negative case, and the benign near-match against the documented scope. Confirm the expected control outcome, no unexplained regression, and that another reviewer can reproduce the result.
+7. **Close with evidence.** Report the decision, control owner, remediation, test results, limitations, and residual uncertainty. Do not claim real-world impact from synthetic or tabletop evidence.

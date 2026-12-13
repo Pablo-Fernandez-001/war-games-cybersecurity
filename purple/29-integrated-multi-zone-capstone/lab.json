@@ -20,5 +20,9 @@
   "professional_depth": "T3",
   "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
   "estimated_minutes": 240,
-  "prerequisites": "Complete Red/Blue/Purple 25–28 with handoff, remediation, and retest."
+  "prerequisites": "Complete Red/Blue/Purple 25–28 with handoff, remediation, and retest.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

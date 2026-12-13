@@ -18,5 +18,9 @@
   "professional_depth": "T2",
   "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
   "estimated_minutes": 120,
-  "prerequisites": "Know HTTP, internal Docker networks, and local DMZ boundaries."
+  "prerequisites": "Know HTTP, internal Docker networks, and local DMZ boundaries.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

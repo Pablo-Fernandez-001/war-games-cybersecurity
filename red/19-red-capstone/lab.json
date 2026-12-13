@@ -17,5 +17,9 @@
   "professional_depth": "T3",
   "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
   "estimated_minutes": 180,
-  "prerequisites": "Read the safety rules and D/T rubric; distinguish virtual events from real system evidence."
+  "prerequisites": "Read the safety rules and D/T rubric; distinguish virtual events from real system evidence.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

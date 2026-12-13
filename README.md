@@ -9,7 +9,7 @@ An original, self-contained cybersecurity learning range for practicing from thr
 ## What is included
 
 - **90 original labs:** 30 per team, numbered `00–29`, from guided fundamentals to multi-component capstones.
-- **A guide, metadata, and spoiler solution for every lab:** `GUIDE.md`, `lab.json`, and `surrender/SOLUTION.md`.
+- **A guide, metadata, and spoiler solution for every lab:** `GUIDE.md`, `lab.json`, and `surrender/SOLUTION.md`; every guide includes an optional provisional D4/T3 expert gauntlet with a step-by-step walkthrough.
 - **One-lab-at-a-time launcher:** it shows each lab's difficulty, demonstrated depth, prerequisites, and certification focus before starting its Compose profile.
 - **Docker and offline exercises:** a D1–D4 synthetic behavior simulator supports Red/Blue/Purple containment and recovery practice; it has no malware or real host/network effects. Analysis/tabletop labs need no containers; local web/API and segmented-network labs run in isolated Compose profiles.
 - **A multi-zone DMZ range:** loopback-only gateways, private APIs, separate internal Docker networks, and one fixed synthetic authorization flaw with a hardened reference.
@@ -34,7 +34,7 @@ red/25-multi-zone-dmz-assessment/surrender/SOLUTION.md  # spoiler
 
 ### Difficulty and depth
 
-**D1–D4** describe task complexity; **T0–T3** describe the depth of work the lab demonstrates. These are local rubrics, not official levels or conversions to NICE, SFIA, CREST, OffSec, or GIAC. New ratings remain provisional until Docker runtime validation and student piloting. See [`src/RUBRIC.md`](src/RUBRIC.md).
+**D1–D4** describe task complexity; **T0–T3** describe the depth of work the lab demonstrates. Every lab also includes an optional D4/T3 expert gauntlet; that extension is provisional and requires student piloting. These are local rubrics, not official levels or conversions to NICE, SFIA, CREST, OffSec, or GIAC. See [`src/RUBRIC.md`](src/RUBRIC.md).
 
 ## Requirements
 

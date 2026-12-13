@@ -23,6 +23,14 @@ Read `../../src/SAFETY.md`. The exclusive Compose profile is `red-19`. From the 
 3. Explain impact and limits; do not test unrelated systems or devices.
 4. Propose a mitigation or detection and define how to verify the retest.
 
+## Expert gauntlet — provisional D4/T3 stretch
+
+This optional extension is intentionally harder than the base lab; its local D4/T3 rating is provisional, not a certification equivalence. First reproduce the base result. Then create a benign near-match and one missing, delayed, or contradictory evidence item in a disposable copy or worksheet—never alter source evidence or use real systems.
+
+Defend the finding against the strongest plausible benign explanation. State what evidence would falsify it, choose the least-impact authorized control test, and define positive and negative retests without creating payloads or expanding scope.
+
+Pass only when a second reviewer can reproduce your evidence, the positive and negative cases meet their stated criteria, and the remediation does not create an unexplained regression. Record assumptions and residual uncertainty.
+
 ## Deliverable
 
 A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

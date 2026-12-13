@@ -15,5 +15,9 @@
   "professional_depth": "T1",
   "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
   "estimated_minutes": 75,
-  "prerequisites": "Understand authorization, privacy, and AI telemetry."
+  "prerequisites": "Understand authorization, privacy, and AI telemetry.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

@@ -15,5 +15,9 @@
   "professional_depth": "T1",
   "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
   "estimated_minutes": 120,
-  "prerequisites": "Read JSONL/CSV, normalize times, and reason about scope and versions."
+  "prerequisites": "Read JSONL/CSV, normalize times, and reason about scope and versions.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

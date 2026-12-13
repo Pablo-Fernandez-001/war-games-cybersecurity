@@ -17,5 +17,9 @@
   "professional_depth": "T0",
   "professional_depth_label": "Exposure: recognition or guided reading",
   "estimated_minutes": 20,
-  "prerequisites": "Read JSONL events and distinguish event types."
+  "prerequisites": "Read JSONL events and distinguish event types.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }

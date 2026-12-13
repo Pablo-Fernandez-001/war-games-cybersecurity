@@ -17,5 +17,9 @@
   "professional_depth": "T1",
   "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
   "estimated_minutes": 25,
-  "prerequisites": "Understand JSON and required event fields."
+  "prerequisites": "Understand JSON and required event fields.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
 }
