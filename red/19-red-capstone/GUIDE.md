@@ -1,22 +1,25 @@
-# 19 — Red capstone: safe assessment
+# 19 — Red behavior simulation: scope and controls
 
 **Team:** Authorized Red Team.<br>
-**Lab difficulty:** D2 — Applied: bounded evidence and limited alternatives.<br>
-**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Lab difficulty:** D4 — Advanced: multiple components, ambiguous evidence, and consequential decisions.<br>
+**Demonstrated professional depth:** T3 — Integrated: evidence across systems/roles, handoff, remediation, and independent retest.<br>
 **Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICATIONS.md`; this is not an official equivalence.<br>
+**Suggested lab focus:** Advanced Red methodology: scope a safe behavior simulation, map trust boundaries, and produce a controlled test plan.<br>
 
-**Estimated time:** 60 min (estimate; not yet measured with cohorts).<br>
-**Prerequisites:** Complete scope, evidence, and reporting fundamentals.<br>
-**Objective:** Combine scope, observation, and communication in a simulation.
+**Estimated time:** 180 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Read the safety rules and D/T rubric; distinguish virtual events from real system evidence.<br>
+**Objective:** Assess a fixed fictional campaign and validate boundaries without executing malware.
 
 ## Preparation
 
-Read `../../src/SAFETY.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/labs/synthetic/incident/timeline.jsonl`.
+Read `../../src/SAFETY.md`. The exclusive Compose profile is `red-19`. From the repository root, run `src\scripts\start-lab.ps1 -Team red -Number 19`. The launcher stops other services in this project before starting this lab. This one-shot container replays fixed fictional events entirely in memory; it has no network or host-file access and executes no malware. Rerun a stage with `docker compose --profile red-19 run --rm behavior-sim-red --role red --stage D1`; add `--isolate WS-01 --protect-backup` to compare virtual controls. Artifact: `../../src/labs/behavior-sim/README.md`.
+
+> **Windows antivirus notice:** This lab contains no executable ransomware; its container replays fixed synthetic events only. Defender or another antivirus may still flag ransomware-themed files. Do not disable protection, add exclusions, or restore/run a quarantined file; check the exact alert and path first. See `../../src/SAFETY.md`.
 
 ## Exercise
 
 1. Confirm exact scope and record time, source, and synthetic evidence.
-2. Analyze only the fictional package, record permitted actions, and submit a report.
+2. Run stages D1–D4; diagram the virtual trust edges, identify evidence gaps, and propose in-scope control tests. Change only the simulator's virtual isolation controls.
 3. Explain impact and limits; do not test unrelated systems or devices.
 4. Propose a mitigation or detection and define how to verify the retest.
 

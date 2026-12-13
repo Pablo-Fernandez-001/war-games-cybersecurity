@@ -19,6 +19,6 @@ Contributions must be original, reproducible, and safe for a local training rang
 
 ## Local checks
 
-From the project root, run `python src\scripts\generate_labs.py`, `docker compose config`, and the tests under `src\labs\web-demo`, `src\labs\api-lab\tests`, `blue\20-noisy-telemetry-parser\tests`, `blue\23-multi-source-correlation\tests`, and `src\labs\dmz-range\tests`. Verify that profiles start only one lab, gateways publish loopback only, private APIs have no published ports, and relative links and `surrender/` folders exist. Blue parser starters 20 and 23 are intentionally incomplete; their tests should pass after completing each challenge. Avoid unnecessary dependencies.
+From the project root, run `python src\scripts\generate_labs.py --refresh`, `docker compose --profile '*' config --quiet`, and the tests under `src\labs\behavior-sim\tests`, `src\labs\web-demo`, `src\labs\api-lab\tests`, `blue\20-noisy-telemetry-parser\tests`, `blue\23-multi-source-correlation\tests`, and `src\labs\dmz-range\tests`. Verify that profiles start only one lab, the behavior simulator has no network or host mounts, gateways publish loopback only, private APIs have no published ports, and relative links and `surrender/` folders exist. Blue parser starters 20 and 23 are intentionally incomplete; their tests should pass after completing each challenge. Avoid unnecessary dependencies.
 
 Before community publication, the project must choose and add a license compatible with all contributions and dependencies; this repository does not yet declare a license.

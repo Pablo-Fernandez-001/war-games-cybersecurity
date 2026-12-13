@@ -27,7 +27,7 @@ LAB_PATHS = {
         ("16-container-configuration", "", ""),
         ("17-synthetic-secret-handling", "../../src/labs/synthetic/data/records.jsonl", ""),
         ("18-professional-report", "", ""),
-        ("19-red-capstone", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("19-red-capstone", "../../src/labs/behavior-sim/README.md", "red-19"),
         ("20-local-api-authorization-matrix", "../../src/labs/api-lab/README.md", "red-20"),
         ("21-guided-finding-handoff", "../../src/labs/api-lab/README.md", "red-21"),
         ("22-contradictory-evidence", "../../src/labs/cert-prep/evidence", ""),
@@ -54,7 +54,7 @@ LAB_PATHS = {
         ("11-identity-logs", "", ""),
         ("12-vulnerability-management", "", ""),
         ("13-threats-and-controls", "", ""),
-        ("14-ransomware-tabletop", "../../src/labs/synthetic/ransomware/telemetry.jsonl", ""),
+        ("14-ransomware-tabletop", "../../src/labs/behavior-sim/README.md", "blue-14"),
         ("15-cloud-iam-review", "", ""),
         ("16-static-code-review", "../../src/labs/synthetic/reverse/sum_x86_64.s", ""),
         ("17-alert-tuning", "../../src/labs/blue/data/events.jsonl", ""),
@@ -84,7 +84,7 @@ LAB_PATHS = {
         ("09-data-minimization", "../../src/labs/synthetic/data/records.jsonl", ""),
         ("10-segmentation-review", "", ""),
         ("11-identity-and-alerts", "", ""),
-        ("12-verifiable-recovery", "../../src/labs/synthetic/ransomware/telemetry.jsonl", ""),
+        ("12-verifiable-recovery", "../../src/labs/behavior-sim/README.md", "purple-12"),
         ("13-cloud-controls", "", ""),
         ("14-web-policy", "", "purple-14"),
         ("15-telemetry-coverage", "", ""),
@@ -126,7 +126,7 @@ LABS_EN = {
         ("Container configuration review", "Inspect local Compose configuration.", "Review ports, networks, user, capabilities, mounts, and resource limits.", "Services use no privileged mode, Docker socket, or public ports."),
         ("Synthetic secret handling", "Identify fictional values and design a safe handling workflow.", "Classify `SYNTHETIC` fields; propose rotation and deletion for a hypothetical case.", "Do not copy values to external systems; real secrets must not appear in logs."),
         ("Professional report", "Communicate findings with proportional evidence.", "Turn a local observation into an executive summary, impact, evidence, and recommendation.", "Include scope, reasoned severity, and verifiable retest steps."),
-        ("Red capstone: safe assessment", "Combine scope, observation, and communication in a simulation.", "Analyze only the fictional package, record permitted actions, and submit a report.", "No lateral access, evasion, or extraction; provide a reproducible, remediable finding."),
+        ("Red behavior simulation: scope and controls", "Assess a fixed fictional campaign and validate boundaries without executing malware.", "Run stages D1–D4; diagram the virtual trust edges, identify evidence gaps, and propose in-scope control tests. Change only the simulator's virtual isolation controls.", "Provide a threat-informed test plan, evidence map, and limitations; all actions affect only in-memory fictional assets."),
         ("Local API authorization matrix", "Verify four authorization decisions on a local target with fictional identities and records.", "Run `python src\\labs\\api-lab\\check_matrix.py`; classify responses with the access matrix and document synthetic evidence. A nonzero exit is expected when the cross-owner case is detected.", "The owner may read their record; another user must be denied; missing identity must be rejected. The starter intentionally lacks one control."),
         ("Guided finding handoff", "Complete an authorized cycle from known test through retest with explicit steps.", "Run the fixed Red 20 matrix, hand Blue the observed cross-owner result, then use Purple 21 to verify denial and owner access. Do not change scope or cases.", "Record scope, practice statuses 200/200/200/401, fictional owner, handoff, and reference retest 200/403/200/401."),
         ("Contradictory evidence package", "Analyze multi-service evidence with partially inconsistent timestamps, versions, and traces.", "Review `scope.json`, web/API events, and `flows.csv`; distinguish observations, hypotheses, and uncorrelatable data. Submit analysis only; do not test or change services.", "Identify the practice cross-owner 200, reference 403, and synthetic web exposure; preserve run/trace uncertainty and do not infer intent."),
@@ -153,7 +153,7 @@ LABS_EN = {
         ("Identity logs", "Design triage for fictional authentication events.", "Classify a hypothetical success/failure/MFA sequence without real credentials.", "Investigate context and frequency; never collect passwords."),
         ("Vulnerability management", "Prioritize findings with business context.", "Rank three fictional findings by exposure, impact, mitigation, and owner.", "Document risk and date; do not rely on a score alone."),
         ("Threats and controls", "Map threats to preventive and detective controls.", "Build an asset/event/control/evidence matrix for an invented app.", "Separate prevention, detection, response, and limitations."),
-        ("Ransomware tabletop", "Practice response without running malware or changing files.", "Analyze synthetic telemetry and write containment and recovery steps.", "Preserve evidence, activate the plan, and verify recovery from a clean backup."),
+        ("Ransomware-like behavior simulation", "Detect and contain a staged fictional incident without executing malware or changing files.", "Run stages D1–D4; correlate synthetic process, trust-edge, impact, and recovery events. Compare baseline with `--isolate` and `--protect-backup` counterfactuals.", "Explain alert confidence, false-positive tradeoffs, containment scope, and recovery evidence; only virtual state changes."),
         ("Cloud IAM review", "Review permissions on paper.", "Assess a fictional permission policy and record separation of duties.", "Minimize and review permissions; make no changes in real clouds."),
         ("Static code review", "Recognize safe practices in a small benign sample.", "Read the assembly example and explain its function, registers, and analysis limits.", "Analyze statically; do not execute or turn it into a payload."),
         ("Alert tuning", "Reduce false positives with synthetic benign cases.", "Add a benign control to the detection hypothesis and assess its effect.", "Distinguish health-checks from simulated reads and explain the decision."),
@@ -183,7 +183,7 @@ LABS_EN = {
         ("Data minimization", "Verify that reports and telemetry do not expose values.", "Review synthetic fields and check minimization and retention policy.", "Keep context without credentials or personal data."),
         ("Segmentation review", "Compare network design with configured exposure.", "Diagram services and verify Compose boundaries.", "Distinguish internal networks from VM isolation and loopback access."),
         ("Identity and alerts", "Align identity control with detection signals.", "Validate a fictional MFA policy and audit evidence in a tabletop.", "Use no credentials or accounts; define a control test."),
-        ("Verifiable recovery", "Test continuity coordination without affecting real data.", "Design a restoration retest and assign fictional evidence and owners.", "Validate backup in a clean environment and preserve decision history."),
+        ("Purple containment and recovery validation", "Independently verify that simulated controls reduce virtual impact without isolating unrelated assets.", "Run stages D1–D4 in baseline and controlled modes; test positive, negative, benign-noise, delayed-event, and recovery cases.", "Show repeatable control results, bounded virtual isolation, residual impact, evidence gaps, and an independent recovery retest; do not claim real service availability."),
         ("Cloud controls", "Connect least privilege, logging, and alerts in a tabletop.", "Review an invented architecture and map preventive control to evidence.", "Access no provider; document boundaries and owners."),
         ("Web policy", "Validate header policy without introducing executable content.", "Review CSP, nosniff, and framing protection on the hardened service.", "Keep policy restrictive for the static target without breaking required features."),
         ("Telemetry coverage", "Find observability gaps in a fictional scenario.", "Map required events to available sources and identify gaps.", "Each conclusion names missing evidence and an alternative detection."),
@@ -225,6 +225,7 @@ CERTIFICATION_TRACKS = {
 }
 
 CERTIFICATION_FOCI = {
+    ("red", "19"): "Advanced Red methodology: scope a safe behavior simulation, map trust boundaries, and produce a controlled test plan.",
     ("red", "25"): "CCRTS/OSEP topics: scope, DMZ architecture, finding, and retest; partial coverage, loopback only.",
     ("red", "26"): "Static analysis and an original CTF format; transferable fundamentals, not exam equivalence.",
     ("red", "27"): "Black Hat Training topics in Kubernetes/container hardening; defensive analysis, no cluster operations.",
@@ -235,17 +236,19 @@ CERTIFICATION_FOCI = {
     ("blue", "27"): "GSE/GCIH/GCFA topics: investigate identity changes and approval in synthetic logs.",
     ("blue", "28"): "Black Hat Training AI-security topics; defensive triage without evasion tests.",
     ("blue", "29"): "GSE/GCFA/GCIH topics: multi-source investigation, handoff, and verifiable closure.",
+    ("blue", "14"): "GSE/GCFA/GCIH topics: behavioral detection, evidence quality, proportional containment, and recovery validation.",
     ("purple", "25"): "MITRE ATT&CK Defender Purple Teaming: test, signal, corrected control, and retest.",
     ("purple", "26"): "Original CTF/Fix-the-Flag format inspired by public events; hardening, not credential equivalence.",
     ("purple", "27"): "MITRE Purple topics: align IAM change, approval, detection, and verification.",
     ("purple", "28"): "MITRE Purple topics: validate AI-service controls and telemetry; not an AI certification.",
     ("purple", "29"): "MITRE Purple topics: integrated Red/Blue/retest cycle in isolated local infrastructure.",
+    ("purple", "12"): "MITRE Purple topics: independently validate detection, containment, backup controls, and recovery.",
 }
 
 ESTIMATED_MINUTES = {
-    'red': [15, 15, 20, 20, 30, 20, 25, 30, 20, 25, 30, 20, 20, 15, 30, 30, 30, 25, 30, 60, 90, 45, 120, 90, 240, 120, 75, 90, 90, 240],
-    'blue': [15, 20, 20, 25, 40, 20, 20, 30, 40, 25, 30, 20, 35, 30, 45, 30, 20, 30, 40, 60, 150, 45, 120, 180, 240, 120, 90, 90, 75, 240],
-    'purple': [25, 30, 35, 35, 60, 30, 20, 15, 30, 25, 30, 30, 40, 35, 25, 35, 35, 50, 30, 60, 120, 60, 120, 90, 240, 180, 90, 90, 75, 240],
+    'red': [15, 15, 20, 20, 30, 20, 25, 30, 20, 25, 30, 20, 20, 15, 30, 30, 30, 25, 30, 180, 90, 45, 120, 90, 240, 120, 75, 90, 90, 240],
+    'blue': [15, 20, 20, 25, 40, 20, 20, 30, 40, 25, 30, 20, 35, 30, 180, 30, 20, 30, 40, 60, 150, 45, 120, 180, 240, 120, 90, 90, 75, 240],
+    'purple': [25, 30, 35, 35, 60, 30, 20, 15, 30, 25, 30, 30, 180, 35, 25, 35, 35, 50, 30, 60, 120, 60, 120, 90, 240, 180, 90, 90, 75, 240],
 }
 
 PREREQUISITES_EN = {
@@ -269,7 +272,7 @@ PREREQUISITES_EN = {
         "Know container images, ports, and capabilities.",
         "Distinguish secrets, public data, and logs.",
         "Write a short technical report.",
-        "Complete scope, evidence, and reporting fundamentals.",
+        "Read the safety rules and D/T rubric; distinguish virtual events from real system evidence.",
         "Know HTTP, lab authentication, and basic authorization criteria.",
         "Complete Red 20 and know the handoff format.",
         "Read JSONL/CSV, normalize times, and reason about scope and versions.",
@@ -296,7 +299,7 @@ PREREQUISITES_EN = {
         "Know authentication, MFA, and audit events.",
         "Compare exposure, impact, and mitigation.",
         "Know assets, threats, and controls.",
-        "Know general response and recovery steps.",
+        "Read synthetic JSONL, reason about endpoint telemetry gaps, and know incident containment and recovery fundamentals.",
         "Understand cloud roles and least privilege.",
         "Read simple x86-64 instructions.",
         "Know alerts, baselines, and false positives.",
@@ -326,7 +329,7 @@ PREREQUISITES_EN = {
         "Classify data, secrets, and retention requirements.",
         "Know loopback, internal networks, and container isolation.",
         "Know MFA and authentication logs.",
-        "Know backups, restoration validation, and continuity.",
+        "Know incident roles, evidence preservation, network segmentation, backups, and restoration validation.",
         "Know cloud roles, least privilege, and auditing.",
         "Know the purpose of CSP, nosniff, and framing controls.",
         "Define telemetry sources and expected coverage.",
@@ -350,19 +353,19 @@ PREREQUISITES_EN = {
 DIFFICULTY = {
     "red": [
         "D1", "D1", "D1", "D2", "D2", "D1", "D2", "D2", "D2", "D2",
-        "D2", "D2", "D2", "D1", "D1", "D2", "D2", "D1", "D2", "D2",
+        "D2", "D2", "D2", "D1", "D1", "D2", "D2", "D1", "D2", "D4",
         "D2", "D1", "D4", "D3", "D4",
         "D4", "D3", "D4", "D3", "D4",
     ],
     "blue": [
         "D1", "D1", "D1", "D2", "D2", "D2", "D2", "D2", "D2", "D2",
-        "D2", "D2", "D2", "D2", "D2", "D2", "D1", "D2", "D2", "D2",
+        "D2", "D2", "D2", "D2", "D4", "D2", "D1", "D2", "D2", "D2",
         "D3", "D1", "D4", "D3", "D4",
         "D4", "D4", "D4", "D3", "D4",
     ],
     "purple": [
         "D2", "D2", "D2", "D2", "D2", "D2", "D2", "D1", "D1", "D2",
-        "D2", "D2", "D2", "D2", "D1", "D2", "D2", "D2", "D2", "D2",
+        "D2", "D2", "D4", "D2", "D1", "D2", "D2", "D2", "D2", "D2",
         "D3", "D1", "D4", "D3", "D4",
         "D4", "D3", "D4", "D3", "D4",
     ],
@@ -371,19 +374,19 @@ DIFFICULTY = {
 PROFESSIONAL_DEPTH = {
     "red": [
         "T0", "T0", "T0", "T1", "T1", "T0", "T1", "T1", "T1", "T1",
-        "T1", "T1", "T1", "T0", "T0", "T1", "T1", "T0", "T1", "T1",
+        "T1", "T1", "T1", "T0", "T0", "T1", "T1", "T0", "T1", "T3",
         "T2", "T3", "T1", "T2", "T3",
         "T2", "T1", "T1", "T1", "T3",
     ],
     "blue": [
         "T0", "T0", "T0", "T1", "T1", "T1", "T1", "T1", "T1", "T1",
-        "T1", "T1", "T1", "T1", "T1", "T1", "T0", "T1", "T1", "T1",
+        "T1", "T1", "T1", "T1", "T3", "T1", "T0", "T1", "T1", "T1",
         "T2", "T3", "T1", "T2", "T3",
         "T2", "T1", "T1", "T1", "T3",
     ],
     "purple": [
         "T1", "T1", "T1", "T1", "T1", "T1", "T1", "T0", "T0", "T1",
-        "T1", "T1", "T1", "T1", "T0", "T1", "T1", "T1", "T1", "T1",
+        "T1", "T1", "T3", "T1", "T0", "T1", "T1", "T1", "T1", "T1",
         "T2", "T3", "T1", "T2", "T3",
         "T3", "T1", "T1", "T1", "T3",
     ],
@@ -408,14 +411,17 @@ SERVICES_BY_PROFILE = {
     "red-01": ["web-demo"],
     "red-02": ["web-demo"],
     "red-05": ["web-demo"],
+    "red-19": ["behavior-sim-red"],
     "blue-00": ["blue-analyzer"],
     "blue-01": ["blue-analyzer"],
     "blue-02": ["web-hardened"],
     "blue-03": ["blue-analyzer"],
+    "blue-14": ["behavior-sim-blue"],
     "purple-00": ["web-demo", "web-hardened"],
     "purple-01": ["web-demo", "web-hardened"],
     "purple-02": ["web-demo", "web-hardened"],
     "purple-03": ["blue-analyzer"],
+    "purple-12": ["behavior-sim-purple"],
     "purple-14": ["web-hardened"],
     "red-20": ["api-practice"],
     "red-21": ["api-practice"],
@@ -460,13 +466,36 @@ def build_guide(team, number, title, objective, exercise, artifact, profile):
             profile_text += " Hardened gateway: `http://127.0.0.1:8085`; the backend API publishes no ports."
         if "blue-analyzer" in SERVICES_BY_PROFILE[profile]:
             profile_text += " The analyzer runs once and exits after displaying its result."
-        profile_text += " Stop the lab with `src\\scripts\\stop-lab.ps1`."
+        simulator_services = {
+            "red-19": "behavior-sim-red",
+            "blue-14": "behavior-sim-blue",
+            "purple-12": "behavior-sim-purple",
+        }
+        if profile in simulator_services:
+            service = simulator_services[profile]
+            profile_text += (
+                " This one-shot container replays fixed fictional events entirely in memory; "
+                "it has no network or host-file access and executes no malware. "
+                f"Rerun a stage with `docker compose --profile {profile} run --rm "
+                f"{service} --role {team} --stage D1`; add `--isolate WS-01 "
+                "--protect-backup` to compare virtual controls."
+            )
+        else:
+            profile_text += " Stop the lab with `src\\scripts\\stop-lab.ps1`."
     else:
         profile_text = (
             "This is an offline/tabletop lab: it needs no container and consumes no Docker resources. "
             "Analyze only the specified artifact."
         )
     artifact_text = f" Artifact: `{artifact}`." if artifact else ""
+    antivirus_notice = (
+        "\n\n> **Windows antivirus notice:** This lab contains no executable ransomware; its container replays fixed synthetic events only. Defender or another antivirus may still flag ransomware-themed files. Do not disable protection, add exclusions, or restore/run a quarantined file; check the exact alert and path first. See `../../src/SAFETY.md`."
+        if (
+            "src/labs/synthetic/ransomware/" in artifact
+            or profile in ("red-19", "blue-14", "purple-12")
+        )
+        else ""
+    )
     certification_focus = CERTIFICATION_FOCI.get((team, number))
     certification_focus_text = (
         f"**Suggested lab focus:** {certification_focus}<br>\n"
@@ -486,7 +515,7 @@ def build_guide(team, number, title, objective, exercise, artifact, profile):
 
 ## Preparation
 
-Read `../../src/SAFETY.md`. {profile_text}{artifact_text}
+Read `../../src/SAFETY.md`. {profile_text}{artifact_text}{antivirus_notice}
 
 ## Exercise
 
@@ -502,6 +531,24 @@ A concise record of objective, observation, evidence, risk, control, and closure
 
 
 SOLUTION_OVERRIDES = {
+    ("red", "19"): """# Surrender — R19: Red behavior simulation
+
+The simulator's trust-edge evidence is `WS-01 → APP-01 → FILE-01 → BACKUP-01`. These are fictional asset IDs, not reachable hosts. Complete the D1–D4 progression by recording the authorized virtual scope, evidence gaps, benign backup activity, delayed event `E009`, and missing sequence ID `E012`.
+
+Use the simulator's `--isolate` and `--protect-backup` flags only as virtual control inputs. A strong Red deliverable proposes a bounded validation plan, expected synthetic signals, stop conditions, and remediation; it contains no payload, exploit, real network test, or host-file action. The simulator makes no claims about real system compromise or recovery.
+""",
+    ("blue", "14"): """# Surrender — B14: Ransomware-like behavior simulation
+
+Run the fixed D4 replay. Baseline reports four `simulated_impact_only` virtual records. `E003` is benign scheduled backup activity; `E006` marks missing telemetry; `E009` arrives late with an earlier timestamp; the absent `E012` is a sequence gap, not proof of deletion. Preserve event IDs and state uncertainty rather than attributing intent.
+
+Compare with `--isolate WS-01 --protect-backup`: the simulator blocks the virtual WS-01 events and backup-zone events, leaving two virtual impacts on APP-01 and FILE-01. This is a deterministic counterfactual, not real encryption or containment. Recommend proportionate segmentation, independent backup validation, and positive/negative detection tests; do not infer actual service availability.
+""",
+    ("purple", "12"): """# Surrender — P12: Purple containment and recovery validation
+
+Run D1 through D4 both without controls and with `--isolate WS-01 --protect-backup`. Verify that only virtual events involving those controls are marked blocked, two virtual impacts remain in the application/file zones, and unrelated evidence events remain visible. Add a second controlled run isolating APP-01 and FILE-01, then document the availability trade-off rather than treating maximum isolation as automatically correct.
+
+Validate benign backup activity does not trigger the same response, delayed telemetry is ordered by event time while preserving arrival order, and missing `E012` is reported as an evidence gap. A passing retest verifies simulator logic only; real recovery requires separate authorized backup testing.
+""",
     ("red", "25"): """# Surrender — R25: Multi-zone DMZ assessment
 
 1. In `compose.yaml`, confirm only `dmz-gateway-practice` publishes `127.0.0.1:8084`; `dmz-api-practice` has no `ports` and belongs only to the `application` network.
@@ -781,7 +828,9 @@ def build_team_index(team, entries):
         "Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), "
         "verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 "
         "remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, "
-        "Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications."
+        "Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications. "
+        "Red 19, Blue 14, and Purple 12 now share a D1–D4 synthetic behavior simulator; it has no malware "
+        "or real host/network effects, and its advanced ratings require student piloting."
     )
     return f"""# {TEAM_LABELS[team]} track
 

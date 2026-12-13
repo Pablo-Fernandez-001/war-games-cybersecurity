@@ -11,7 +11,7 @@ An original, self-contained cybersecurity learning range for practicing from thr
 - **90 original labs:** 30 per team, numbered `00–29`, from guided fundamentals to multi-component capstones.
 - **A guide, metadata, and spoiler solution for every lab:** `GUIDE.md`, `lab.json`, and `surrender/SOLUTION.md`.
 - **One-lab-at-a-time launcher:** it shows each lab's difficulty, demonstrated depth, prerequisites, and certification focus before starting its Compose profile.
-- **Docker and offline exercises:** analysis/tabletop labs need no containers; local web/API and segmented-network labs run in isolated Compose profiles.
+- **Docker and offline exercises:** a D1–D4 synthetic behavior simulator supports Red/Blue/Purple containment and recovery practice; it has no malware or real host/network effects. Analysis/tabletop labs need no containers; local web/API and segmented-network labs run in isolated Compose profiles.
 - **A multi-zone DMZ range:** loopback-only gateways, private APIs, separate internal Docker networks, and one fixed synthetic authorization flaw with a hardened reference.
 - **Certification-oriented practice:** labs map to relevant professional objectives without claiming issuer equivalence or guaranteed exam preparation.
 - **Synthetic-only evidence:** identities, records, policies, events, and scenarios are fictional.
@@ -98,6 +98,7 @@ src/
     web-demo/                training web app and hardened reference
     api-lab/                 synthetic authorization case
     dmz-range/               loopback gateways and private APIs
+    behavior-sim/            networkless in-memory behavior replay
     cert-prep/               synthetic multi-source evidence
     blue/                    sample events and defensive analyzer
     synthetic/               offline network, BLE, assembly, and incident samples
@@ -108,7 +109,7 @@ compose.yaml                 services, internal networks, and per-lab profiles
 README.md                    this guide (English)
 ```
 
-Services are published only on `127.0.0.1:8080–8085`. The Docker networks `dmz` and `application` are internal; the DMZ APIs are reachable only through their documented gateways. Containers do not run privileged, mount the Docker socket, or mount personal host folders. Docker reduces exposure but is not a substitute for a dedicated VM/host when handling risky software.
+Services are published only on `127.0.0.1:8080–8085`; behavior simulators publish no ports. The Docker networks `dmz` and `application` are internal; the DMZ APIs are reachable only through their documented gateways. Containers run as non-root, use read-only filesystems, drop Linux capabilities, and block privilege escalation; the offline analyzer and behavior simulator have no network. They do not run privileged, mount the Docker socket, or mount personal host folders. Docker reduces exposure but is not a substitute for a dedicated VM/host when handling risky software.
 
 ## Certifications and events
 
@@ -120,6 +121,7 @@ These are learning references, not official equivalences or promises of passing.
 
 - Practice only against the included local services and artifacts. Do not aim tools at another host, domain, network, account, or device.
 - This project contains no executable ransomware, spyware, credential/data theft or exfiltration, persistence, evasion, or automated lateral movement.
+- The behavior simulator runs in a networkless, read-only, non-root container with no host mounts. It models only fictional events and virtual controls; it never encrypts files or propagates on a real network. Defender may still flag ransomware-themed files, so do not disable protection, add exclusions, or restore/run quarantined items. Review alerts and see [`src/SAFETY.md`](src/SAFETY.md).
 - BLE, DNS, networks, cloud identity, Kubernetes, AI, reverse engineering, and incident response use synthetic data, static analysis, or tabletop exercises.
 - Stop if traffic leaves the documented local target, real data appears, or an unfamiliar service starts.
 

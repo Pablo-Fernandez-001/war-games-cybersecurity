@@ -1,7 +1,7 @@
 # Purple Team validation track
 
 This track contains 30 numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUTION.md`.
-`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications.
+`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications. Red 19, Blue 14, and Purple 12 now share a D1–D4 synthetic behavior simulator; it has no malware or real host/network effects, and its advanced ratings require student piloting.
 
 To select a Docker lab, run from the repository root:
 
@@ -26,7 +26,7 @@ Replace `00` with the desired lab number. Labs marked Offline do not start conta
 | 09 | [Data minimization](09-data-minimization/GUIDE.md) | D2 | T1 | 25 min | Offline |
 | 10 | [Segmentation review](10-segmentation-review/GUIDE.md) | D2 | T1 | 30 min | Offline |
 | 11 | [Identity and alerts](11-identity-and-alerts/GUIDE.md) | D2 | T1 | 30 min | Offline |
-| 12 | [Verifiable recovery](12-verifiable-recovery/GUIDE.md) | D2 | T1 | 40 min | Offline |
+| 12 | [Purple containment and recovery validation](12-verifiable-recovery/GUIDE.md) | D4 | T3 | 180 min | Docker (`purple-12`) |
 | 13 | [Cloud controls](13-cloud-controls/GUIDE.md) | D2 | T1 | 35 min | Offline |
 | 14 | [Web policy](14-web-policy/GUIDE.md) | D1 | T0 | 25 min | Docker (`purple-14`) |
 | 15 | [Telemetry coverage](15-telemetry-coverage/GUIDE.md) | D2 | T1 | 35 min | Offline |

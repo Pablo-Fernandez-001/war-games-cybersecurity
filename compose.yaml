@@ -66,12 +66,64 @@ services:
       - blue-01
       - blue-03
       - purple-03
+    user: "10001:10001"
     working_dir: /lab
     command: ["python", "scripts/analyze_logs.py", "data/events.jsonl"]
     network_mode: "none"
     read_only: true
     volumes:
       - ./src/labs/blue:/lab:ro
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-red:
+    build:
+      context: ./src/labs/behavior-sim
+    profiles:
+      - red-19
+    command: ["--role", "red", "--stage", "D4"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-blue:
+    build:
+      context: ./src/labs/behavior-sim
+    profiles:
+      - blue-14
+    command: ["--role", "blue", "--stage", "D4"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-purple:
+    build:
+      context: ./src/labs/behavior-sim
+    profiles:
+      - purple-12
+    command: ["--role", "purple", "--stage", "D4"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
     cap_drop: ["ALL"]
     security_opt:
       - no-new-privileges:true

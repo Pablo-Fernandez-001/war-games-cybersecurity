@@ -1,7 +1,7 @@
 # Defensive Blue Team track
 
 This track contains 30 numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUTION.md`.
-`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications.
+`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications. Red 19, Blue 14, and Purple 12 now share a D1–D4 synthetic behavior simulator; it has no malware or real host/network effects, and its advanced ratings require student piloting.
 
 To select a Docker lab, run from the repository root:
 
@@ -28,7 +28,7 @@ Replace `00` with the desired lab number. Labs marked Offline do not start conta
 | 11 | [Identity logs](11-identity-logs/GUIDE.md) | D2 | T1 | 20 min | Offline |
 | 12 | [Vulnerability management](12-vulnerability-management/GUIDE.md) | D2 | T1 | 35 min | Offline |
 | 13 | [Threats and controls](13-threats-and-controls/GUIDE.md) | D2 | T1 | 30 min | Offline |
-| 14 | [Ransomware tabletop](14-ransomware-tabletop/GUIDE.md) | D2 | T1 | 45 min | Offline |
+| 14 | [Ransomware-like behavior simulation](14-ransomware-tabletop/GUIDE.md) | D4 | T3 | 180 min | Docker (`blue-14`) |
 | 15 | [Cloud IAM review](15-cloud-iam-review/GUIDE.md) | D2 | T1 | 30 min | Offline |
 | 16 | [Static code review](16-static-code-review/GUIDE.md) | D1 | T0 | 20 min | Offline |
 | 17 | [Alert tuning](17-alert-tuning/GUIDE.md) | D2 | T1 | 30 min | Offline |

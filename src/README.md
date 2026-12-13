@@ -6,6 +6,7 @@ This directory contains support shared by all three tracks:
 - `labs/api-lab/`: authorization API with synthetic data and a corrected reference.
 - `labs/cert-prep/`: synthetic multi-source case and fixed local verification matrix.
 - `labs/dmz-range/`: loopback gateways and private APIs for multi-zone practice, with one synthetic authorization flaw and a corrected reference.
+- `labs/behavior-sim/`: D1–D4 in-memory incident replay with virtual containment controls; no malware or real host/network effects.
 - `labs/blue/`: synthetic events and a defensive analyzer.
 - `labs/synthetic/`: offline network, DNS, BLE, assembly, data, and incident samples.
 - `scripts/`: one-lab launcher and catalog generator.

@@ -76,6 +76,18 @@ if ($lab.services -contains "blue-analyzer") {
     exit 0
 }
 
+$simulatorService = @($lab.services) |
+    Where-Object { $_ -like "behavior-sim-*" } |
+    Select-Object -First 1
+if ($simulatorService) {
+    & docker compose --profile $lab.compose_profile run --build --rm $simulatorService
+    if ($LASTEXITCODE -ne 0) {
+        throw "The behavior simulation failed."
+    }
+    Write-Output "The simulation finished; no lab containers remain running."
+    exit 0
+}
+
 & docker compose --profile $lab.compose_profile up --build -d $lab.services
 if ($LASTEXITCODE -ne 0) {
     throw "Could not start lab $Team/$Number."

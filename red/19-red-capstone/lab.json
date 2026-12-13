@@ -2,18 +2,20 @@
   "team": "red",
   "number": "19",
   "folder": "19-red-capstone",
-  "title": "Red capstone: safe assessment",
+  "title": "Red behavior simulation: scope and controls",
   "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
-  "certification_focus": "",
-  "objective": "Combine scope, observation, and communication in a simulation.",
-  "artifact": "../../src/labs/synthetic/incident/timeline.jsonl",
-  "compose_profile": "",
-  "services": [],
-  "mode": "offline",
-  "difficulty": "D2",
-  "difficulty_label": "Applied: bounded evidence and limited alternatives",
-  "professional_depth": "T1",
-  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
-  "estimated_minutes": 60,
-  "prerequisites": "Complete scope, evidence, and reporting fundamentals."
+  "certification_focus": "Advanced Red methodology: scope a safe behavior simulation, map trust boundaries, and produce a controlled test plan.",
+  "objective": "Assess a fixed fictional campaign and validate boundaries without executing malware.",
+  "artifact": "../../src/labs/behavior-sim/README.md",
+  "compose_profile": "red-19",
+  "services": [
+    "behavior-sim-red"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 180,
+  "prerequisites": "Read the safety rules and D/T rubric; distinguish virtual events from real system evidence."
 }

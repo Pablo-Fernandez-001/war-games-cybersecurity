@@ -1,7 +1,7 @@
 # Authorized Red Team track
 
 This track contains 30 numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUTION.md`.
-`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications.
+`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications. Red 19, Blue 14, and Purple 12 now share a D1–D4 synthetic behavior simulator; it has no malware or real host/network effects, and its advanced ratings require student piloting.
 
 To select a Docker lab, run from the repository root:
 
@@ -33,7 +33,7 @@ Replace `00` with the desired lab number. Labs marked Offline do not start conta
 | 16 | [Container configuration review](16-container-configuration/GUIDE.md) | D2 | T1 | 30 min | Offline |
 | 17 | [Synthetic secret handling](17-synthetic-secret-handling/GUIDE.md) | D1 | T0 | 25 min | Offline |
 | 18 | [Professional report](18-professional-report/GUIDE.md) | D2 | T1 | 30 min | Offline |
-| 19 | [Red capstone: safe assessment](19-red-capstone/GUIDE.md) | D2 | T1 | 60 min | Offline |
+| 19 | [Red behavior simulation: scope and controls](19-red-capstone/GUIDE.md) | D4 | T3 | 180 min | Docker (`red-19`) |
 | 20 | [Local API authorization matrix](20-local-api-authorization-matrix/GUIDE.md) | D2 | T2 | 90 min | Docker (`red-20`) |
 | 21 | [Guided finding handoff](21-guided-finding-handoff/GUIDE.md) | D1 | T3 | 45 min | Docker (`red-21`) |
 | 22 | [Contradictory evidence package](22-contradictory-evidence/GUIDE.md) | D4 | T1 | 120 min | Offline |

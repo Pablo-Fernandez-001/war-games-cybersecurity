@@ -2,18 +2,20 @@
   "team": "purple",
   "number": "12",
   "folder": "12-verifiable-recovery",
-  "title": "Verifiable recovery",
+  "title": "Purple containment and recovery validation",
   "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
-  "certification_focus": "",
-  "objective": "Test continuity coordination without affecting real data.",
-  "artifact": "../../src/labs/synthetic/ransomware/telemetry.jsonl",
-  "compose_profile": "",
-  "services": [],
-  "mode": "offline",
-  "difficulty": "D2",
-  "difficulty_label": "Applied: bounded evidence and limited alternatives",
-  "professional_depth": "T1",
-  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
-  "estimated_minutes": 40,
-  "prerequisites": "Know backups, restoration validation, and continuity."
+  "certification_focus": "MITRE Purple topics: independently validate detection, containment, backup controls, and recovery.",
+  "objective": "Independently verify that simulated controls reduce virtual impact without isolating unrelated assets.",
+  "artifact": "../../src/labs/behavior-sim/README.md",
+  "compose_profile": "purple-12",
+  "services": [
+    "behavior-sim-purple"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 180,
+  "prerequisites": "Know incident roles, evidence preservation, network segmentation, backups, and restoration validation."
 }
