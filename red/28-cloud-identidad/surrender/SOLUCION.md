@@ -1,3 +1,5 @@
-# Surrender — R28: Identidad cloud
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-`service-demo` pasa de `resource.read` en `project-demo` a `resource.admin` en `tenant-demo` (`iam-003/004`); el registro de aprobación (`iam-005`) está ausente. El acceso de `analyst-7` muestra MFA satisfecho desde dispositivo gestionado (`iam-001/006`) y no prueba relación con el cambio. Recomienda reducir el permiso al recurso necesario, exigir ticket aprobado y retestar la política en papel.
+# Surrender — R28: Cloud identity
+
+`service-demo` changes from `resource.read` in `project-demo` to `resource.admin` in `tenant-demo` (`iam-003/004`); the approval record (`iam-005`) is missing. `analyst-7` has successful MFA from a managed device (`iam-001/006`), which does not establish a connection to the change. Recommend restricting permissions to the required resource, requiring an approved ticket, and retesting the policy on paper.

@@ -1,5 +1,7 @@
-# Surrender — 21: Ciclo guiado Red→Blue→Purple
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se conserva evidencia de propietario 200, acceso cruzado de práctica 200 y referencia 403, anónimo 401, responsable y criterio de cierre. Artefacto de referencia: `../../src/laboratorio/api-lab/README.md`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 21: Guided Red→Blue→Purple cycle
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es completar con runbook el ciclo de una prueba conocida, su señal defensiva, corrección y retest.
+**Expected reasoning:** Record owner 200, practice cross-owner 200, reference 403, anonymous 401, owner, and closure criterion. Reference artifact: `../../src/laboratorio/api-lab/README.md`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to complete a runbook-driven known test, defensive signal, fix, and retest.

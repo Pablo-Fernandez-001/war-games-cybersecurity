@@ -1,46 +1,48 @@
-# Ruta Red Team autorizado
+# Authorized Red Team track
 
-Hay 30 laboratorios numerados. El número no implica que la dificultad suba estrictamente de uno al siguiente. Cada reto tiene su guía y la solución con spoilers en `surrender/SOLUCION.md`.
-`D1–D4` estima complejidad; `T0–T3` estima profundidad demostrada. No son equivalencias oficiales NICE, SFIA, CREST u OSCP. Los primeros 20 son mayormente análisis guiado/documental (`D1/D2`, `T0/T1`). Los laboratorios 21–24 añaden una tarea guiada integrada (`D1/T3`), análisis ambiguo sin operación (`D4/T1`), práctica verificable (`D3/T2`) y un capstone multi-componente (`D4/T3`). Las clasificaciones 21–24 son provisionales hasta probar el runtime y pilotear la rúbrica. Los 25–29 añaden DMZ multi-zona, Kubernetes, identidad cloud y AI; sus ratings también son provisionales y no equivalen a certificaciones.
+**Spanish:** [README.es.md](README.es.md)
 
-Para escoger un reto ejecutable con Docker, usa desde la raíz:
+This track contains 30 numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUCION.md`.
+`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications.
+
+To select a Docker lab, run from the repository root:
 
 ```powershell
-.\src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 00
+.\src\scripts\iniciar-laboratorio.ps1 -Team red -Number 00
 .\src\scripts\detener-laboratorio.ps1
 ```
 
-Reemplaza `00` por el número deseado. Los retos indicados como Offline no inician contenedores.
+Replace `00` with the desired lab number. Labs marked Offline do not start containers.
 
-| # | Laboratorio | Dificultad | Profundidad | Minutos | Ejecución |
+| # | Lab | Difficulty | Depth | Minutes | Mode |
 |---:|---|---|---|---:|---|
-| 00 | [Patito: alcance y observación](00-patito/GUIA.md) | D1 | T0 | 15 min | Docker (`red-00`) |
-| 01 | [HTTP sin adivinar](01-principiante/GUIA.md) | D1 | T0 | 15 min | Docker (`red-01`) |
-| 02 | [Configuración de demostración](02-intermedio/GUIA.md) | D1 | T0 | 20 min | Docker (`red-02`) |
-| 03 | [Lectura de flujos offline](03-avanzado/GUIA.md) | D2 | T1 | 20 min | Offline |
-| 04 | [Hijacked Day: informe](04-hijacked-day/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 05 | [Inventario de cabeceras](05-cabeceras-http/GUIA.md) | D1 | T0 | 20 min | Docker (`red-05`) |
-| 06 | [Modelado de amenazas](06-modelado-amenazas/GUIA.md) | D2 | T1 | 25 min | Offline |
-| 07 | [Revisión de identidad](07-identidad-segura/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 08 | [Revisión de validación](08-validacion-entradas/GUIA.md) | D2 | T1 | 20 min | Offline |
-| 09 | [API: contrato documentado](09-api-contratos/GUIA.md) | D2 | T1 | 25 min | Offline |
-| 10 | [Segmentación: diseño](10-redes-segmentadas/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 11 | [DNS: análisis de registros](11-dns-forense/GUIA.md) | D2 | T1 | 20 min | Offline |
-| 12 | [BLE: lectura offline](12-ble-sintetico/GUIA.md) | D2 | T1 | 20 min | Offline |
-| 13 | [Codificación no es cifrado](13-codificacion/GUIA.md) | D1 | T0 | 15 min | Offline |
-| 14 | [Assembly estático](14-assembly-estatico/GUIA.md) | D1 | T0 | 30 min | Offline |
+| 00 | [Scope and observation](00-patito/GUIA.md) | D1 | T0 | 15 min | Docker (`red-00`) |
+| 01 | [HTTP without guessing](01-principiante/GUIA.md) | D1 | T0 | 15 min | Docker (`red-01`) |
+| 02 | [Demo configuration](02-intermedio/GUIA.md) | D1 | T0 | 20 min | Docker (`red-02`) |
+| 03 | [Offline flow analysis](03-avanzado/GUIA.md) | D2 | T1 | 20 min | Offline |
+| 04 | [Hijacked Day: reporting](04-hijacked-day/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 05 | [HTTP header inventory](05-cabeceras-http/GUIA.md) | D1 | T0 | 20 min | Docker (`red-05`) |
+| 06 | [Threat modeling](06-modelado-amenazas/GUIA.md) | D2 | T1 | 25 min | Offline |
+| 07 | [Identity review](07-identidad-segura/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 08 | [Input validation review](08-validacion-entradas/GUIA.md) | D2 | T1 | 20 min | Offline |
+| 09 | [Documented API contract](09-api-contratos/GUIA.md) | D2 | T1 | 25 min | Offline |
+| 10 | [Network segmentation design](10-redes-segmentadas/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 11 | [DNS log forensics](11-dns-forense/GUIA.md) | D2 | T1 | 20 min | Offline |
+| 12 | [Synthetic BLE records](12-ble-sintetico/GUIA.md) | D2 | T1 | 20 min | Offline |
+| 13 | [Encoding is not encryption](13-codificacion/GUIA.md) | D1 | T0 | 15 min | Offline |
+| 14 | [Static assembly analysis](14-assembly-estatico/GUIA.md) | D1 | T0 | 30 min | Offline |
 | 15 | [Cloud IAM tabletop](15-cloud-iam-tabletop/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 16 | [Configuración de contenedores](16-config-contenedores/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 17 | [Manejo de secretos](17-secretos-sinteticos/GUIA.md) | D1 | T0 | 25 min | Offline |
-| 18 | [Informe profesional](18-informe-profesional/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 19 | [Capstone Red: evaluación segura](19-capstone-red/GUIA.md) | D2 | T1 | 60 min | Offline |
-| 20 | [Matriz de autorización de API local](20-api-autorizacion/GUIA.md) | D2 | T2 | 90 min | Docker (`red-20`) |
-| 21 | [Handoff guiado de un hallazgo](21-handoff-guiado/GUIA.md) | D1 | T3 | 45 min | Docker (`red-21`) |
-| 22 | [Paquete de evidencia contradictoria](22-evidencia-ambigua/GUIA.md) | D4 | T1 | 120 min | Offline |
-| 23 | [Verificación multipunto local](23-verificacion-multipunto/GUIA.md) | D3 | T2 | 90 min | Docker (`red-23`) |
-| 24 | [Assessment integrado con handoff](24-assessment-integrado/GUIA.md) | D4 | T3 | 240 min | Docker (`red-24`) |
-| 25 | [Assessment de DMZ multi-zona](25-dmz-multizona/GUIA.md) | D4 | T2 | 120 min | Docker (`red-25`) |
-| 26 | [CTF original: análisis estático benigno](26-reverse-estatico/GUIA.md) | D3 | T1 | 75 min | Offline |
-| 27 | [Revisión de postura Kubernetes](27-kubernetes-postura/GUIA.md) | D4 | T1 | 90 min | Offline |
-| 28 | [Assessment de identidad cloud](28-cloud-identidad/GUIA.md) | D3 | T1 | 90 min | Offline |
-| 29 | [Capstone Red: DMZ, evidencia y retest](29-capstone-dmz/GUIA.md) | D4 | T3 | 240 min | Docker (`red-29`) |
+| 16 | [Container configuration review](16-config-contenedores/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 17 | [Synthetic secret handling](17-secretos-sinteticos/GUIA.md) | D1 | T0 | 25 min | Offline |
+| 18 | [Professional report](18-informe-profesional/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 19 | [Red capstone: safe assessment](19-capstone-red/GUIA.md) | D2 | T1 | 60 min | Offline |
+| 20 | [Local API authorization matrix](20-api-autorizacion/GUIA.md) | D2 | T2 | 90 min | Docker (`red-20`) |
+| 21 | [Guided finding handoff](21-handoff-guiado/GUIA.md) | D1 | T3 | 45 min | Docker (`red-21`) |
+| 22 | [Contradictory evidence package](22-evidencia-ambigua/GUIA.md) | D4 | T1 | 120 min | Offline |
+| 23 | [Local multi-point verification](23-verificacion-multipunto/GUIA.md) | D3 | T2 | 90 min | Docker (`red-23`) |
+| 24 | [Integrated assessment and handoff](24-assessment-integrado/GUIA.md) | D4 | T3 | 240 min | Docker (`red-24`) |
+| 25 | [Multi-zone DMZ assessment](25-dmz-multizona/GUIA.md) | D4 | T2 | 120 min | Docker (`red-25`) |
+| 26 | [Original CTF: benign static analysis](26-reverse-estatico/GUIA.md) | D3 | T1 | 75 min | Offline |
+| 27 | [Kubernetes posture review](27-kubernetes-postura/GUIA.md) | D4 | T1 | 90 min | Offline |
+| 28 | [Cloud identity assessment](28-cloud-identidad/GUIA.md) | D3 | T1 | 90 min | Offline |
+| 29 | [Red capstone: DMZ, evidence, and retest](29-capstone-dmz/GUIA.md) | D4 | T3 | 240 min | Docker (`red-29`) |

@@ -1,10 +1,12 @@
 param(
     [Parameter(Mandatory = $true)]
     [ValidateSet("red", "blue", "purple")]
+    [Alias("Team")]
     [string]$Equipo,
 
     [Parameter(Mandatory = $true)]
     [ValidatePattern("^\d{2}$")]
+    [Alias("Number")]
     [string]$Numero
 )
 
@@ -18,24 +20,24 @@ $metadataPath = Get-ChildItem -LiteralPath $labRoot -Directory |
     Select-Object -First 1
 
 if (-not $metadataPath) {
-    throw "No existe el laboratorio $Equipo/$Numero."
+    throw "Lab $Equipo/$Numero does not exist."
 }
 
 $lab = Get-Content -Raw -LiteralPath $metadataPath | ConvertFrom-Json
 if ($lab.team -ne $Equipo -or $lab.number -ne $Numero) {
-    throw "Los metadatos no coinciden con la ruta solicitada."
+    throw "Lab metadata does not match the requested path."
 }
 
-Write-Output "Laboratorio: $($lab.title)"
-Write-Output "Dificultad real: $($lab.difficulty)"
-Write-Output "Profundidad profesional: $($lab.professional_depth)"
-Write-Output "Ruta de certificación: $($lab.certification_track)"
+Write-Output "Lab: $($lab.title)"
+Write-Output "Lab difficulty: $($lab.difficulty)"
+Write-Output "Demonstrated professional depth: $($lab.professional_depth)"
+Write-Output "Suggested certification path: $($lab.certification_track)"
 if ($lab.certification_focus) {
-    Write-Output "Foco orientativo del reto: $($lab.certification_focus)"
+    Write-Output "Suggested lab focus: $($lab.certification_focus)"
 }
-Write-Output "Tiempo estimado: $($lab.estimated_minutes) minutos"
-Write-Output "Prerrequisitos: $($lab.prerequisites)"
-Write-Output "Modalidad: $($lab.mode)"
+Write-Output "Estimated time: $($lab.estimated_minutes) minutes"
+Write-Output "Prerequisites: $($lab.prerequisites)"
+Write-Output "Mode: $($lab.mode)"
 
 if ($lab.mode -eq "offline") {
     & $env:ComSpec /c 'docker info --format "{{.ServerVersion}}" >nul 2>nul'
@@ -43,46 +45,46 @@ if ($lab.mode -eq "offline") {
         Set-Location $root
         & docker compose down
         if ($LASTEXITCODE -ne 0) {
-            throw "No se pudieron detener los servicios anteriores del proyecto."
+            throw "Could not stop the project's previous services."
         }
     }
-    Write-Output "El laboratorio $Equipo/$Numero es offline/tabletop y no inicia contenedores."
-    Write-Output "Lee: $($metadataPath | Split-Path -Parent)\GUIA.md"
+    Write-Output "Lab $Equipo/$Numero is offline/tabletop and does not start containers."
+    Write-Output "Read: $($metadataPath | Split-Path -Parent)\GUIA.md"
     exit 0
 }
 
 if (-not $lab.compose_profile -or -not $lab.services -or $lab.services.Count -eq 0) {
-    throw "Falta el perfil o los servicios Compose del laboratorio."
+    throw "The lab is missing its Compose profile or services."
 }
 
 Set-Location $root
 & docker compose config --quiet
 if ($LASTEXITCODE -ne 0) {
-    throw "La configuración Compose no es válida."
+    throw "The Compose configuration is invalid."
 }
 
-Write-Output "Deteniendo los servicios anteriores de este proyecto para ejecutar un solo laboratorio..."
+Write-Output "Stopping this project's previous services so only one lab runs..."
 & docker compose down
 if ($LASTEXITCODE -ne 0) {
-    throw "No se pudieron detener los servicios anteriores del proyecto."
+    throw "Could not stop the project's previous services."
 }
 
 if ($lab.services -contains "blue-analyzer") {
     & docker compose --profile $lab.compose_profile run --rm blue-analyzer
     if ($LASTEXITCODE -ne 0) {
-        throw "Falló el analizador Blue del laboratorio."
+        throw "The lab's Blue analyzer failed."
     }
-    Write-Output "El analizador terminó; no dejó contenedores del laboratorio ejecutándose."
+    Write-Output "The analyzer finished; no lab containers remain running."
     exit 0
 }
 
 & docker compose --profile $lab.compose_profile up --build -d $lab.services
 if ($LASTEXITCODE -ne 0) {
-    throw "No se pudo iniciar el laboratorio $Equipo/$Numero."
+    throw "Could not start lab $Equipo/$Numero."
 }
 
-Write-Output "Laboratorio $Equipo/$Numero iniciado. Contenedores activos:"
+Write-Output "Lab $Equipo/$Numero started. Active containers:"
 & docker compose ps
 if ($LASTEXITCODE -ne 0) {
-    throw "No se pudo consultar el estado de los servicios."
+    throw "Could not query service status."
 }

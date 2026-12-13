@@ -1,5 +1,7 @@
-# Surrender — 00: Patito: triage de eventos
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La lectura sensible es simulada; se pide contexto antes de escalar. Artefacto de referencia: `../../src/laboratorio/blue/data/events.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 00: Duckling: event triage
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es leer eventos sintéticos y separar alerta de incidente confirmado.
+**Expected reasoning:** Sensitive reading is simulated; gather context before escalation. Reference artifact: `../../src/laboratorio/blue/data/events.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to read synthetic events and distinguish an alert from a confirmed incident.

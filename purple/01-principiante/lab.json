@@ -2,10 +2,10 @@
   "team": "purple",
   "number": "01",
   "folder": "01-principiante",
-  "title": "Prueba de aceptación web",
-  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "title": "Web acceptance test",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
   "certification_focus": "",
-  "objective": "Definir un test común para hallazgo y remediación.",
+  "objective": "Define one shared test for finding and remediation.",
   "artifact": "",
   "compose_profile": "purple-01",
   "services": [
@@ -14,9 +14,9 @@
   ],
   "mode": "container",
   "difficulty": "D2",
-  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
   "professional_depth": "T1",
-  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
   "estimated_minutes": 30,
-  "prerequisites": "Conocer criterios de aceptación y evidencia reproducible."
+  "prerequisites": "Know acceptance criteria and reproducible evidence."
 }

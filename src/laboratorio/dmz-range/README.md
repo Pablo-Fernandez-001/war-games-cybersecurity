@@ -1,25 +1,25 @@
-# Rango multi-zona: DMZ, aplicación y operación
+# Multi-zone range: DMZ, application, and operations
 
-Este rango reproduce una arquitectura pequeña con cuatro contenedores: dos gateways HTTP publicados únicamente en loopback y dos APIs privadas sin puertos del host. La DMZ y la zona de aplicación son redes Docker distintas, ambas `internal: true`; los gateways tienen acceso a ambas y cada API solo a la red de aplicación. El plano de operación usa `docker compose logs`, no una interfaz adicional en la red del laboratorio.
+This range models a small architecture with four containers: two HTTP gateways published only on loopback, and two private APIs with no host ports. The DMZ and application zone are separate Docker networks, both `internal: true`; gateways connect to both, while each API connects only to the application network. The operations plane uses `docker compose logs`, not an additional interface on the lab network.
 
-Para ahorrar recursos, `red/25` inicia solo el par de práctica (gateway y API); Blue/Purple 25 y los capstones 29 comparan las cuatro instancias. Cada contenedor tiene límites de 96 MiB y 0.25 CPU.
+To conserve resources, `red/25` starts only the practice pair (gateway and API); Blue/Purple 25 and capstones 29 compare all four instances. Each container is limited to 96 MiB of memory and 0.25 CPU.
 
 ```text
-Host 127.0.0.1:8084 ── Gateway de práctica ── API de práctica (privada)
-Host 127.0.0.1:8085 ── Gateway endurecido ── API de referencia (privada)
-                         DMZ                 Aplicación
+Host 127.0.0.1:8084 ── Practice gateway ── Practice API (private)
+Host 127.0.0.1:8085 ── Hardened gateway ── Reference API (private)
+                         DMZ                 Application
 ```
 
-La práctica contiene un único fallo intencional de autorización: una identidad sintética distinta al propietario puede leer un registro ficticio. La referencia devuelve `403` para identidad cruzada o anónima y conserva el acceso del propietario. No hay credenciales, datos reales, rutas arbitrarias, ejecución de comandos, explotación genérica ni salida a Internet.
+The practice target has one intentional authorization flaw: a synthetic identity different from the owner can read a fictional record. The reference returns `403` for cross-owner or anonymous requests while preserving owner access. There are no credentials, real data, arbitrary paths, command execution, generic exploitation, or Internet egress.
 
-Desde la raíz, el lanzador selecciona un perfil único:
+From the repository root, the launcher selects one profile:
 
 ```powershell
-.\src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 25
+.\src\scripts\iniciar-laboratorio.ps1 -Team red -Number 25
 python .\src\laboratorio\dmz-range\verify_matrix.py --mode practice
 ```
 
-Para comparar la práctica con la referencia, escoge `blue/25`, `purple/25` o el capstone `red|blue|purple/29` y ejecuta:
+To compare practice with the reference, select `blue/25`, `purple/25`, or capstone `red|blue|purple/29`, then run:
 
 ```powershell
 python .\src\laboratorio\dmz-range\verify_matrix.py --mode full
@@ -27,13 +27,13 @@ docker compose logs dmz-gateway-practice dmz-api-practice dmz-gateway-reference 
 .\src\scripts\detener-laboratorio.ps1
 ```
 
-El verificador no acepta host, puerto ni ruta como argumentos; solo envía cuatro casos conocidos a `127.0.0.1:8084` y, en modo `full`, `127.0.0.1:8085`. Los IDs de traza y todos los registros se etiquetan como sintéticos. Las APIs no tienen publicación al host; no cambies los enlaces de puertos ni añadas destinos.
+The verifier accepts no host, port, or path arguments; it sends only four known cases to `127.0.0.1:8084` and, in `full` mode, `127.0.0.1:8085`. Trace IDs and all records are synthetic. APIs have no host-published ports; do not change port bindings or add destinations.
 
-## Controles de contenedor
+## Container controls
 
-Los servicios se ejecutan sin privilegios, con `cap_drop: ALL`, `no-new-privileges`, filesystem de solo lectura y límites de memoria, CPU y procesos. No montan archivos del host ni el socket Docker. Las redes internas de Docker no sustituyen una VM/host dedicado ni autorizan probar otros sistemas. Si Docker no está disponible, los laboratorios siguen describiendo alcance y evidencia, pero no se debe fingir una validación de runtime.
+Services run unprivileged with `cap_drop: ALL`, `no-new-privileges`, read-only filesystems, and memory, CPU, and process limits. They do not mount host files or the Docker socket. Internal Docker networks do not replace a dedicated VM/host or authorize testing other systems. If Docker is unavailable, the labs still describe scope and evidence, but runtime validation must not be claimed.
 
-## Comprobaciones
+## Checks
 
 ```powershell
 python -m unittest discover -s .\src\laboratorio\dmz-range\tests -v

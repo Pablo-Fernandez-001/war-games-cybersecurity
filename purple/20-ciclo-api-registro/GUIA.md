@@ -1,25 +1,27 @@
-# 20 — Ciclo API: prueba, evento y corrección
+# 20 — API record cycle: test, event, fix
 
-**Equipo:** Purple Team de validación.  
-**Dificultad del reto:** D3 — Práctico: varios pasos independientes y resolución de problemas.  
-**Profundidad profesional demostrada:** T2 — Operativo local: tarea ejecutable con resultado y verificación reproducibles.  
-**Ruta de certificación orientativa:** MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 120 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** HTTP, lectura de JSON logs, pruebas automatizadas y los laboratorios Red/Blue 20.  
-**Objetivo:** Demostrar el ciclo Red→Blue→Purple en una API local de datos ficticios.
+**Team:** Purple Team validation.<br>
+**Lab difficulty:** D3 — Practical: multiple independent steps and problem-solving.<br>
+**Demonstrated professional depth:** T2 — Local operational practice: executable task with reproducible result and verification.<br>
+**Suggested certification path:** MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 120 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** HTTP, JSON log reading, automated tests, and Red/Blue 20.<br>
+**Objective:** Demonstrate the Red→Blue→Purple cycle on a local fictional-data API.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `purple-20`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo purple -Numero 20`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. API de práctica: `http://127.0.0.1:8082`. API de referencia corregida: `http://127.0.0.1:8083`. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/api-lab/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `purple-20`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team purple -Number 20`. The launcher stops other services in this project before starting this lab. Practice API: `http://127.0.0.1:8082`. Corrected reference API: `http://127.0.0.1:8083`. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/api-lab/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Ejecuta `python src\laboratorio\api-lab\compare_matrix.py`; correlaciona los resultados con `docker compose logs api-practice api-reference`, identifica el control faltante y valida que la referencia mantenga acceso propietario y deniegue el acceso cruzado.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Run `compare_matrix.py`; correlate results with Compose logs, identify the missing control, and verify the reference preserves owner access while denying cross-owner access.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

@@ -1,5 +1,7 @@
-# Surrender — 19: Capstone Red: evaluación segura
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** No hay acceso lateral, evasión ni extracción; se entrega un hallazgo reproducible y remediable. Artefacto de referencia: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 19: Red capstone: safe assessment
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es integrar alcance, observación y comunicación en una simulación.
+**Expected reasoning:** No lateral access, evasion, or extraction; provide a reproducible, remediable finding. Reference artifact: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to combine scope, observation, and communication in a simulation.

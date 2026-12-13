@@ -1,5 +1,7 @@
-# Surrender — 10: Segmentación: diseño
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El diagrama distingue host, loopback, red interna y `network_mode: none`.
+# Surrender — 10: Network segmentation design
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es analizar una topología autorizada sin probar otras redes.
+**Expected reasoning:** Distinguish host, loopback, internal networks, and `network_mode: none`.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to analyze an authorized topology without probing other networks.

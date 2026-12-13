@@ -1,5 +1,7 @@
-# Surrender — 00: Patito: Red ↔ Blue
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El comportamiento cambia de respuesta 200 con dato falso a 404 con controles defensivos.
+# Surrender — 00: Duckling: Red ↔ Blue
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es correlacionar una observación local con telemetría y control.
+**Expected reasoning:** Behavior changes from synthetic-data response 200 to controlled 404.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to correlate a local observation with telemetry and a control.

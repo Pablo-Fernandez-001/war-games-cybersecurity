@@ -1,5 +1,7 @@
-# Surrender — 12: Gestión de vulnerabilidades
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La prioridad no depende solo de una puntuación; se documenta riesgo y fecha.
+# Surrender — 12: Vulnerability management
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es priorizar hallazgos con contexto de negocio.
+**Expected reasoning:** Document risk and date; do not rely on a score alone.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to prioritize findings with business context.

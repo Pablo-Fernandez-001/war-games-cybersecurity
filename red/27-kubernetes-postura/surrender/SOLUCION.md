@@ -1,3 +1,5 @@
-# Surrender — R27: Postura Kubernetes
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-Los seis eventos son sintéticos. Prioriza el binding de alcance `cluster` con regla `*/*` (`kube-003/004`); después limita el token automático (`kube-002`), exige contexto no-root y deshabilita elevación (`kube-001`), verifica procedencia de imagen (`kube-005`) y define default-deny con excepciones mínimas (`kube-006`). Ningún evento demuestra abuso o acceso al clúster.
+# Surrender — R27: Kubernetes posture
+
+All six events are synthetic. Prioritize the cluster-scoped binding with a `*/*` rule (`kube-003/004`); then limit automatic tokens (`kube-002`), require a non-root context and disable escalation (`kube-001`), verify image provenance (`kube-005`), and define default-deny with minimal exceptions (`kube-006`). No event proves abuse or cluster access.

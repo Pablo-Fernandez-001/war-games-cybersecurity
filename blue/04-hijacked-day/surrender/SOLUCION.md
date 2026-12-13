@@ -1,5 +1,7 @@
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
+
 # Surrender — 04: Hijacked Day: triage
 
-**Razonamiento esperado:** La cronología conserva etiquetas sintéticas y no atribuye un actor. Artefacto de referencia: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+**Expected reasoning:** Preserve synthetic labels and do not attribute an actor. Reference artifact: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Use only data labeled synthetic.
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es construir una cronología de un caso ficticio.
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to build a timeline for a fictional case.

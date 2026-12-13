@@ -1,3 +1,5 @@
-# Surrender — B25: Detección en DMZ
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-Ejecuta la matriz fija y correlaciona los eventos gateway/API por `trace_id`. Para `dmz-cross-owner`, la práctica registra 200 y la referencia 403; `dmz-owner` permanece 200 en ambas. Distingue el estado observado del riesgo: la práctica autoriza una identidad cruzada. Los eventos registran identidad sintética, estado y traza, no el cuerpo del registro. Las APIs no tienen publicación al host.
+# Surrender — B25: DMZ detection
+
+Run the fixed matrix and correlate gateway/API events by `trace_id`. For `dmz-cross-owner`, practice records 200 and reference 403; `dmz-owner` remains 200 on both. Distinguish observed status from risk: practice permits a cross-owner identity. Events record synthetic identity, status, and trace, not the record body. APIs have no host-published ports.

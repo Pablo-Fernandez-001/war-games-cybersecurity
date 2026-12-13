@@ -1,25 +1,27 @@
-# 24 — Capstone D4/T3: evaluación y retest
+# 24 — D4/T3 integrated capstone: assessment and retest
 
-**Equipo:** Purple Team de validación.  
-**Dificultad del reto:** D4 — Avanzado: varios componentes, evidencia ambigua y decisiones con impacto.  
-**Profundidad profesional demostrada:** T3 — Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente.  
-**Ruta de certificación orientativa:** MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 240 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Completar Red/Blue/Purple 21–23 y validar retest independiente.  
-**Objetivo:** Integrar Red, Blue y Purple en una evaluación local con evidencia ambigua, mitigación y retest independiente.
+**Team:** Purple Team validation.<br>
+**Lab difficulty:** D4 — Advanced: multiple components, ambiguous evidence, and consequential decisions.<br>
+**Demonstrated professional depth:** T3 — Integrated: evidence across systems/roles, handoff, remediation, and independent retest.<br>
+**Suggested certification path:** MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 240 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Complete Red/Blue/Purple 21–23 and validate an independent retest.<br>
+**Objective:** Combine Red, Blue, and Purple in a local assessment with ambiguous evidence, remediation, and independent retest.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `purple-24`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo purple -Numero 24`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. Objetivo didáctico: `http://127.0.0.1:8080`. Referencia endurecida: `http://127.0.0.1:8081`. API de práctica: `http://127.0.0.1:8082`. API de referencia corregida: `http://127.0.0.1:8083`. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/cert-prep/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `purple-24`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team purple -Number 24`. The launcher stops other services in this project before starting this lab. Training target: `http://127.0.0.1:8080`. Hardened reference: `http://127.0.0.1:8081`. Practice API: `http://127.0.0.1:8082`. Corrected reference API: `http://127.0.0.1:8083`. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/cert-prep/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Completa `starter.py` para que solo el propietario pueda leer un registro; desde `purple/24-capstone-integrado` ejecuta `python -m unittest discover -s tests -v`; corre las matrices fijas de Red 24 y Purple 24, procesa el paquete con Blue 23, registra el handoff y verifica criterios positivos/negativos; entrega informe técnico y resumen ejecutivo.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Complete `starter.py` so only the owner can read a record; run unit tests, fixed Red/Purple matrices, Blue 23 parsing, handoff, and positive/negative checks; submit technical and executive reports.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

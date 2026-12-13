@@ -1,5 +1,7 @@
-# Surrender — 01: Prueba de aceptación web
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La verificación es repetible y no consulta ningún host fuera de loopback.
+# Surrender — 01: Web acceptance test
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es definir un test común para hallazgo y remediación.
+**Expected reasoning:** The test is repeatable and contacts no host outside loopback.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to define one shared test for finding and remediation.

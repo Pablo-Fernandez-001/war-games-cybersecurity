@@ -1,25 +1,27 @@
-# 24 — Assessment integrado con handoff
+# 24 — Integrated assessment and handoff
 
-**Equipo:** Red Team autorizado.  
-**Dificultad del reto:** D4 — Avanzado: varios componentes, evidencia ambigua y decisiones con impacto.  
-**Profundidad profesional demostrada:** T3 — Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente.  
-**Ruta de certificación orientativa:** CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 240 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Completar Red/Blue/Purple 21–23 y producir evidencia reproducible.  
-**Objetivo:** Integrar alcance, evidencia web/API, incertidumbre y coordinación de retest en un ejercicio local.
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D4 — Advanced: multiple components, ambiguous evidence, and consequential decisions.<br>
+**Demonstrated professional depth:** T3 — Integrated: evidence across systems/roles, handoff, remediation, and independent retest.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 240 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Complete Red/Blue/Purple 21–23 and produce reproducible evidence.<br>
+**Objective:** Combine scope, web/API evidence, uncertainty, and coordinated retest in a local exercise.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `red-24`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 24`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. Objetivo didáctico: `http://127.0.0.1:8080`. API de práctica: `http://127.0.0.1:8082`. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/cert-prep/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `red-24`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team red -Number 24`. The launcher stops other services in this project before starting this lab. Training target: `http://127.0.0.1:8080`. Practice API: `http://127.0.0.1:8082`. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/cert-prep/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. En red-24 ejecuta `python src\laboratorio\cert-prep\verify_controls.py --practice`, correlaciona sus trazas con el paquete sintético y redacta un hallazgo reproducible; entrega el caso a Blue 24 y completa el retest Purple 24 contra los servicios corregidos.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. In `red-24`, run the fixed verifier, correlate traces only with the synthetic package, write a reproducible finding, hand it to Blue 24, and complete Purple 24 retest.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

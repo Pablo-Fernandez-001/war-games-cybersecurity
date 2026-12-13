@@ -1,46 +1,48 @@
-# Ruta Purple Team de validación
+# Purple Team validation track
 
-Hay 30 laboratorios numerados. El número no implica que la dificultad suba estrictamente de uno al siguiente. Cada reto tiene su guía y la solución con spoilers en `surrender/SOLUCION.md`.
-`D1–D4` estima complejidad; `T0–T3` estima profundidad demostrada. No son equivalencias oficiales NICE, SFIA, CREST u OSCP. Los primeros 20 son mayormente análisis guiado/documental (`D1/D2`, `T0/T1`). Los laboratorios 21–24 añaden una tarea guiada integrada (`D1/T3`), análisis ambiguo sin operación (`D4/T1`), práctica verificable (`D3/T2`) y un capstone multi-componente (`D4/T3`). Las clasificaciones 21–24 son provisionales hasta probar el runtime y pilotear la rúbrica. Los 25–29 añaden DMZ multi-zona, Kubernetes, identidad cloud y AI; sus ratings también son provisionales y no equivalen a certificaciones.
+**Spanish:** [README.es.md](README.es.md)
 
-Para escoger un reto ejecutable con Docker, usa desde la raíz:
+This track contains 30 numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUCION.md`.
+`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications.
+
+To select a Docker lab, run from the repository root:
 
 ```powershell
-.\src\scripts\iniciar-laboratorio.ps1 -Equipo purple -Numero 00
+.\src\scripts\iniciar-laboratorio.ps1 -Team purple -Number 00
 .\src\scripts\detener-laboratorio.ps1
 ```
 
-Reemplaza `00` por el número deseado. Los retos indicados como Offline no inician contenedores.
+Replace `00` with the desired lab number. Labs marked Offline do not start containers.
 
-| # | Laboratorio | Dificultad | Profundidad | Minutos | Ejecución |
+| # | Lab | Difficulty | Depth | Minutes | Mode |
 |---:|---|---|---|---:|---|
-| 00 | [Patito: Red ↔ Blue](00-patito/GUIA.md) | D2 | T1 | 25 min | Docker (`purple-00`) |
-| 01 | [Prueba de aceptación web](01-principiante/GUIA.md) | D2 | T1 | 30 min | Docker (`purple-01`) |
-| 02 | [Validación de hardening](02-intermedio/GUIA.md) | D2 | T1 | 35 min | Docker (`purple-02`) |
-| 03 | [Correlación de eventos](03-avanzado/GUIA.md) | D2 | T1 | 35 min | Docker (`purple-03`) |
-| 04 | [Hijacked Day: coordinación](04-hijacked-day/GUIA.md) | D2 | T1 | 60 min | Offline |
-| 05 | [Validación de flujos](05-flujos-y-alertas/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 06 | [BLE y privacidad](06-ble-privacidad/GUIA.md) | D2 | T1 | 20 min | Offline |
-| 07 | [Decodificación controlada](07-codificacion-segura/GUIA.md) | D1 | T0 | 15 min | Offline |
-| 08 | [Revisión assembly](08-analisis-estatico/GUIA.md) | D1 | T0 | 30 min | Offline |
-| 09 | [Datos mínimos](09-datos-minimos/GUIA.md) | D2 | T1 | 25 min | Offline |
-| 10 | [Revisión de segmentación](10-segmentacion/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 11 | [Identidad y alertas](11-identidad-y-alertas/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 12 | [Recuperación verificable](12-copias-y-recuperacion/GUIA.md) | D2 | T1 | 40 min | Offline |
-| 13 | [Controles Cloud](13-cloud-controles/GUIA.md) | D2 | T1 | 35 min | Offline |
-| 14 | [Política web](14-politica-web/GUIA.md) | D1 | T0 | 25 min | Docker (`purple-14`) |
-| 15 | [Cobertura de telemetría](15-telemetria/GUIA.md) | D2 | T1 | 35 min | Offline |
-| 16 | [Priorización de hallazgos](16-priorizacion/GUIA.md) | D2 | T1 | 35 min | Offline |
-| 17 | [Respuesta coordinada](17-respuesta-coordinada/GUIA.md) | D2 | T1 | 50 min | Offline |
-| 18 | [Pruebas de regresión](18-regresion/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 19 | [Capstone Purple: día de incidente](19-capstone-purple/GUIA.md) | D2 | T1 | 60 min | Offline |
-| 20 | [Ciclo API: prueba, evento y corrección](20-ciclo-api-registro/GUIA.md) | D3 | T2 | 120 min | Docker (`purple-20`) |
-| 21 | [Ciclo guiado Red→Blue→Purple](21-ciclo-guiado/GUIA.md) | D1 | T3 | 60 min | Docker (`purple-21`) |
-| 22 | [Revisión Purple de evidencia ambigua](22-revision-ambigua/GUIA.md) | D4 | T1 | 120 min | Offline |
-| 23 | [Regresión multipunto](23-regresion-multipunto/GUIA.md) | D3 | T2 | 90 min | Docker (`purple-23`) |
-| 24 | [Capstone D4/T3: evaluación y retest](24-capstone-integrado/GUIA.md) | D4 | T3 | 240 min | Docker (`purple-24`) |
-| 25 | [Purple: validación independiente de DMZ](25-purple-dmz/GUIA.md) | D4 | T3 | 180 min | Docker (`purple-25`) |
-| 26 | [Fix-the-Flag original: hardening Kubernetes](26-fix-the-flag-kubernetes/GUIA.md) | D3 | T1 | 90 min | Offline |
-| 27 | [Purple: ciclo de identidad cloud](27-ciclo-identidad-cloud/GUIA.md) | D4 | T1 | 90 min | Offline |
-| 28 | [Validación Purple de controles AI](28-validacion-ai/GUIA.md) | D3 | T1 | 75 min | Offline |
-| 29 | [Capstone Purple: rango multi-zona](29-capstone-rango-integrado/GUIA.md) | D4 | T3 | 240 min | Docker (`purple-29`) |
+| 00 | [Duckling: Red ↔ Blue](00-patito/GUIA.md) | D2 | T1 | 25 min | Docker (`purple-00`) |
+| 01 | [Web acceptance test](01-principiante/GUIA.md) | D2 | T1 | 30 min | Docker (`purple-01`) |
+| 02 | [Hardening validation](02-intermedio/GUIA.md) | D2 | T1 | 35 min | Docker (`purple-02`) |
+| 03 | [Event correlation](03-avanzado/GUIA.md) | D2 | T1 | 35 min | Docker (`purple-03`) |
+| 04 | [Hijacked Day: coordination](04-hijacked-day/GUIA.md) | D2 | T1 | 60 min | Offline |
+| 05 | [Flow validation](05-flujos-y-alertas/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 06 | [BLE and privacy](06-ble-privacidad/GUIA.md) | D2 | T1 | 20 min | Offline |
+| 07 | [Controlled decoding](07-codificacion-segura/GUIA.md) | D1 | T0 | 15 min | Offline |
+| 08 | [Assembly review](08-analisis-estatico/GUIA.md) | D1 | T0 | 30 min | Offline |
+| 09 | [Data minimization](09-datos-minimos/GUIA.md) | D2 | T1 | 25 min | Offline |
+| 10 | [Segmentation review](10-segmentacion/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 11 | [Identity and alerts](11-identidad-y-alertas/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 12 | [Verifiable recovery](12-copias-y-recuperacion/GUIA.md) | D2 | T1 | 40 min | Offline |
+| 13 | [Cloud controls](13-cloud-controles/GUIA.md) | D2 | T1 | 35 min | Offline |
+| 14 | [Web policy](14-politica-web/GUIA.md) | D1 | T0 | 25 min | Docker (`purple-14`) |
+| 15 | [Telemetry coverage](15-telemetria/GUIA.md) | D2 | T1 | 35 min | Offline |
+| 16 | [Finding prioritization](16-priorizacion/GUIA.md) | D2 | T1 | 35 min | Offline |
+| 17 | [Coordinated response](17-respuesta-coordinada/GUIA.md) | D2 | T1 | 50 min | Offline |
+| 18 | [Regression tests](18-regresion/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 19 | [Purple capstone: incident day](19-capstone-purple/GUIA.md) | D2 | T1 | 60 min | Offline |
+| 20 | [API record cycle: test, event, fix](20-ciclo-api-registro/GUIA.md) | D3 | T2 | 120 min | Docker (`purple-20`) |
+| 21 | [Guided Red→Blue→Purple cycle](21-ciclo-guiado/GUIA.md) | D1 | T3 | 60 min | Docker (`purple-21`) |
+| 22 | [Purple review of ambiguous evidence](22-revision-ambigua/GUIA.md) | D4 | T1 | 120 min | Offline |
+| 23 | [Multi-point regression](23-regresion-multipunto/GUIA.md) | D3 | T2 | 90 min | Docker (`purple-23`) |
+| 24 | [D4/T3 integrated capstone: assessment and retest](24-capstone-integrado/GUIA.md) | D4 | T3 | 240 min | Docker (`purple-24`) |
+| 25 | [Purple: independent DMZ validation](25-purple-dmz/GUIA.md) | D4 | T3 | 180 min | Docker (`purple-25`) |
+| 26 | [Original Fix-the-Flag: Kubernetes hardening](26-fix-the-flag-kubernetes/GUIA.md) | D3 | T1 | 90 min | Offline |
+| 27 | [Purple cloud identity cycle](27-ciclo-identidad-cloud/GUIA.md) | D4 | T1 | 90 min | Offline |
+| 28 | [Purple validation of AI controls](28-validacion-ai/GUIA.md) | D3 | T1 | 75 min | Offline |
+| 29 | [Purple capstone: multi-zone range](29-capstone-rango-integrado/GUIA.md) | D4 | T3 | 240 min | Docker (`purple-29`) |

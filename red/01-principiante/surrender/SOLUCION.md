@@ -1,5 +1,7 @@
-# Surrender — 01: HTTP sin adivinar
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Las dos rutas documentadas son evidencia reproducible; no es necesario buscar rutas adicionales.
+# Surrender — 01: HTTP without guessing
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es documentar respuestas de rutas expresamente conocidas.
+**Expected reasoning:** The two documented routes provide reproducible evidence; do not enumerate others.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to document responses from explicitly known routes.

@@ -1,5 +1,7 @@
-# Surrender — 01: Línea base web
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El patrón requiere triage pero no prueba una brecha real. Artefacto de referencia: `../../src/laboratorio/blue/data/events.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 01: Web baseline
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es reconocer eventos normales y anómalos en registros de práctica.
+**Expected reasoning:** The pattern merits triage but does not prove a real breach. Reference artifact: `../../src/laboratorio/blue/data/events.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to recognize normal and anomalous events in practice logs.

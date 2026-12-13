@@ -1,5 +1,7 @@
-# Surrender — 08: Revisión assembly
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El consenso describe una suma; se anotan límites del análisis. Artefacto de referencia: `../../src/laboratorio/sintetico/reverse/suma_x86_64.s`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 08: Assembly review
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es revisar interpretación independiente de un ejemplo benigno.
+**Expected reasoning:** Describe an addition function and note analysis limits. Reference artifact: `../../src/laboratorio/sintetico/reverse/suma_x86_64.s`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to review an independent interpretation of a benign example.

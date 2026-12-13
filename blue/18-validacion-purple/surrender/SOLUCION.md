@@ -1,5 +1,7 @@
-# Surrender — 18: Validación Purple
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Un test cubre positivo y negativo y mantiene alcance local.
+# Surrender — 18: Purple validation
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es comprobar detección y mitigación con un caso repetible.
+**Expected reasoning:** Cover positive and negative tests within local scope.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to check detection and mitigation with a repeatable case.

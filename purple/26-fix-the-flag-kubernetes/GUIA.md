@@ -1,26 +1,28 @@
-# 26 — Fix-the-Flag original: hardening Kubernetes
+# 26 — Original Fix-the-Flag: Kubernetes hardening
 
-**Equipo:** Purple Team de validación.  
-**Dificultad del reto:** D3 — Práctico: varios pasos independientes y resolución de problemas.  
-**Profundidad profesional demostrada:** T1 — Muestra de trabajo: análisis acotado; la operación completa no se demuestra.  
-**Ruta de certificación orientativa:** MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
-**Foco orientativo del reto:** Formato CTF/Fix-the-Flag original inspirado en eventos públicos; hardening, no equivalencia de credencial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 90 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer manifiestos Kubernetes, RBAC y controles de workload.  
-**Objetivo:** Convertir una revisión de postura sintética en controles preventivos, evidencia de auditoría y prueba de regresión.
+**Team:** Purple Team validation.<br>
+**Lab difficulty:** D3 — Practical: multiple independent steps and problem-solving.<br>
+**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Suggested certification path:** MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
+**Suggested lab focus:** Original CTF/Fix-the-Flag format inspired by public events; hardening, not credential equivalence.<br>
 
-## Preparación
+**Estimated time:** 90 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know Kubernetes manifests, RBAC, and workload controls.<br>
+**Objective:** Turn synthetic posture findings into preventive controls, audit evidence, and regression tests.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado. Artefacto: `../../src/laboratorio/cert-prep/evidence/kubernetes-audit.jsonl`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/laboratorio/cert-prep/evidence/kubernetes-audit.jsonl`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Usa `kubernetes-audit.jsonl`; propone el manifiesto endurecido y un test de aceptación por cada hallazgo, sin levantar clúster ni copiar retos de terceros.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Use `kubernetes-audit.jsonl`; propose hardened manifests and an acceptance test per finding without starting a cluster or copying challenges.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

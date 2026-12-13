@@ -1,5 +1,7 @@
-# Surrender — 16: Configuración de contenedores
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Los servicios no usan modo privilegiado, socket Docker ni puertos públicos.
+# Surrender — 16: Container configuration review
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es inspeccionar configuración local de compose.
+**Expected reasoning:** Services use no privileged mode, Docker socket, or public ports.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to inspect local compose configuration.

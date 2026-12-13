@@ -1,5 +1,7 @@
-# Surrender — 17: Ajuste de alertas
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La regla distingue health-check de la lectura simulada y explica la decisión. Artefacto de referencia: `../../src/laboratorio/blue/data/events.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 17: Alert tuning
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es reducir falsos positivos con casos benignos sintéticos.
+**Expected reasoning:** Distinguish health-checks from simulated reads and explain the decision. Reference artifact: `../../src/laboratorio/blue/data/events.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to reduce false positives with synthetic benign cases.

@@ -1,3 +1,5 @@
-# Surrender — P28: Validación Purple de AI
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-Los tests positivos deben permitir una recuperación dentro del tenant y una herramienta autorizada. Los negativos deben denegar cruce de tenant y herramienta no autorizada, redactar email/ID de cuenta y escalar cuando falte contexto. Relaciona cada decisión con logs `ai-002` a `ai-006`; no incluyas prompts de evasión ni datos personales.
+# Surrender — P28: Purple AI validation
+
+Positive tests should allow retrieval within the tenant and an authorized tool. Negative tests should deny cross-tenant access and unauthorized tools, redact email/account IDs, and escalate missing context. Link each decision to logs `ai-002` through `ai-006`; include no evasion prompts or personal data.

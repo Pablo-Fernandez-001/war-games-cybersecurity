@@ -1,5 +1,7 @@
-# Surrender — 13: Amenazas y controles
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La matriz separa prevención, detección, respuesta y limitaciones.
+# Surrender — 13: Threats and controls
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es mapear amenazas a controles preventivos y detectivos.
+**Expected reasoning:** Separate prevention, detection, response, and limitations.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to map threats to preventive and detective controls.

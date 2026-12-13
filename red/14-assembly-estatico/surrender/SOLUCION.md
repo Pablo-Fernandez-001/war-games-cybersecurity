@@ -1,5 +1,7 @@
-# Surrender — 14: Assembly estático
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La función suma dos enteros y retorna; la muestra no permite inferir comportamiento malicioso. Artefacto de referencia: `../../src/laboratorio/sintetico/reverse/suma_x86_64.s`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 14: Static assembly analysis
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es seguir registros y flujo de control en código benigno.
+**Expected reasoning:** The function adds two integers; the sample does not establish malicious behavior. Reference artifact: `../../src/laboratorio/sintetico/reverse/suma_x86_64.s`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to trace registers and control flow in benign code.

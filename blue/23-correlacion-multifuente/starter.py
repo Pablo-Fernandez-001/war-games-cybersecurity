@@ -1,2 +1,2 @@
 def correlate_sources(sources):
-    raise NotImplementedError("Completa la correlación de eventos sintéticos.")
+    raise NotImplementedError("Complete the synthetic event correlation.")

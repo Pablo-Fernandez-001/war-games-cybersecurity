@@ -8,10 +8,10 @@ def make_handler(secure=False):
         def do_GET(self):
             if self.path == "/":
                 body = (
-                    b"<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\">"
-                    b"<title>Objetivo de entrenamiento</title></head>"
-                    b"<body><main><h1>Objetivo de entrenamiento</h1>"
-                    b"<p>Datos sint\xc3\xa9ticos solamente.</p></main></body></html>"
+                    b"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
+                    b"<title>Training target</title></head>"
+                    b"<body><main><h1>Training target</h1>"
+                    b"<p>Synthetic data only.</p></main></body></html>"
                 )
                 content_type = "text/html; charset=utf-8"
                 status = 200

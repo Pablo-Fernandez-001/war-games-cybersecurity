@@ -1,26 +1,28 @@
-# 25 — Assessment de DMZ multi-zona
+# 25 — Multi-zone DMZ assessment
 
-**Equipo:** Red Team autorizado.  
-**Dificultad del reto:** D4 — Avanzado: varios componentes, evidencia ambigua y decisiones con impacto.  
-**Profundidad profesional demostrada:** T2 — Operativo local: tarea ejecutable con resultado y verificación reproducibles.  
-**Ruta de certificación orientativa:** CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
-**Foco orientativo del reto:** CCRTS/OSEP: alcance, arquitectura DMZ, hallazgo y retest; cobertura parcial y solo loopback.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 120 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer HTTP, redes Docker internas y límites de la topología DMZ local.  
-**Objetivo:** Evaluar un servicio local con gateway publicado solo en loopback y API privada.
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D4 — Advanced: multiple components, ambiguous evidence, and consequential decisions.<br>
+**Demonstrated professional depth:** T2 — Local operational practice: executable task with reproducible result and verification.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
+**Suggested lab focus:** CCRTS/OSEP topics: scope, DMZ architecture, finding, and retest; partial coverage, loopback only.<br>
 
-## Preparación
+**Estimated time:** 120 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know HTTP, internal Docker networks, and local DMZ boundaries.<br>
+**Objective:** Assess a local service with a loopback-only gateway and private API.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `red-25`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 25`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. Gateway de práctica de la DMZ: `http://127.0.0.1:8084`; la API backend no publica puertos. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/dmz-range/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `red-25`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team red -Number 25`. The launcher stops other services in this project before starting this lab. DMZ practice gateway: `http://127.0.0.1:8084`; the backend API publishes no ports. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/dmz-range/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Inicia red-25; dibuja DMZ y zona de aplicación desde Compose y ejecuta `python src\laboratorio\dmz-range\verify_matrix.py --mode practice`. No uses escáneres ni cambies el destino fijo.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Start `red-25`; diagram the DMZ/application zones from Compose and run `verify_matrix.py --mode practice`. Do not scan or change the fixed target.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

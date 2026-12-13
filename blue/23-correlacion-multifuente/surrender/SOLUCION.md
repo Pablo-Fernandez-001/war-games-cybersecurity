@@ -1,4 +1,6 @@
-# Surrender — B23: Correlación multifuente
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
+
+# Surrender — B23: Multi-source correlation
 
 ```python
 import json
@@ -75,4 +77,4 @@ def correlate_sources(sources):
     return results, stats
 ```
 
-La correlación exige simultáneamente `run_id` y `trace_id`; compartir solo un identificador entre práctica y referencia no demuestra que dos eventos pertenezcan a la misma ejecución. Los resultados no atribuyen intención ni prueban actividad fuera del paquete sintético.
+Correlation requires both `run_id` and `trace_id`; sharing only one identifier between practice and reference does not prove that events belong to the same run. Results do not attribute intent or prove activity outside the synthetic package.

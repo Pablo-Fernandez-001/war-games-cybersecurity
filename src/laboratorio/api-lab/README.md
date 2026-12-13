@@ -1,11 +1,11 @@
-# API de práctica (datos ficticios)
+# Practice API (fictional data)
 
-Servicio didáctico para `red/20` y `purple/20`. Solo usa dos registros sintéticos, dos tokens de laboratorio fijos y rutas GET de lectura. El modo inicial omite intencionalmente una comprobación de autorización entre registros; el modo `secure` incluye la política de referencia.
+Training service for `red/20` and `purple/20`. It uses two synthetic records, two fixed lab tokens, and read-only GET routes. The initial mode intentionally omits an authorization check between records; `secure` mode implements the reference policy.
 
-- `http://127.0.0.1:8082`: práctica con control incompleto.
-- `http://127.0.0.1:8083`: referencia corregida (solo en el perfil Purple 20).
-- `check_matrix.py`: pruebas fijas, sin host o ruta configurable.
-- `compare_matrix.py`: compara solo los dos puertos locales anteriores.
-- `tests/test_api.py`: pruebas unitarias del servidor.
+- `http://127.0.0.1:8082`: practice service with an incomplete control.
+- `http://127.0.0.1:8083`: corrected reference (only in the Purple 20 profile).
+- `check_matrix.py`: fixed tests with no configurable host or path.
+- `compare_matrix.py`: compares only the two local ports above.
+- `tests/test_api.py`: server unit tests.
 
-Todos los nombres, tokens y registros son falsos. No cambies los scripts para apuntar a otros sistemas. Los eventos impresos por el servicio omiten tokens y datos de registro.
+All names, tokens, and records are fictional. Do not modify scripts to target other systems. Service events omit tokens and record contents.

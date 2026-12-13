@@ -1,25 +1,27 @@
-# 12 — Gestión de vulnerabilidades
+# 12 — Vulnerability management
 
-**Equipo:** Blue Team defensivo.  
-**Dificultad del reto:** D2 — Aplicado: evidencia acotada y alternativas limitadas.  
-**Profundidad profesional demostrada:** T1 — Muestra de trabajo: análisis acotado; la operación completa no se demuestra.  
-**Ruta de certificación orientativa:** GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 35 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Comparar exposición, impacto y mitigación.  
-**Objetivo:** Priorizar hallazgos con contexto de negocio.
+**Team:** Defensive Blue Team.<br>
+**Lab difficulty:** D2 — Applied: bounded evidence and limited alternatives.<br>
+**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Suggested certification path:** GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 35 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Compare exposure, impact, and mitigation.<br>
+**Objective:** Prioritize findings with business context.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Ordena tres hallazgos ficticios por exposición, impacto, mitigación disponible y propietario.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Rank three fictional findings by exposure, impact, mitigation, and owner.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

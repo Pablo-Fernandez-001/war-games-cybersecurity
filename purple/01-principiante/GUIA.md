@@ -1,25 +1,27 @@
-# 01 — Prueba de aceptación web
+# 01 — Web acceptance test
 
-**Equipo:** Purple Team de validación.  
-**Dificultad del reto:** D2 — Aplicado: evidencia acotada y alternativas limitadas.  
-**Profundidad profesional demostrada:** T1 — Muestra de trabajo: análisis acotado; la operación completa no se demuestra.  
-**Ruta de certificación orientativa:** MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 30 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer criterios de aceptación y evidencia reproducible.  
-**Objetivo:** Definir un test común para hallazgo y remediación.
+**Team:** Purple Team validation.<br>
+**Lab difficulty:** D2 — Applied: bounded evidence and limited alternatives.<br>
+**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Suggested certification path:** MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 30 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know acceptance criteria and reproducible evidence.<br>
+**Objective:** Define one shared test for finding and remediation.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `purple-01`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo purple -Numero 01`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. Objetivo didáctico: `http://127.0.0.1:8080`. Referencia endurecida: `http://127.0.0.1:8081`. Detén el reto con `src\scripts\detener-laboratorio.ps1`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `purple-01`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team purple -Number 01`. The launcher stops other services in this project before starting this lab. Training target: `http://127.0.0.1:8080`. Hardened reference: `http://127.0.0.1:8081`. Stop the lab with `src\scripts\detener-laboratorio.ps1`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Acordar entre equipos resultado observado, señal esperada y evidencia de cierre.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Agree on observed result, expected signal, and closure evidence across teams.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

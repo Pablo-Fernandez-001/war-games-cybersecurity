@@ -1,5 +1,7 @@
-# Surrender — 09: Minimización de datos
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** No se registran secretos; solo se conservan campos necesarios durante plazo definido. Artefacto de referencia: `../../src/laboratorio/sintetico/datos/records.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 09: Data minimization
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es reducir riesgo de exposición en telemetría ficticia.
+**Expected reasoning:** Log no secrets; retain only necessary fields for a defined period. Reference artifact: `../../src/laboratorio/sintetico/datos/records.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to reduce exposure risk in fictional telemetry.

@@ -24,7 +24,7 @@ def check_case(record_id, token, expected_status):
         error.close()
         body = {}
     except URLError as error:
-        raise SystemExit(f"No responde el servicio local {BASE_URL}: {error.reason}")
+        raise SystemExit(f"Local service is not responding at {BASE_URL}: {error.reason}")
 
     passed = status == expected_status
     print(

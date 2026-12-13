@@ -1,5 +1,7 @@
-# Surrender — 02: Configuración de demostración
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La configuración pública y `debug` ilustran exposición; el dato está marcado como sintético.
+# Surrender — 02: Demo configuration
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es identificar una divulgación deliberada de datos ficticios.
+**Expected reasoning:** The public configuration and debug flag illustrate exposure; the value is marked synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to identify intentional disclosure of fictional data.

@@ -1,5 +1,7 @@
-# Surrender — 08: Investigación inicial
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se preservan registros, se valida el alcance y se evitan cambios destructivos. Artefacto de referencia: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 08: Initial incident investigation
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es practicar preservación de evidencia y escalamiento.
+**Expected reasoning:** Preserve logs, validate scope, and avoid destructive changes. Reference artifact: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to practice evidence preservation and escalation.

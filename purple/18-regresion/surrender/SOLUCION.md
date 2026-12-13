@@ -1,5 +1,7 @@
-# Surrender — 18: Pruebas de regresión
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La prueba comprueba comportamiento seguro y controles sin tráfico externo.
+# Surrender — 18: Regression tests
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es asegurar que un arreglo no reintroduce exposición.
+**Expected reasoning:** Test safe behavior and controls without external traffic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to ensure a fix does not reintroduce exposure.

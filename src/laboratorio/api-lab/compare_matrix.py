@@ -27,7 +27,7 @@ def status_for(base_url, record_id, token):
         error.close()
         return status
     except URLError as error:
-        raise SystemExit(f"No responde un objetivo local ({base_url}): {error.reason}")
+        raise SystemExit(f"Local target is not responding ({base_url}): {error.reason}")
 
 
 def main():

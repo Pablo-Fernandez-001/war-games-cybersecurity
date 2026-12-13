@@ -1,5 +1,7 @@
-# Surrender — 16: Revisión estática de código
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se analiza estáticamente; no se ejecuta ni se convierte en payload. Artefacto de referencia: `../../src/laboratorio/sintetico/reverse/suma_x86_64.s`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 16: Static code review
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es reconocer prácticas seguras en fuente pequeño e inocuo.
+**Expected reasoning:** Analyze statically; do not execute or turn it into a payload. Reference artifact: `../../src/laboratorio/sintetico/reverse/suma_x86_64.s`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to recognize safe practices in a small benign sample.

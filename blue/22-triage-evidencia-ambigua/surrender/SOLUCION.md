@@ -1,5 +1,7 @@
-# Surrender — 22: Triage de evidencia ambigua
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El análisis identifica el caso cruzado de práctica y la diferencia de versión/run_id; reporta qué evidencia adicional pediría antes de declarar incidente. Artefacto de referencia: `../../src/laboratorio/cert-prep/evidence`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 22: Ambiguous evidence triage
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es evaluar señales correlacionadas con timestamps y resultados parcialmente contradictorios.
+**Expected reasoning:** Identify the practice cross-owner case and version/run uncertainty; request more evidence before declaring an incident. Reference artifact: `../../src/laboratorio/cert-prep/evidence`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to assess correlated signals with partially conflicting timestamps and results.

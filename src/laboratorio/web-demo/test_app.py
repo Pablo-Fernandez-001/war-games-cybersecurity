@@ -41,7 +41,7 @@ class WebDemoTests(unittest.TestCase):
     def test_training_homepage(self):
         with urlopen(f"{self.base_urls[0]}/") as response:
             self.assertEqual(response.status, 200)
-            self.assertIn(b"Datos sint", response.read())
+            self.assertIn(b"Synthetic data", response.read())
 
     def test_config_uses_explicit_fake_value(self):
         with urlopen(f"{self.base_urls[0]}/public-config") as response:

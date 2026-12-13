@@ -1,25 +1,27 @@
-# 21 — Ciclo guiado Red→Blue→Purple
+# 21 — Guided Red→Blue→Purple cycle
 
-**Equipo:** Purple Team de validación.  
-**Dificultad del reto:** D1 — Guiado: operación conocida con pasos explícitos.  
-**Profundidad profesional demostrada:** T3 — Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente.  
-**Ruta de certificación orientativa:** MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 60 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer Red/Blue 20 y seguir el runbook de Purple 21.  
-**Objetivo:** Completar con runbook el ciclo de una prueba conocida, su señal defensiva, corrección y retest.
+**Team:** Purple Team validation.<br>
+**Lab difficulty:** D1 — Guided: known operation with explicit steps.<br>
+**Demonstrated professional depth:** T3 — Integrated: evidence across systems/roles, handoff, remediation, and independent retest.<br>
+**Suggested certification path:** MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 60 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know Red/Blue 20 and follow the Purple 21 runbook.<br>
+**Objective:** Complete a runbook-driven known test, defensive signal, fix, and retest.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `purple-21`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo purple -Numero 21`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. API de práctica: `http://127.0.0.1:8082`. API de referencia corregida: `http://127.0.0.1:8083`. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/api-lab/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `purple-21`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team purple -Number 21`. The launcher stops other services in this project before starting this lab. Practice API: `http://127.0.0.1:8082`. Corrected reference API: `http://127.0.0.1:8083`. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/api-lab/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Inicia el perfil purple-21 y desde la raíz ejecuta `python src\laboratorio\api-lab\compare_matrix.py`; relaciona cada resultado con el evento sintético y completa la ficha de handoff usando el orden indicado.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Start `purple-21`, run the fixed API comparison from the root, and match each result to synthetic events using the documented handoff order.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

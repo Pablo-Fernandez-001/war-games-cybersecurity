@@ -1,5 +1,7 @@
-# Surrender — 17: Manejo de secretos
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** No se copia ningún valor a sistemas externos; los secretos reales no deben estar en logs. Artefacto de referencia: `../../src/laboratorio/sintetico/datos/records.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 17: Synthetic secret handling
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es identificar valores ficticios y diseñar un flujo de manejo seguro.
+**Expected reasoning:** Do not copy values to external systems; real secrets must not appear in logs. Reference artifact: `../../src/laboratorio/sintetico/datos/records.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to identify fictional values and design a safe handling workflow.

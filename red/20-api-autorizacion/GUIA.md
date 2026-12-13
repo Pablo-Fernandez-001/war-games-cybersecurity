@@ -1,25 +1,27 @@
-# 20 — Matriz de autorización de API local
+# 20 — Local API authorization matrix
 
-**Equipo:** Red Team autorizado.  
-**Dificultad del reto:** D2 — Aplicado: evidencia acotada y alternativas limitadas.  
-**Profundidad profesional demostrada:** T2 — Operativo local: tarea ejecutable con resultado y verificación reproducibles.  
-**Ruta de certificación orientativa:** CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 90 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer HTTP, autenticación de laboratorio y criterios básicos de autorización.  
-**Objetivo:** Verificar cuatro decisiones de autorización en un objetivo local con identidades y registros ficticios.
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D2 — Applied: bounded evidence and limited alternatives.<br>
+**Demonstrated professional depth:** T2 — Local operational practice: executable task with reproducible result and verification.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 90 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know HTTP, lab authentication, and basic authorization criteria.<br>
+**Objective:** Verify four authorization decisions on a local target with fictional identities and records.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `red-20`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 20`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. API de práctica: `http://127.0.0.1:8082`. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/api-lab/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `red-20`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team red -Number 20`. The launcher stops other services in this project before starting this lab. Practice API: `http://127.0.0.1:8082`. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/api-lab/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Ejecuta `python src\laboratorio\api-lab\check_matrix.py`; clasifica cada respuesta con la matriz de acceso y documenta solo evidencia sintética. El código de salida distinto de cero es esperado si detecta el caso cruzado.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Run `python src\laboratorio\api-lab\check_matrix.py`; classify responses with the access matrix and document synthetic evidence. A nonzero exit is expected when the cross-owner case is detected.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

@@ -1,131 +1,134 @@
 # War Games Cybersecurity
 
-Laboratorio educativo y autocontenido para practicar ciberseguridad desde tres perspectivas profesionales: **Red Team, Blue Team y Purple Team**. Los ejercicios son originales, progresivos y están pensados para ejecutarse localmente con Docker o analizarse sin contenedores. El objetivo es aprender metodología, controles, análisis de evidencia y comunicación profesional, no probar sistemas de terceros.
+An original, self-contained cybersecurity learning range for practicing from three professional perspectives: **Red Team, Blue Team, and Purple Team**. The repository contains Docker-backed local targets, synthetic evidence, offline analysis exercises, and guided capstones. It teaches authorized assessment, defensive controls, incident analysis, and professional reporting—not how to target third-party systems.
 
-> **Alcance:** solo objetivos de práctica incluidos en este repositorio, datos sintéticos y puertos publicados en `127.0.0.1`. No uses las técnicas o herramientas de este laboratorio contra servicios, redes, cuentas o dispositivos ajenos.
+**Language:** English is primary. Spanish versions are available in [`README.es.md`](README.es.md), the team/lab `*.es.md` guides and solutions, and matching `src/*.es.md` reference pages.
 
-## Qué incluye
+> **Scope:** Use only the targets and synthetic artifacts included here. Network services bind to `127.0.0.1`; never direct tools or techniques from this range at an unrelated host, network, account, or device.
 
-- **90 laboratorios:** 30 por equipo, numerados `00–29`, desde ejercicios guiados hasta capstones multi-componente.
-- **Guía y solución para cada reto:** `GUIA.md`, `lab.json` con nivel y requisitos, y `surrender/SOLUCION.md` con spoilers.
-- **Selector de un solo laboratorio:** cada reto tiene perfil Compose propio; el lanzador muestra dificultad, profundidad y foco de certificación antes de iniciarlo.
-- **Ejercicios Docker y offline:** no hace falta levantar Docker para los análisis documentales y de artefactos sintéticos.
-- **Rango multi-zona:** el nuevo escenario DMZ separa gateway y API en redes Docker internas; las APIs no publican puertos y los gateways solo escuchan en loopback.
-- **Rutas profesionales orientativas:** cada laboratorio se relaciona con objetivos de certificaciones legítimas, sin afirmar equivalencia ni garantía de aprobación.
-- **Datos sintéticos:** eventos, identidades, registros, políticas y evidencias de práctica son ficticios.
+## What is included
 
-## Rutas por equipo
+- **90 original labs:** 30 per team, numbered `00–29`, from guided fundamentals to multi-component capstones.
+- **A guide, metadata, and spoiler solution for every lab:** `GUIA.md`, `lab.json`, and `surrender/SOLUCION.md`. The legacy filenames are retained for path compatibility; their content is in English.
+- **One-lab-at-a-time launcher:** it shows each lab's difficulty, demonstrated depth, prerequisites, and certification focus before starting its Compose profile.
+- **Docker and offline exercises:** analysis/tabletop labs need no containers; local web/API and segmented-network labs run in isolated Compose profiles.
+- **A multi-zone DMZ range:** loopback-only gateways, private APIs, separate internal Docker networks, and one fixed synthetic authorization flaw with a hardened reference.
+- **Certification-oriented practice:** labs map to relevant professional objectives without claiming issuer equivalence or guaranteed exam preparation.
+- **Synthetic-only evidence:** identities, records, policies, events, and scenarios are fictional.
 
-| Equipo | Enfoque | Ejemplos de ejercicios avanzados |
+## Tracks
+
+| Track | Focus | Advanced examples |
 |---|---|---|
-| `red/` | Alcance autorizado, revisión de controles, evaluación local, evidencias e informes. | Matriz fija de autorización, DMZ multi-zona, análisis estático benigno y assessment con handoff. |
-| `blue/` | Triage, correlación de eventos, detección, respuesta y análisis forense sintético. | Correlación de logs gateway/API, auditoría Kubernetes, cambios de identidad cloud y triage de servicio AI. |
-| `purple/` | Validar que una prueba sea observable, que el control corrija el hallazgo y que el retest cierre el ciclo. | Retest de la DMZ, hardening basado en evidencias, validación de identidad y capstone multi-zona. |
+| `red/` | Written scope, safe local assessment, evidence, and reporting. | Fixed authorization matrix, segmented DMZ review, benign static analysis, and assessment handoff. |
+| `blue/` | Triage, event correlation, detection, incident response, and synthetic forensic analysis. | Gateway/API log correlation, Kubernetes audit review, cloud identity changes, and AI-service triage. |
+| `purple/` | Validate that tests are observable, controls fix findings, and independent retests close the loop. | DMZ control validation, Kubernetes hardening, identity workflows, and integrated capstones. |
 
-Cada equipo tiene un índice en `red/README.md`, `blue/README.md` y `purple/README.md`. Para elegir un reto, revisa su nivel y requisitos antes de iniciarlo:
+Use the indexes at [`red/README.md`](red/README.md), [`blue/README.md`](blue/README.md), and [`purple/README.md`](purple/README.md). Before choosing a lab, review its guide and `lab.json`. For example:
 
 ```text
 red/25-dmz-multizona/GUIA.md
 red/25-dmz-multizona/lab.json
-red/25-dmz-multizona/surrender/SOLUCION.md  # contiene spoilers
+red/25-dmz-multizona/surrender/SOLUCION.md  # spoiler
 ```
 
-### Dificultad y profundidad
+### Difficulty and depth
 
-Los niveles **D1–D4** describen la complejidad del reto; **T0–T3**, la profundidad de trabajo que el ejercicio permite demostrar. Son escalas locales, no niveles oficiales ni conversiones a NICE, SFIA, CREST, OffSec o GIAC. Los niveles nuevos son provisionales hasta validar el runtime de Docker y pilotearlos con estudiantes. Consulta [`src/ESCALA.md`](src/ESCALA.md) para la rúbrica completa.
+**D1–D4** describe task complexity; **T0–T3** describe the depth of work the lab demonstrates. These are local rubrics, not official levels or conversions to NICE, SFIA, CREST, OffSec, or GIAC. New ratings remain provisional until Docker runtime validation and student piloting. See [`src/ESCALA.md`](src/ESCALA.md).
 
-## Requisitos
+## Requirements
 
-- Windows con PowerShell (las instrucciones siguientes usan rutas y scripts de PowerShell).
-- Docker Desktop con el motor de contenedores **Linux** y Docker Compose v2, solo para los laboratorios con contenedor.
-- Python 3, solo para ejecutar las pruebas locales, verificadores y el generador del catálogo.
+- Windows and PowerShell (commands below use PowerShell syntax).
+- Docker Desktop with the **Linux** container engine and Docker Compose v2 for containerized labs.
+- Python 3 for local tests, fixed-target verifiers, and regenerating the catalog.
 
-No hay dependencias Python externas para los servicios nuevos del rango DMZ. La primera compilación puede descargar la imagen base oficial `python:3.12-slim`.
+The new DMZ services use only Python's standard library. The first image build may download the official `python:3.12-slim` base image.
 
-## Inicio rápido
+## Quick start
 
-Clona el repositorio y entra en su directorio:
+Clone the repository and enter its folder:
 
 ```powershell
 git clone https://github.com/Pablo-Fernandez-001/war-games-cybersecurity.git
 Set-Location .\war-games-cybersecurity
 ```
 
-Inicia **un solo reto** por vez, indicando el equipo y un número de `00` a `29`:
+Start **one lab at a time**. Choose a track and a two-digit lab number from `00` through `29`:
 
 ```powershell
-.\src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 25
-.\src\scripts\iniciar-laboratorio.ps1 -Equipo blue -Numero 25
-.\src\scripts\iniciar-laboratorio.ps1 -Equipo purple -Numero 25
+.\src\scripts\iniciar-laboratorio.ps1 -Team red -Number 25
+.\src\scripts\iniciar-laboratorio.ps1 -Team blue -Number 25
+.\src\scripts\iniciar-laboratorio.ps1 -Team purple -Number 25
 ```
 
-El lanzador presenta el nivel D/T y la ruta de certificación del reto, detiene los servicios anteriores de este proyecto y activa su perfil exclusivo. Los laboratorios offline/tabletop muestran sus instrucciones y no levantan contenedores. Para cerrar el reto:
+The launcher prints the lab's D/T ratings and certification focus, stops previous services for this Compose project, and starts only the selected profile. Offline/tabletop labs display their guide and do not start containers. Stop a lab with:
 
 ```powershell
 .\src\scripts\detener-laboratorio.ps1
 ```
 
-No levantes todos los perfiles a la vez. En particular, `red/25` usa solo el par de práctica; los perfiles Blue/Purple 25 y los capstones 29 comparan práctica y referencia. Cada contenedor del rango DMZ tiene límites de 96 MiB de memoria y 0.25 CPU.
+Do not start every profile together. `red/25` starts only its two practice containers; Blue/Purple 25 and the 29 capstones compare practice and reference. Each DMZ container is limited to 96 MiB of memory and 0.25 CPU.
 
-### Ejemplo: rango DMZ
+### DMZ example
 
-El reto Red 25 inicia la práctica en `http://127.0.0.1:8084`. Ejecuta solo la matriz fija incluida en el proyecto:
+Red 25 starts the practice gateway at `http://127.0.0.1:8084`. Run only the supplied fixed matrix:
 
 ```powershell
 python .\src\laboratorio\dmz-range\verify_matrix.py --mode practice
 ```
 
-Blue/Purple 25 y los capstones 29 incluyen la referencia endurecida en `http://127.0.0.1:8085`:
+Blue/Purple 25 and all 29 capstones also start the hardened reference at `http://127.0.0.1:8085`:
 
 ```powershell
 python .\src\laboratorio\dmz-range\verify_matrix.py --mode full
 docker compose logs dmz-gateway-practice dmz-api-practice dmz-gateway-reference dmz-api-reference
 ```
 
-El verificador no acepta hosts ni puertos como argumentos; solo consulta los destinos loopback fijos. En la práctica, la identidad cruzada accede a un registro ficticio; la referencia devuelve `403`. Las APIs no tienen puertos publicados. La topología, los límites y los criterios de cierre están en [`src/laboratorio/dmz-range/README.md`](src/laboratorio/dmz-range/README.md).
+The verifier accepts no host or port arguments; it contacts only the fixed loopback targets. The practice API intentionally allows a synthetic cross-owner read; the reference returns `403`. Neither API is published directly to the host. See [`src/laboratorio/dmz-range/README.md`](src/laboratorio/dmz-range/README.md) for the topology and controls.
 
-## Estructura del repositorio
+## Repository layout
 
 ```text
-red/                         30 laboratorios Red Team
-blue/                        30 laboratorios Blue Team
-purple/                      30 laboratorios Purple Team
+red/                         30 Red Team labs
+blue/                        30 Blue Team labs
+purple/                      30 Purple Team labs
 src/
-  scripts/                   lanzador y generador del catálogo
+  scripts/                   one-lab launcher and catalog generator
   laboratorio/
-    web-demo/                aplicación didáctica y referencia web
-    api-lab/                 caso de autorización sintético
-    dmz-range/               gateways de loopback y APIs privadas
-    cert-prep/               casos y evidencias sintéticas multi-fuente
-    blue/                    eventos de práctica y analizador defensivo
-    sintetico/               muestras offline de red, BLE, assembly y más
-  CERTIFICACIONES.md         rutas objetivo, fuentes y límites de cobertura
-  ESCALA.md                  rúbrica local D/T
-  REGLAS.md                  alcance y controles de seguridad
-compose.yaml                 servicios, redes internas y perfiles por reto
-README.md                    esta guía
+    web-demo/                training web app and hardened reference
+    api-lab/                 synthetic authorization case
+    dmz-range/               loopback gateways and private APIs
+    cert-prep/               synthetic multi-source evidence
+    blue/                    sample events and defensive analyzer
+    sintetico/               offline network, BLE, assembly, and incident samples
+  CERTIFICACIONES.md         certification paths, sources, and coverage limits
+  ESCALA.md                  local D/T rubric
+  REGLAS.md                  scope and safety rules
+compose.yaml                 services, internal networks, and per-lab profiles
+README.md                    this guide (English)
+README.es.md                 Spanish project overview
 ```
 
-Los servicios de red se publican únicamente en `127.0.0.1:8080–8085`. Las redes Docker `dmz` y `application` son internas; las APIs del rango DMZ solo son alcanzables desde su gateway. Los contenedores no usan modo privilegiado, socket Docker ni montajes personales del host. El aislamiento de Docker reduce exposición, pero no sustituye una VM dedicada cuando se experimenta con software de riesgo.
+Services are published only on `127.0.0.1:8080–8085`. The Docker networks `dmz` and `application` are internal; the DMZ APIs are reachable only through their documented gateways. Containers do not run privileged, mount the Docker socket, or mount personal host folders. Docker reduces exposure but is not a substitute for a dedicated VM/host when handling risky software.
 
-## Certificaciones y eventos
+## Certifications and events
 
-Las rutas sugeridas incluyen **CREST CCRTS** y **OffSec OSEP/PEN-300** para Red; **GIAC GSE**, GCFA y GCIA para objetivos Blue/DFIR; y **MITRE ATT&CK Defender Purple Teaming Methodology** para Purple. Black Hat ofrece certificado de finalización para sus Trainings y exámenes adicionales solo en algunos cursos; no hay una certificación universal llamada “Black Hat”. Las prácticas 25–29 se inspiran en formatos públicos de CTF, talleres y hardening, pero son originales: no reproducen exámenes, flags ni materiales de cursos.
+Suggested references include **CREST CCRTS** and **OffSec OSEP/PEN-300** for Red; **GIAC GSE**, GCFA, and GCIA for broad Blue/DFIR goals; and **MITRE ATT&CK Defender Purple Teaming Methodology** for Purple. Black Hat provides training completion certificates and offers additional certification exams only for selected courses; there is no single universal “Black Hat” certification. Labs 25–29 use original exercises inspired by public CTF, workshop, and hardening formats; they do not reproduce exams, flags, or course material.
 
-Estas rutas son referencias de aprendizaje, no equivalencias oficiales ni promesas de aprobación. Revisa [`src/CERTIFICACIONES.md`](src/CERTIFICACIONES.md) para las fuentes de los emisores y las brechas de cobertura.
+These are learning references, not official equivalences or promises of passing. See [`src/CERTIFICACIONES.md`](src/CERTIFICACIONES.md) for issuer sources and coverage gaps.
 
-## Seguridad y límites
+## Safety boundaries
 
-- Practica solo en los servicios locales y artefactos incluidos en este repositorio; nunca apuntes herramientas a otro host, dominio, red, cuenta o dispositivo.
-- No se incluyen ransomware ejecutable, spyware, robo o exfiltración de credenciales/datos, persistencia, evasión ni automatización de movimiento lateral.
-- BLE, DNS, redes, identidad cloud, Kubernetes, AI, reverse engineering y respuesta a incidentes se cubren con datos sintéticos, análisis estático o ejercicios tabletop.
-- Detén el laboratorio si aparece tráfico fuera del objetivo, datos reales o un servicio que no reconoces.
+- Practice only against the included local services and artifacts. Do not aim tools at another host, domain, network, account, or device.
+- This project contains no executable ransomware, spyware, credential/data theft or exfiltration, persistence, evasion, or automated lateral movement.
+- BLE, DNS, networks, cloud identity, Kubernetes, AI, reverse engineering, and incident response use synthetic data, static analysis, or tabletop exercises.
+- Stop if traffic leaves the documented local target, real data appears, or an unfamiliar service starts.
 
-Lee [`src/REGLAS.md`](src/REGLAS.md) antes de practicar. El aislamiento de contenedores no convierte una prueba externa en autorizada.
+Read [`src/REGLAS.md`](src/REGLAS.md) before practicing. Container isolation does not grant authorization to test external systems.
 
-## Desarrollo y comprobaciones
+## Development and checks
 
-Desde la raíz del proyecto:
+From the repository root:
 
 ```powershell
 python .\src\scripts\generate_labs.py --refresh
@@ -135,6 +138,6 @@ python .\src\laboratorio\web-demo\test_app.py
 python -m unittest discover -s .\src\laboratorio\api-lab\tests -v
 ```
 
-Los starters de algunos laboratorios son deliberadamente incompletos: las pruebas de aceptación de esos retos pasan cuando el estudiante los resuelve. Consulta [`src/CONTRIBUTING.md`](src/CONTRIBUTING.md) para las pautas de aportes.
+Some student starters are intentionally incomplete; their acceptance tests pass after the challenge is solved. See [`src/CONTRIBUTING.md`](src/CONTRIBUTING.md) for contribution guidelines.
 
-**Licencia:** este repositorio todavía no incluye un archivo `LICENSE`. Hasta que se elija y añada una licencia, su publicación en GitHub no concede permisos adicionales de reutilización.
+**License:** no `LICENSE` file has been added yet. Until the project chooses a license, public availability on GitHub does not grant additional reuse permissions.

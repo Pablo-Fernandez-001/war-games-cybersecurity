@@ -1,3 +1,5 @@
-# Surrender — B26: Hunt Kubernetes
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-Ordena `kube-001` a `kube-006` por tiempo y agrupa por cluster, namespace y principal. La prioridad es regla `*/*` con alcance cluster (`kube-003/004`), seguida por elevación/token (`kube-001/002`), imagen sin firma (`kube-005`) y ausencia de default-deny (`kube-006`). Es señal de postura y no evidencia de explotación; anota qué logs de autorización y procedencia faltan.
+# Surrender — B26: Kubernetes hunt
+
+Sort `kube-001` through `kube-006` by time and group by cluster, namespace, and principal. Prioritize the cluster-scoped `*/*` rule (`kube-003/004`), then privilege/token settings (`kube-001/002`), unsigned image (`kube-005`), and missing default-deny (`kube-006`). This is posture evidence, not proof of exploitation; note missing authorization and provenance logs.

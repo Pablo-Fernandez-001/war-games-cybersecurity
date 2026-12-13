@@ -1,5 +1,7 @@
-# Surrender — 00: Patito: alcance y observación
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El objetivo autorizado es únicamente loopback; una observación no demuestra impacto fuera de ese alcance.
+# Surrender — 00: Scope and observation
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es practicar alcance y observación http permitida.
+**Expected reasoning:** The authorized target is loopback only; observation does not establish impact outside scope.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to practice written scope and permitted http observation.

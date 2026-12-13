@@ -1,5 +1,7 @@
-# Surrender — 06: BLE: telemetría
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** No se deduce ubicación ni identidad de registros ficticios. Artefacto de referencia: `../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 06: BLE telemetry
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es interpretar campos de anuncios sin capturar radio.
+**Expected reasoning:** Do not infer location or identity from fictional records. Reference artifact: `../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to interpret advertising fields without capturing radio traffic.

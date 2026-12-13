@@ -1,5 +1,7 @@
-# Surrender — 05: Flujos de red offline
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Tres rutas desconocidas en cuatro segundos merecen revisión, no atribución. Artefacto de referencia: `../../src/laboratorio/sintetico/red/flows.csv`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 05: Offline network flows
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es evaluar señales de tráfico a partir de metadatos ficticios.
+**Expected reasoning:** Three unknown routes in four seconds merit review, not attribution. Reference artifact: `../../src/laboratorio/sintetico/red/flows.csv`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to assess traffic signals from fictional metadata.

@@ -1,5 +1,7 @@
-# Surrender — 19: Capstone Purple: día de incidente
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se entrega informe trazable, mitigación, responsable ficticio y cierre. Artefacto de referencia: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 19: Purple capstone: incident day
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es integrar alcance, detección, respuesta y mejora en un tabletop.
+**Expected reasoning:** Deliver a traceable report, mitigation, fictional owner, and closure. Reference artifact: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to combine scope, detection, response, and improvement in a tabletop.

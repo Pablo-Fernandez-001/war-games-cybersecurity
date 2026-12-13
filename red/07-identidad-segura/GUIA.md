@@ -1,25 +1,27 @@
-# 07 — Revisión de identidad
+# 07 — Identity review
 
-**Equipo:** Red Team autorizado.  
-**Dificultad del reto:** D2 — Aplicado: evidencia acotada y alternativas limitadas.  
-**Profundidad profesional demostrada:** T1 — Muestra de trabajo: análisis acotado; la operación completa no se demuestra.  
-**Ruta de certificación orientativa:** CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 30 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer autenticación, MFA y sesiones.  
-**Objetivo:** Evaluar requisitos de autenticación y sesión de forma documental.
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D2 — Applied: bounded evidence and limited alternatives.<br>
+**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 30 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know authentication, MFA, and sessions.<br>
+**Objective:** Review authentication and session requirements on paper.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Revisa una política ficticia de MFA, expiración y recuperación; señala controles faltantes.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Assess a fictional MFA, expiration, and recovery policy; identify missing controls.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

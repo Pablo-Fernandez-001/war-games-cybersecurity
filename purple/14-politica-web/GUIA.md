@@ -1,25 +1,27 @@
-# 14 — Política web
+# 14 — Web policy
 
-**Equipo:** Purple Team de validación.  
-**Dificultad del reto:** D1 — Guiado: operación conocida con pasos explícitos.  
-**Profundidad profesional demostrada:** T0 — Exposición: reconocimiento o lectura guiada.  
-**Ruta de certificación orientativa:** MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 25 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer la función de CSP, nosniff y framing.  
-**Objetivo:** Validar una política de cabeceras sin introducir contenido ejecutable.
+**Team:** Purple Team validation.<br>
+**Lab difficulty:** D1 — Guided: known operation with explicit steps.<br>
+**Demonstrated professional depth:** T0 — Exposure: recognition or guided reading.<br>
+**Suggested certification path:** MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 25 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know the purpose of CSP, nosniff, and framing controls.<br>
+**Objective:** Validate header policy without introducing executable content.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `purple-14`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo purple -Numero 14`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. Referencia endurecida: `http://127.0.0.1:8081`. Detén el reto con `src\scripts\detener-laboratorio.ps1`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `purple-14`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team purple -Number 14`. The launcher stops other services in this project before starting this lab. Hardened reference: `http://127.0.0.1:8081`. Stop the lab with `src\scripts\detener-laboratorio.ps1`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Revisa CSP, nosniff y protección de framing en el servicio endurecido.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Review CSP, nosniff, and framing protection on the hardened service.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

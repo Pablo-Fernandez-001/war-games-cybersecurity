@@ -2,10 +2,10 @@
   "team": "blue",
   "number": "01",
   "folder": "01-principiante",
-  "title": "Línea base web",
-  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "title": "Web baseline",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
   "certification_focus": "",
-  "objective": "Reconocer eventos normales y anómalos en registros de práctica.",
+  "objective": "Recognize normal and anomalous events in practice logs.",
   "artifact": "../../src/laboratorio/blue/data/events.jsonl",
   "compose_profile": "blue-01",
   "services": [
@@ -13,9 +13,9 @@
   ],
   "mode": "container",
   "difficulty": "D1",
-  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "difficulty_label": "Guided: known operation with explicit steps",
   "professional_depth": "T0",
-  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "professional_depth_label": "Exposure: recognition or guided reading",
   "estimated_minutes": 20,
-  "prerequisites": "Leer eventos JSONL y distinguir tipos de evento."
+  "prerequisites": "Read JSONL events and distinguish event types."
 }

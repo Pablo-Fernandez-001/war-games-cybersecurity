@@ -1,5 +1,7 @@
-# Surrender — 18: Informe profesional
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El informe incluye alcance, severidad razonada y pasos de retest verificables.
+# Surrender — 18: Professional report
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es comunicar hallazgos con evidencia proporcional.
+**Expected reasoning:** Include scope, reasoned severity, and verifiable retest steps.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to communicate findings with proportional evidence.

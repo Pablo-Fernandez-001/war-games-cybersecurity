@@ -1,5 +1,7 @@
-# Surrender — 14: Política web
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La política es restrictiva para el objetivo estático y no rompe funciones necesarias.
+# Surrender — 14: Web policy
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es validar una política de cabeceras sin introducir contenido ejecutable.
+**Expected reasoning:** Keep policy restrictive for the static target without breaking required features.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to validate header policy without introducing executable content.

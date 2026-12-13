@@ -1,25 +1,27 @@
-# 16 — Revisión estática de código
+# 16 — Static code review
 
-**Equipo:** Blue Team defensivo.  
-**Dificultad del reto:** D1 — Guiado: operación conocida con pasos explícitos.  
-**Profundidad profesional demostrada:** T0 — Exposición: reconocimiento o lectura guiada.  
-**Ruta de certificación orientativa:** GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 20 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Leer instrucciones x86-64 sencillas.  
-**Objetivo:** Reconocer prácticas seguras en fuente pequeño e inocuo.
+**Team:** Defensive Blue Team.<br>
+**Lab difficulty:** D1 — Guided: known operation with explicit steps.<br>
+**Demonstrated professional depth:** T0 — Exposure: recognition or guided reading.<br>
+**Suggested certification path:** GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 20 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Read simple x86-64 instructions.<br>
+**Objective:** Recognize safe practices in a small benign sample.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado. Artefacto: `../../src/laboratorio/sintetico/reverse/suma_x86_64.s`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/laboratorio/sintetico/reverse/suma_x86_64.s`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Lee el ejemplo de assembly y explica función, registros y límites del análisis.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Read the assembly example and explain its function, registers, and analysis limits.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

@@ -2,10 +2,10 @@
   "team": "red",
   "number": "02",
   "folder": "02-intermedio",
-  "title": "Configuración de demostración",
-  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "title": "Demo configuration",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
   "certification_focus": "",
-  "objective": "Identificar una divulgación deliberada de datos ficticios.",
+  "objective": "Identify intentional disclosure of fictional data.",
   "artifact": "",
   "compose_profile": "red-02",
   "services": [
@@ -13,9 +13,9 @@
   ],
   "mode": "container",
   "difficulty": "D1",
-  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "difficulty_label": "Guided: known operation with explicit steps",
   "professional_depth": "T0",
-  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "professional_depth_label": "Exposure: recognition or guided reading",
   "estimated_minutes": 20,
-  "prerequisites": "Lectura básica de HTTP y JSON."
+  "prerequisites": "Basic HTTP and JSON reading."
 }

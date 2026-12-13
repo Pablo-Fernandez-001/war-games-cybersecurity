@@ -1,5 +1,7 @@
-# Surrender — 23: Regresión multipunto
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La referencia oculta la configuración sintética, permite lecturas propietarias y rechaza acceso cruzado/anónimo; las pruebas se limitan a cuatro puertos loopback fijos. Artefacto de referencia: `../../src/laboratorio/cert-prep/README.md`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 23: Multi-point regression
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es verificar controles positivos y negativos en dos aplicaciones locales.
+**Expected reasoning:** Reference hides synthetic configuration, allows owner reads, denies cross-owner/anonymous access, and uses only four fixed loopback ports. Reference artifact: `../../src/laboratorio/cert-prep/README.md`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to verify positive and negative controls across two local applications.

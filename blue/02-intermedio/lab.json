@@ -2,10 +2,10 @@
   "team": "blue",
   "number": "02",
   "folder": "02-intermedio",
-  "title": "Cabeceras y hardening",
-  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "title": "Headers and hardening",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
   "certification_focus": "",
-  "objective": "Verificar controles de una respuesta web local.",
+  "objective": "Verify controls in a local web response.",
   "artifact": "",
   "compose_profile": "blue-02",
   "services": [
@@ -13,9 +13,9 @@
   ],
   "mode": "container",
   "difficulty": "D1",
-  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "difficulty_label": "Guided: known operation with explicit steps",
   "professional_depth": "T0",
-  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "professional_depth_label": "Exposure: recognition or guided reading",
   "estimated_minutes": 20,
-  "prerequisites": "Conocer propósito de cabeceras HTTP."
+  "prerequisites": "Know the purpose of HTTP headers."
 }

@@ -1,5 +1,7 @@
-# Surrender — 10: Revisión de segmentación
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se distingue red interna del aislamiento de VM y del acceso loopback.
+# Surrender — 10: Segmentation review
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es contrastar diseño de red con exposición configurada.
+**Expected reasoning:** Distinguish internal networks from VM isolation and loopback access.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to compare network design with configured exposure.

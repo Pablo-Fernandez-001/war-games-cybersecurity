@@ -1,5 +1,7 @@
-# Surrender — 11: Identidad y alertas
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** No se usan credenciales ni se prueban cuentas; se define un test de control.
+# Surrender — 11: Identity and alerts
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es alinear control de identidad con señal de detección.
+**Expected reasoning:** Use no credentials or accounts; define a control test.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to align identity control with detection signals.

@@ -1,6 +1,8 @@
-# Surrender — P24: Capstone integrado
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-Implementa la política mínima en `starter.py`:
+# Surrender — P24: Integrated capstone
+
+Implement the minimum policy in `starter.py`:
 
 ```python
 def may_read_record(subject, owner):
@@ -13,10 +15,10 @@ def may_read_record(subject, owner):
     )
 ```
 
-Ejecuta las pruebas desde `purple/24-capstone-integrado`. Deben permitir lectura del propietario y denegar identidad vacía, propietario vacío y lectura cruzada. Después:
+Run the tests from `purple/24-capstone-integrado`. They should allow owner reads and deny empty identity, empty owner, and cross-owner reads. Then:
 
-1. Ejecuta `python src\laboratorio\cert-prep\verify_controls.py --full`.
-2. Procesa los eventos con la solución de Blue 23; correlaciona únicamente pares que coincidan en `run_id` y `trace_id`.
-3. Enlaza estados HTTP, política, eventos y flujos en el ticket; entrega el hallazgo a Blue y verifica el retest independiente.
+1. Run `python src\laboratorio\cert-prep\verify_controls.py --full`.
+2. Process events with the Blue 23 solution; correlate only pairs matching both `run_id` and `trace_id`.
+3. Link HTTP statuses, policy, events, and flows in the ticket; hand off the finding to Blue and verify the independent retest.
 
-Resultado esperado: la práctica registra el cruce 200 y la referencia lo deniega con 403; la ruta web sintética expuesta queda oculta en la referencia; propietario 200 y anónimo 401 se conservan. No atribuyas intención y no amplíes los destinos fijos del laboratorio.
+Expected result: practice logs cross-owner 200 and the reference denies it with 403; the exposed synthetic web route is hidden in the reference; owner 200 and anonymous 401 are preserved. Do not infer intent or expand the lab's fixed targets.

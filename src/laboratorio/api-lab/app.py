@@ -5,8 +5,8 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 
 RECORDS = {
-    "alice": {"owner": "alice", "note": "Registro sintético A"},
-    "bob": {"owner": "bob", "note": "Registro sintético B"},
+    "alice": {"owner": "alice", "note": "Synthetic record A"},
+    "bob": {"owner": "bob", "note": "Synthetic record B"},
 }
 TOKENS = {"LAB-TOKEN-ALICE": "alice", "LAB-TOKEN-BOB": "bob"}
 

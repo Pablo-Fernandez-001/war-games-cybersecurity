@@ -1,25 +1,27 @@
-# 24 — Respuesta integrada y retest
+# 24 — Integrated response and retest
 
-**Equipo:** Blue Team defensivo.  
-**Dificultad del reto:** D4 — Avanzado: varios componentes, evidencia ambigua y decisiones con impacto.  
-**Profundidad profesional demostrada:** T3 — Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente.  
-**Ruta de certificación orientativa:** GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 240 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Completar Blue/Red/Purple 21–23 y redactar un cierre verificable.  
-**Objetivo:** Conducir triage reproducible en varios servicios desde señal inicial hasta cierre y retest Purple.
+**Team:** Defensive Blue Team.<br>
+**Lab difficulty:** D4 — Advanced: multiple components, ambiguous evidence, and consequential decisions.<br>
+**Demonstrated professional depth:** T3 — Integrated: evidence across systems/roles, handoff, remediation, and independent retest.<br>
+**Suggested certification path:** GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 240 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Complete Blue/Red/Purple 21–23 and write a verifiable closure.<br>
+**Objective:** Lead reproducible triage across services through closure and Purple retest.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado. Artefacto: `../../src/laboratorio/cert-prep/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/laboratorio/cert-prep/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Ejecuta la solución del parser Blue 23 sobre el paquete, compara la matriz de Red 24, redacta cronología/impacto/contención reversible y entrega criterios de retest a Purple 24.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Run the Blue 23 parser solution on the package, compare Red 24's matrix, write timeline/impact/reversible containment, and hand retest criteria to Purple 24.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

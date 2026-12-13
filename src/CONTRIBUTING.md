@@ -1,24 +1,24 @@
-# Contribuir
+# Contributing
 
-Las contribuciones deben ser originales, reproducibles y seguras para un laboratorio local. El catálogo no copia máquinas, flags, textos ni soluciones de HTB, Black Hat, DEF CON u otras plataformas; toma como referencia únicamente formatos públicos de aprendizaje progresivo, ejercicios prácticos y rutas por rol.
+Contributions must be original, reproducible, and safe for a local training range. The catalog does not copy machines, flags, text, or solutions from HTB, Black Hat, DEF CON, or other platforms; it references only public formats for progressive learning, hands-on exercises, and role-based paths.
 
-## Para proponer un laboratorio
+## Proposing a lab
 
-1. Añade un directorio numerado dentro de `../red/`, `../blue/` o `../purple/`; por ejemplo `../red/25-nuevo-tema/`.
-2. Incluye `GUIA.md`, `lab.json` y `surrender/SOLUCION.md`. Describe nivel, objetivo, alcance, perfil Compose (si aplica), pasos, evidencia, limpieza y criterio de éxito.
-3. Incluye tareas Red, Blue y Purple o explica qué equipos participan y qué artefacto comparten.
-4. Incluye solución razonada en `surrender/`, datos 100% sintéticos y mitigación/retest.
-5. Si el laboratorio añade un servicio, limita puertos a `127.0.0.1`, redes a `internal: true`, privilegios, capacidades, procesos, memoria y CPU. No montes el host ni el socket de Docker.
+1. Add a numbered directory under `../red/`, `../blue/`, or `../purple/`; for example, `../red/25-new-topic/`.
+2. Include `GUIA.md`, `lab.json`, and `surrender/SOLUCION.md`. Document level, objective, scope, Compose profile (if applicable), steps, evidence, cleanup, and success criteria.
+3. Include Red, Blue, and Purple tasks, or explain which teams participate and what artifact they share.
+4. Include a reasoned solution in `surrender/`, 100% synthetic data, and remediation/retest guidance.
+5. For a new service, bind ports to `127.0.0.1`; use `internal: true` networks; constrain privileges, capabilities, processes, memory, and CPU. Do not mount the host or Docker socket.
 
-## No aceptar
+## Do not contribute
 
-- Malware funcional, ransomware, spyware, robo de credenciales, exfiltración, persistencia, evasión o movimiento lateral automatizado.
-- Instrucciones que alcancen redes, cuentas, radios, dispositivos o servicios externos.
-- Datos personales, secretos, muestras reales sin licencia/procedencia clara o contenido copiado de terceros.
-- Contenedores privilegiados, host networking, puertos públicos, Docker socket o descargas/ejecuciones de payloads externos.
+- Functional malware, ransomware, spyware, credential theft, exfiltration, persistence, evasion, or automated lateral movement.
+- Instructions that reach external networks, accounts, radios, devices, or services.
+- Personal data, secrets, real samples without clear provenance/licensing, or copied third-party content.
+- Privileged containers, host networking, public ports, the Docker socket, or downloads/execution of external payloads.
 
-## Comprobaciones locales
+## Local checks
 
-Desde la raíz del proyecto, ejecuta `python src\scripts\generate_labs.py`, `docker compose config`, las pruebas de `web-demo`, `api-lab\tests`, `blue\23-correlacion\tests` y `src\laboratorio\dmz-range\tests`. Verifica que los perfiles inicien un solo laboratorio, que el gateway solo publique loopback, que las APIs privadas no tengan puertos y que todos los enlaces relativos y carpetas `surrender/` existan. Los parsers Blue 20 y 23 empiezan incompletos; sus pruebas deben pasar tras implementar cada reto. No añadas dependencias sin necesidad.
+From the project root, run `python src\scripts\generate_labs.py`, `docker compose config`, and the tests under `web-demo`, `api-lab\tests`, `blue\23-correlacion\tests`, and `src\laboratorio\dmz-range\tests`. Verify that profiles start only one lab, gateways publish loopback only, private APIs have no published ports, and relative links and `surrender/` folders exist. Blue parser starters 20 and 23 are intentionally incomplete; their tests should pass after completing each challenge. Avoid unnecessary dependencies.
 
-Antes de publicar en comunidad, el proyecto necesita escoger y añadir una licencia compatible con todos los aportes y dependencias; este repositorio aún no declara una licencia.
+Before community publication, the project must choose and add a license compatible with all contributions and dependencies; this repository does not yet declare a license.

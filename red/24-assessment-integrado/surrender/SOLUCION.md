@@ -1,5 +1,7 @@
-# Surrender — 24: Assessment integrado con handoff
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se conserva evidencia mínima, se distingue práctica de referencia, el handoff tiene criterio de cierre y el retest confirma propietario permitido, acceso cruzado denegado y rutas web endurecidas. Artefacto de referencia: `../../src/laboratorio/cert-prep/README.md`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 24: Integrated assessment and handoff
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es integrar alcance, evidencia web/api, incertidumbre y coordinación de retest en un ejercicio local.
+**Expected reasoning:** Keep evidence minimal, distinguish practice from reference, set a closure criterion, and confirm owner access, cross-owner denial, and hardened web routes. Reference artifact: `../../src/laboratorio/cert-prep/README.md`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to combine scope, web/api evidence, uncertainty, and coordinated retest in a local exercise.

@@ -6,7 +6,7 @@ from pathlib import Path
 
 def main():
     if len(sys.argv) != 2:
-        raise SystemExit("Uso: analyze_logs.py <archivo-jsonl>")
+        raise SystemExit("Usage: analyze_logs.py <events.jsonl>")
 
     path = Path(sys.argv[1])
     counts = Counter()
@@ -16,28 +16,28 @@ def main():
             try:
                 record = json.loads(line)
             except json.JSONDecodeError as error:
-                raise SystemExit(f"JSON inválido en línea {line_number}: {error}")
+                raise SystemExit(f"Invalid JSON on line {line_number}: {error}")
             event = record.get("event")
             if not isinstance(event, str):
-                raise SystemExit(f"Falta un campo event válido en línea {line_number}")
+                raise SystemExit(f"Missing valid event field on line {line_number}")
             counts[event] += 1
             if event == "simulated_sensitive_read":
                 alerts.append(
                     {
                         "line": line_number,
-                        "alert": "lectura sensible simulada",
-                        "path": record.get("path", "(sin ruta)"),
+                        "alert": "simulated sensitive read",
+                        "path": record.get("path", "(no path)"),
                         "label": record.get("label", "SYNTHETIC"),
                     }
                 )
 
-    print("Resumen de eventos sintéticos:")
+    print("Synthetic event summary:")
     for event, total in sorted(counts.items()):
         print(f"  {event}: {total}")
-    print(f"Alertas de entrenamiento: {len(alerts)}")
+    print(f"Training alerts: {len(alerts)}")
     for alert in alerts:
         print(
-            f"  línea {alert['line']}: {alert['alert']} "
+            f"  line {alert['line']}: {alert['alert']} "
             f"({alert['path']}; {alert['label']})"
         )
 

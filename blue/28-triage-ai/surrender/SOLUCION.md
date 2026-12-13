@@ -1,3 +1,5 @@
-# Surrender — B28: Triage AI
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-`ai-002` confirma scope válido, `ai-003` deniega la herramienta, `ai-004` redacta campos sensibles y `ai-006` solicita revisión al faltar contexto en `ai-005`. La respuesta segura es escalar el caso ambiguo y conservar el mínimo de metadatos. No se debe inferir fuga ni intentar sortear la política.
+# Surrender — B28: AI triage
+
+`ai-002` confirms valid scope, `ai-003` denies the tool, `ai-004` redacts sensitive fields, and `ai-006` requests review because `ai-005` lacks context. Safely escalate the ambiguous case and retain minimal metadata. Do not infer leakage or attempt to bypass policy.

@@ -1,5 +1,7 @@
-# Surrender — 19: Capstone Blue: respuesta
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La respuesta es proporcional, reversible y basada en evidencia sintética. Artefacto de referencia: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 19: Blue capstone: response
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es coordinar triage, decisión y comunicación en tabletop.
+**Expected reasoning:** Respond proportionally and reversibly using synthetic evidence. Reference artifact: `../../src/laboratorio/sintetico/incidente/cronologia.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to coordinate triage, decisions, and communication in a tabletop.

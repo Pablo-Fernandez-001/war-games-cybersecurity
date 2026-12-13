@@ -1,3 +1,5 @@
-# Surrender — P25: Validación Purple de DMZ
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-La matriz full devuelve practice/reference: salud `200/200`, propietario `200/200`, cruce `200/403`, anónimo `200/403`. Correlaciona los logs por `trace_id`; Blue debe alertar el cruce 200 y Red debe limitarse a los destinos loopback fijos. El control de corrección exige identidad propietaria en API; retest positivo y negativo confirma que no se rompe lectura legítima.
+# Surrender — P25: Purple DMZ validation
+
+The full matrix returns practice/reference: health `200/200`, owner `200/200`, cross-owner `200/403`, anonymous `200/403`. Correlate logs by `trace_id`; Blue should alert on cross-owner 200, and Red must stay within fixed loopback targets. The API fix must require owner identity; positive and negative retests confirm legitimate reads still work.

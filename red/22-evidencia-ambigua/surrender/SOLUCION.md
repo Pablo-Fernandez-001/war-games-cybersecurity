@@ -1,5 +1,7 @@
-# Surrender — 22: Paquete de evidencia contradictoria
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El informe identifica la lectura cruzada 200 en la práctica, el rechazo 403 en referencia y la exposición sintética web; conserva incertidumbres de run_id/trace_id y no atribuye intención. Artefacto de referencia: `../../src/laboratorio/cert-prep/evidence`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 22: Contradictory evidence package
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es analizar evidencia de varios servicios con timestamps, versiones y trazas parcialmente inconsistentes.
+**Expected reasoning:** Identify the practice cross-owner 200, reference 403, and synthetic web exposure; preserve run/trace uncertainty and do not infer intent. Reference artifact: `../../src/laboratorio/cert-prep/evidence`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to analyze multi-service evidence with partially inconsistent timestamps, versions, and traces.

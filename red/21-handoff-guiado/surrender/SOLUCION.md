@@ -1,5 +1,7 @@
-# Surrender — 21: Handoff guiado de un hallazgo
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La ficha conserva alcance, estados 200/200/200/401 en práctica, propietario ficticio, handoff y retest 200/403/200/401 en referencia. Artefacto de referencia: `../../src/laboratorio/api-lab/README.md`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 21: Guided finding handoff
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es completar un ciclo autorizado con pasos explícitos, desde la prueba conocida hasta el retest.
+**Expected reasoning:** Record scope, practice statuses 200/200/200/401, fictional owner, handoff, and reference retest 200/403/200/401. Reference artifact: `../../src/laboratorio/api-lab/README.md`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to complete an authorized cycle from known test through retest with explicit steps.

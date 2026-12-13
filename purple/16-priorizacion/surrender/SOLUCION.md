@@ -1,5 +1,7 @@
-# Surrender — 16: Priorización de hallazgos
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El cierre tiene responsable, fecha, riesgo residual y evidencia.
+# Surrender — 16: Finding prioritization
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es acordar severidad y mitigación con contexto.
+**Expected reasoning:** Closure includes owner, date, residual risk, and evidence.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to agree on severity and remediation in context.

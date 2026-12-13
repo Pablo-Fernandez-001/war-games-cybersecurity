@@ -1,25 +1,27 @@
-# 21 — Handoff guiado de un hallazgo
+# 21 — Guided finding handoff
 
-**Equipo:** Red Team autorizado.  
-**Dificultad del reto:** D1 — Guiado: operación conocida con pasos explícitos.  
-**Profundidad profesional demostrada:** T3 — Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente.  
-**Ruta de certificación orientativa:** CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 45 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Completar Red 20 y conocer el formato de handoff.  
-**Objetivo:** Completar un ciclo autorizado con pasos explícitos, desde la prueba conocida hasta el retest.
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D1 — Guided: known operation with explicit steps.<br>
+**Demonstrated professional depth:** T3 — Integrated: evidence across systems/roles, handoff, remediation, and independent retest.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 45 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Complete Red 20 and know the handoff format.<br>
+**Objective:** Complete an authorized cycle from known test through retest with explicit steps.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `red-21`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 21`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. API de práctica: `http://127.0.0.1:8082`. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/api-lab/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `red-21`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team red -Number 21`. The launcher stops other services in this project before starting this lab. Practice API: `http://127.0.0.1:8082`. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/api-lab/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Ejecuta la matriz fija de Red 20, entrega al equipo Blue el estado cruzado observado y usa Purple 21 para verificar el rechazo y la lectura propietaria. No cambies el alcance ni los casos.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Run the fixed Red 20 matrix, hand Blue the observed cross-owner result, then use Purple 21 to verify denial and owner access. Do not change scope or cases.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

@@ -2,10 +2,10 @@
   "team": "red",
   "number": "23",
   "folder": "23-verificacion-multipunto",
-  "title": "Verificación multipunto local",
-  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "title": "Local multi-point verification",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
   "certification_focus": "",
-  "objective": "Ejecutar pruebas fijas en dos servicios locales y evaluar el resultado sin ampliar el alcance.",
+  "objective": "Run fixed tests on two local services and assess results without expanding scope.",
   "artifact": "../../src/laboratorio/cert-prep/README.md",
   "compose_profile": "red-23",
   "services": [
@@ -14,9 +14,9 @@
   ],
   "mode": "container",
   "difficulty": "D3",
-  "difficulty_label": "Práctico: varios pasos independientes y resolución de problemas",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
   "professional_depth": "T2",
-  "professional_depth_label": "Operativo local: tarea ejecutable con resultado y verificación reproducibles",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
   "estimated_minutes": 90,
-  "prerequisites": "Python básico y HTTP; ejecutar pruebas solo en loopback."
+  "prerequisites": "Basic Python and HTTP; run tests only on loopback."
 }

@@ -1,5 +1,7 @@
-# Surrender — 23: Verificación multipunto local
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La prueba reproduce únicamente los estados esperados del objetivo local y genera evidencia etiquetada; cualquier diferencia se reporta sin reintentos expansivos. Artefacto de referencia: `../../src/laboratorio/cert-prep/README.md`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 23: Local multi-point verification
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es ejecutar pruebas fijas en dos servicios locales y evaluar el resultado sin ampliar el alcance.
+**Expected reasoning:** Reproduce only expected local statuses and label evidence; report differences without expansive retries. Reference artifact: `../../src/laboratorio/cert-prep/README.md`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to run fixed tests on two local services and assess results without expanding scope.

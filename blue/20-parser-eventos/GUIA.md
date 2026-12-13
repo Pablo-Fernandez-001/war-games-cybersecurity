@@ -1,25 +1,27 @@
-# 20 — Parser de telemetría ruidosa
+# 20 — Noisy telemetry parser
 
-**Equipo:** Blue Team defensivo.  
-**Dificultad del reto:** D3 — Práctico: varios pasos independientes y resolución de problemas.  
-**Profundidad profesional demostrada:** T2 — Operativo local: tarea ejecutable con resultado y verificación reproducibles.  
-**Ruta de certificación orientativa:** GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 150 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Python básico, JSON, timestamps y lectura de tests unitarios.  
-**Objetivo:** Implementar un parser reproducible que normalice timestamps y descarte o aísle eventos malformados y duplicados.
+**Team:** Defensive Blue Team.<br>
+**Lab difficulty:** D3 — Practical: multiple independent steps and problem-solving.<br>
+**Demonstrated professional depth:** T2 — Local operational practice: executable task with reproducible result and verification.<br>
+**Suggested certification path:** GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 150 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Basic Python, JSON, timestamps, and unit tests.<br>
+**Objective:** Build a reproducible parser that normalizes timestamps and handles malformed and duplicate events.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado. Artefacto: `data/events.jsonl`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `data/events.jsonl`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Desde `blue/20-parser-eventos`, completa `starter.py` y ejecuta `python -m unittest discover -s tests -v`; conserva trazabilidad de descartes, compara controles y justifica los resultados.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Complete `starter.py` under `blue/20-parser-eventos` and run its unit tests; preserve discard traceability, compare controls, and justify results.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

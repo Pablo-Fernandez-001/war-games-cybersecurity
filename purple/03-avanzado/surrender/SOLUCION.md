@@ -1,5 +1,7 @@
-# Surrender — 03: Correlación de eventos
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La alerta se reproduce y los eventos benignos quedan documentados. Artefacto de referencia: `../../src/laboratorio/blue/data/events.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 03: Event correlation
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es validar una alerta con evidencia sintética.
+**Expected reasoning:** Reproduce the alert and document benign events. Reference artifact: `../../src/laboratorio/blue/data/events.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to validate an alert with synthetic evidence.

@@ -1,25 +1,27 @@
-# 23 — Verificación multipunto local
+# 23 — Local multi-point verification
 
-**Equipo:** Red Team autorizado.  
-**Dificultad del reto:** D3 — Práctico: varios pasos independientes y resolución de problemas.  
-**Profundidad profesional demostrada:** T2 — Operativo local: tarea ejecutable con resultado y verificación reproducibles.  
-**Ruta de certificación orientativa:** CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 90 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Python básico y HTTP; ejecutar pruebas solo en loopback.  
-**Objetivo:** Ejecutar pruebas fijas en dos servicios locales y evaluar el resultado sin ampliar el alcance.
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D3 — Practical: multiple independent steps and problem-solving.<br>
+**Demonstrated professional depth:** T2 — Local operational practice: executable task with reproducible result and verification.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 90 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Basic Python and HTTP; run tests only on loopback.<br>
+**Objective:** Run fixed tests on two local services and assess results without expanding scope.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `red-23`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 23`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. Objetivo didáctico: `http://127.0.0.1:8080`. API de práctica: `http://127.0.0.1:8082`. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/cert-prep/README.md`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `red-23`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team red -Number 23`. The launcher stops other services in this project before starting this lab. Training target: `http://127.0.0.1:8080`. Practice API: `http://127.0.0.1:8082`. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/cert-prep/README.md`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Inicia el perfil red-23 y ejecuta `python src\laboratorio\cert-prep\verify_controls.py --practice`; compara la ruta web conocida y la matriz API con el criterio de aceptación.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Start `red-23` and run `python src\laboratorio\cert-prep\verify_controls.py --practice`; compare the known web route and API matrix to acceptance criteria.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

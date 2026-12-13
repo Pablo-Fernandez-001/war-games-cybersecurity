@@ -1,25 +1,27 @@
-# 21 — Cierre guiado de incidente
+# 21 — Guided incident closure
 
-**Equipo:** Blue Team defensivo.  
-**Dificultad del reto:** D1 — Guiado: operación conocida con pasos explícitos.  
-**Profundidad profesional demostrada:** T3 — Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente.  
-**Ruta de certificación orientativa:** GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 45 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Leer un ticket sintético y seguir un runbook paso a paso.  
-**Objetivo:** Seguir un runbook explícito desde una alerta conocida hasta evidencia, handoff y retest.
+**Team:** Defensive Blue Team.<br>
+**Lab difficulty:** D1 — Guided: known operation with explicit steps.<br>
+**Demonstrated professional depth:** T3 — Integrated: evidence across systems/roles, handoff, remediation, and independent retest.<br>
+**Suggested certification path:** GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 45 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Read a synthetic ticket and follow a runbook.<br>
+**Objective:** Follow a runbook from a known alert through evidence, handoff, and retest.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado. Artefacto: `../../src/laboratorio/cert-prep/evidence`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/laboratorio/cert-prep/evidence`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Usa la ficha sintética de Red 21, verifica los cuatro eventos de la matriz, clasifica el caso como control fallido y entrega un ticket a Purple 21 para el retest.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Use Red 21's synthetic record, verify four matrix events, classify the control failure, and file a ticket for Purple 21 retest.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

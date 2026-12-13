@@ -1,5 +1,7 @@
-# Surrender — 11: DNS: análisis de registros
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Los nombres usan dominios reservados para documentación; los patrones sirven para practicar triage y nunca deben consultarse externamente. Artefacto de referencia: `../../src/laboratorio/sintetico/dns/queries.csv`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 11: DNS log forensics
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es interpretar registros dns sintéticos offline.
+**Expected reasoning:** Names use documentation-reserved domains; never query them externally. Reference artifact: `../../src/laboratorio/sintetico/dns/queries.csv`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to interpret synthetic dns records offline.

@@ -1,25 +1,27 @@
-# 01 — Línea base web
+# 01 — Web baseline
 
-**Equipo:** Blue Team defensivo.  
-**Dificultad del reto:** D1 — Guiado: operación conocida con pasos explícitos.  
-**Profundidad profesional demostrada:** T0 — Exposición: reconocimiento o lectura guiada.  
-**Ruta de certificación orientativa:** GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 20 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Leer eventos JSONL y distinguir tipos de evento.  
-**Objetivo:** Reconocer eventos normales y anómalos en registros de práctica.
+**Team:** Defensive Blue Team.<br>
+**Lab difficulty:** D1 — Guided: known operation with explicit steps.<br>
+**Demonstrated professional depth:** T0 — Exposure: recognition or guided reading.<br>
+**Suggested certification path:** GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 20 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Read JSONL events and distinguish event types.<br>
+**Objective:** Recognize normal and anomalous events in practice logs.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `blue-01`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo blue -Numero 01`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. El analizador es de una sola ejecución y termina al mostrar el resultado. Detén el reto con `src\scripts\detener-laboratorio.ps1`. Artefacto: `../../src/laboratorio/blue/data/events.jsonl`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `blue-01`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team blue -Number 01`. The launcher stops other services in this project before starting this lab. The analyzer runs once and exits after displaying its result. Stop the lab with `src\scripts\detener-laboratorio.ps1`. Artifact: `../../src/laboratorio/blue/data/events.jsonl`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Compara los eventos de health-check con la lectura de configuración simulada.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Compare health-check events with the simulated configuration read.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

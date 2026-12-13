@@ -1,25 +1,27 @@
-# 03 — Calidad de eventos
+# 03 — Event quality
 
-**Equipo:** Blue Team defensivo.  
-**Dificultad del reto:** D2 — Aplicado: evidencia acotada y alternativas limitadas.  
-**Profundidad profesional demostrada:** T1 — Muestra de trabajo: análisis acotado; la operación completa no se demuestra.  
-**Ruta de certificación orientativa:** GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 25 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Comprender JSON y campos obligatorios de un evento.  
-**Objetivo:** Validar integridad básica de logs estructurados.
+**Team:** Defensive Blue Team.<br>
+**Lab difficulty:** D2 — Applied: bounded evidence and limited alternatives.<br>
+**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Suggested certification path:** GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 25 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Understand JSON and required event fields.<br>
+**Objective:** Validate basic integrity of structured logs.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `blue-03`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo blue -Numero 03`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. El analizador es de una sola ejecución y termina al mostrar el resultado. Detén el reto con `src\scripts\detener-laboratorio.ps1`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `blue-03`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team blue -Number 03`. The launcher stops other services in this project before starting this lab. The analyzer runs once and exits after displaying its result. Stop the lab with `src\scripts\detener-laboratorio.ps1`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Revisa el JSONL, identifica campos ausentes y propone validación sin almacenar secretos.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Review JSONL, identify missing fields, and propose validation without storing secrets.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

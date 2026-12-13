@@ -1,5 +1,7 @@
-# Surrender — 09: API: contrato documentado
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Cada operación tiene autorización explícita y devuelve solo los campos necesarios.
+# Surrender — 09: Documented API contract
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es revisar un contrato ficticio sin enumerar servicios.
+**Expected reasoning:** Every operation has explicit authorization and returns only necessary fields.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to review a fictional contract without enumerating services.

@@ -30,7 +30,7 @@ def status_for(url, token):
         error.close()
         return status
     except URLError as error:
-        raise RuntimeError(f"No responde el servicio local {url}: {error.reason}") from error
+        raise RuntimeError(f"Local service is not responding at {url}: {error.reason}") from error
 
 
 def run_cases(cases):
@@ -55,10 +55,10 @@ def run_cases(cases):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Matriz fija de controles del laboratorio local.")
+    parser = argparse.ArgumentParser(description="Fixed control matrix for the local lab.")
     group = parser.add_mutually_exclusive_group(required=True)
-    group.add_argument("--practice", action="store_true", help="Comprueba solo los dos servicios de práctica.")
-    group.add_argument("--full", action="store_true", help="Compara práctica y referencia endurecida.")
+    group.add_argument("--practice", action="store_true", help="Check only the two practice services.")
+    group.add_argument("--full", action="store_true", help="Compare practice with the hardened reference.")
     args = parser.parse_args()
 
     try:

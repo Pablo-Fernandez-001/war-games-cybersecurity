@@ -1,5 +1,7 @@
-# Surrender — 06: BLE y privacidad
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La prueba no identifica personas ni dispositivos reales. Artefacto de referencia: `../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 06: BLE and privacy
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es validar interpretación prudente de registros ble.
+**Expected reasoning:** Do not identify real people or devices. Reference artifact: `../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to validate cautious interpretation of ble records.

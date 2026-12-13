@@ -1,5 +1,7 @@
-# Surrender — 02: Validación de hardening
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El test verifica ruta, estado y cabeceras sin depender de un escáner.
+# Surrender — 02: Hardening validation
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es comparar exposición y cabeceras antes/después.
+**Expected reasoning:** Check route, status, and headers without relying on a scanner.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to compare exposure and headers before and after remediation.

@@ -1,5 +1,7 @@
-# Surrender — 08: Revisión de validación
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La validación se realiza en servidor, con allowlist y mensajes que no revelan detalles internos.
+# Surrender — 08: Input validation review
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es encontrar fallos de validación mediante revisión de código inocuo.
+**Expected reasoning:** Validate server-side with an allowlist and messages that reveal no internal details.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to find validation flaws in benign code review.

@@ -1,25 +1,27 @@
-# 05 — Inventario de cabeceras
+# 05 — HTTP header inventory
 
-**Equipo:** Red Team autorizado.  
-**Dificultad del reto:** D1 — Guiado: operación conocida con pasos explícitos.  
-**Profundidad profesional demostrada:** T0 — Exposición: reconocimiento o lectura guiada.  
-**Ruta de certificación orientativa:** CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 20 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer propósito general de cabeceras HTTP.  
-**Objetivo:** Revisar controles HTTP sin explotar entradas.
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D1 — Guided: known operation with explicit steps.<br>
+**Demonstrated professional depth:** T0 — Exposure: recognition or guided reading.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 20 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know the general purpose of HTTP headers.<br>
+**Objective:** Review HTTP controls without exploiting inputs.
 
-Lee `../../src/REGLAS.md`. El perfil Compose exclusivo es `red-05`. Desde la raíz ejecuta `src\scripts\iniciar-laboratorio.ps1 -Equipo red -Numero 05`. El lanzador detiene otros servicios de este proyecto antes de iniciar este reto. Objetivo didáctico: `http://127.0.0.1:8080`. Detén el reto con `src\scripts\detener-laboratorio.ps1`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. The exclusive Compose profile is `red-05`. From the repository root, run `src\scripts\iniciar-laboratorio.ps1 -Team red -Number 05`. The launcher stops other services in this project before starting this lab. Training target: `http://127.0.0.1:8080`. Stop the lab with `src\scripts\detener-laboratorio.ps1`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Compara las cabeceras observables del objetivo didáctico y formula una recomendación.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Compare observable headers on the training target and make a recommendation.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

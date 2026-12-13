@@ -1,3 +1,5 @@
-# Surrender — R26: CTF original de análisis estático
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-Lee `branching_demo_x86_64.s` como fuente, sin compilar ni ejecutar. `%rdi` es el argumento; `test` seguido de `jl` y `je` separa negativo, cero y positivo. El valor de retorno en `%eax` es respectivamente `-1`, `0` o `1`. No hay llamadas al sistema ni acceso a memoria. Reporta esta interpretación y el límite: leer una función no prueba comportamiento de un programa mayor.
+# Surrender — R26: Original static-analysis CTF
+
+Read `branching_demo_x86_64.s` as source; do not compile or execute it. `%rdi` is the argument; `test` followed by `jl` and `je` separates negative, zero, and positive values. `%eax` returns `-1`, `0`, or `1`, respectively. There are no system calls or memory accesses. Report this interpretation and its limit: reading one function does not establish a larger program's behavior.

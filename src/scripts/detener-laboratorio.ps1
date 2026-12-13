@@ -4,7 +4,7 @@ Set-Location $root
 
 & docker compose down
 if ($LASTEXITCODE -ne 0) {
-    throw "No se pudieron detener los servicios del proyecto."
+    throw "Could not stop the project's services."
 }
 
-Write-Output "Servicios del laboratorio detenidos. No se eliminaron imágenes ni volúmenes."
+Write-Output "Lab services stopped. Images and volumes were not removed."

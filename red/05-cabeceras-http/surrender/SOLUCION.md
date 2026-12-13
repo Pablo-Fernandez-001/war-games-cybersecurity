@@ -1,5 +1,7 @@
-# Surrender — 05: Inventario de cabeceras
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Los controles se informan como brechas de configuración, no como prueba de explotación.
+# Surrender — 05: HTTP header inventory
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es revisar controles http sin explotar entradas.
+**Expected reasoning:** Report configuration gaps, not proof of exploitation.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to review http controls without exploiting inputs.

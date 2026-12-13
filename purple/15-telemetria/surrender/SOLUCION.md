@@ -1,5 +1,7 @@
-# Surrender — 15: Cobertura de telemetría
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Cada conclusión identifica evidencia ausente y alternativa de detección.
+# Surrender — 15: Telemetry coverage
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es encontrar brechas de observabilidad frente a un escenario ficticio.
+**Expected reasoning:** Each conclusion names missing evidence and an alternative detection.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to find observability gaps in a fictional scenario.

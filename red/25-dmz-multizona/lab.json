@@ -2,10 +2,10 @@
   "team": "red",
   "number": "25",
   "folder": "25-dmz-multizona",
-  "title": "Assessment de DMZ multi-zona",
-  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
-  "certification_focus": "CCRTS/OSEP: alcance, arquitectura DMZ, hallazgo y retest; cobertura parcial y solo loopback.",
-  "objective": "Evaluar un servicio local con gateway publicado solo en loopback y API privada.",
+  "title": "Multi-zone DMZ assessment",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "CCRTS/OSEP topics: scope, DMZ architecture, finding, and retest; partial coverage, loopback only.",
+  "objective": "Assess a local service with a loopback-only gateway and private API.",
   "artifact": "../../src/laboratorio/dmz-range/README.md",
   "compose_profile": "red-25",
   "services": [
@@ -14,9 +14,9 @@
   ],
   "mode": "container",
   "difficulty": "D4",
-  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
   "professional_depth": "T2",
-  "professional_depth_label": "Operativo local: tarea ejecutable con resultado y verificación reproducibles",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
   "estimated_minutes": 120,
-  "prerequisites": "Conocer HTTP, redes Docker internas y límites de la topología DMZ local."
+  "prerequisites": "Know HTTP, internal Docker networks, and local DMZ boundaries."
 }

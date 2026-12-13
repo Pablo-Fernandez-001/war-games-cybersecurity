@@ -1,17 +1,17 @@
-# Recursos comunes del laboratorio
+# Shared lab resources
 
-Esta carpeta contiene todo el soporte compartido por los tres tracks:
+This directory contains support shared by all three tracks:
 
-- `laboratorio/web-demo/`: objetivo de práctica y referencia endurecida.
-- `laboratorio/api-lab/`: API de autorización con datos sintéticos y una referencia corregida.
-- `laboratorio/cert-prep/`: caso sintético multifuente y matriz fija de verificación local.
-- `laboratorio/dmz-range/`: gateways de loopback y APIs privadas para una práctica multi-zona, con una única brecha de autorización sintética y referencia corregida.
-- `laboratorio/blue/`: eventos sintéticos y analizador defensivo.
-- `laboratorio/sintetico/`: ejemplos offline de red, DNS, BLE, assembly, datos e incidentes.
-- `scripts/`: lanzador individual y generador del catálogo.
-- `ESCALA.md`: rúbrica local y referencias de marcos internacionales.
-- `CERTIFICACIONES.md`: ruta orientativa hacia credenciales legítimas de pentesting/red team y límites de cobertura.
-- `REGLAS.md`: alcance y seguridad.
-- `CONTRIBUTING.md`: pautas de contribución.
+- `laboratorio/web-demo/`: practice target and hardened reference.
+- `laboratorio/api-lab/`: authorization API with synthetic data and a corrected reference.
+- `laboratorio/cert-prep/`: synthetic multi-source case and fixed local verification matrix.
+- `laboratorio/dmz-range/`: loopback gateways and private APIs for multi-zone practice, with one synthetic authorization flaw and a corrected reference.
+- `laboratorio/blue/`: synthetic events and a defensive analyzer.
+- `laboratorio/sintetico/`: offline network, DNS, BLE, assembly, data, and incident samples.
+- `scripts/`: one-lab launcher and catalog generator.
+- `ESCALA.md`: local rubric and international framework references.
+- `CERTIFICACIONES.md`: suggested paths toward legitimate penetration-testing/Red Team credentials and coverage limits.
+- `REGLAS.md`: scope and safety.
+- `CONTRIBUTING.md`: contribution guidance.
 
-El Compose de la raíz apunta a estas rutas. Los laboratorios y sus índices viven fuera de `src/`, directamente bajo `red/`, `blue/` y `purple/`.
+The root Compose file points to these paths. Labs and their indexes live outside `src/`, directly under `red/`, `blue/`, and `purple/`.

@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 # Each row: folder, title, objective, exercise, expected result, artifact, Compose profile.
-LABS = {
+LABS_ES = {
     "red": [
         ("00-patito", "Patito: alcance y observación", "Practicar alcance y observación HTTP permitida.", "Consulta solo la página inicial local y registra estado, contenido y alcance.", "El objetivo autorizado es únicamente loopback; una observación no demuestra impacto fuera de ese alcance.", "", "red-00"),
         ("01-principiante", "HTTP sin adivinar", "Documentar respuestas de rutas expresamente conocidas.", "Compara `/` y `/health` en el objetivo local; anota método, estado y tipo de contenido.", "Las dos rutas documentadas son evidencia reproducible; no es necesario buscar rutas adicionales.", "", "red-01"),
@@ -105,34 +105,147 @@ LABS = {
     ],
 }
 
+# Stable slugs, artifact paths, and Compose profiles remain unchanged.
+LABS_EN = {
+    "red": [
+        ("Scope and observation", "Practice written scope and permitted HTTP observation.", "Visit only the local homepage; record status, content, and scope.", "The authorized target is loopback only; observation does not establish impact outside scope."),
+        ("HTTP without guessing", "Document responses from explicitly known routes.", "Compare `/` and `/health` locally; record method, status, and content type.", "The two documented routes provide reproducible evidence; do not enumerate others."),
+        ("Demo configuration", "Identify intentional disclosure of fictional data.", "Request `/public-config` only from the local target and explain why `DEMO-NOT-A-SECRET` is not a credential.", "The public configuration and debug flag illustrate exposure; the value is marked synthetic."),
+        ("Offline flow analysis", "Analyze network metadata without generating traffic.", "Group synthetic sample rows by source and describe their timeline.", "Identify patterns and limitations, not a real identity or intrusion."),
+        ("Hijacked Day: reporting", "Write a scoped, authorized finding.", "Use the synthetic timeline to report impact, minimal evidence, remediation, and retest.", "Separate facts from hypotheses and do not attribute an actor."),
+        ("HTTP header inventory", "Review HTTP controls without exploiting inputs.", "Compare observable headers on the training target and make a recommendation.", "Report configuration gaps, not proof of exploitation."),
+        ("Threat modeling", "Define assets, boundaries, and potential abuse for a fictional system.", "Diagram an example application's trust boundaries and prioritize three risks.", "Each risk names an asset, condition, impact, and control without an attack chain."),
+        ("Identity review", "Review authentication and session requirements on paper.", "Assess a fictional MFA, expiration, and recovery policy; identify missing controls.", "Recommend phishing-resistant MFA, limited sessions, and auditable recovery."),
+        ("Input validation review", "Find validation flaws in benign code review.", "Inspect form pseudocode and note limits, types, and expected errors.", "Validate server-side with an allowlist and messages that reveal no internal details."),
+        ("Documented API contract", "Review a fictional contract without enumerating services.", "Assess methods, declared authorization, and response minimization.", "Every operation has explicit authorization and returns only necessary fields."),
+        ("Network segmentation design", "Analyze an authorized topology without probing other networks.", "Diagram Compose services and label local exposure, internal networks, and networkless services.", "Distinguish host, loopback, internal networks, and `network_mode: none`."),
+        ("DNS log forensics", "Interpret synthetic DNS records offline.", "Group queries by name and client; identify repeated timing and separate observation from hypothesis.", "Names use documentation-reserved domains; never query them externally."),
+        ("Synthetic BLE records", "Interpret fictional BLE fields without accessing radios.", "Compare UUID, RSSI, and labels in the synthetic records.", "RSSI does not prove location, and labels identify no real device."),
+        ("Encoding is not encryption", "Recognize reversible formats using harmless data.", "Decode the sample locally and explain its confidentiality limits.", "Base64 is reversible and does not protect secrets."),
+        ("Static assembly analysis", "Trace registers and control flow in benign code.", "Annotate arguments and return value of the addition function without executing it.", "The function adds two integers; the sample does not establish malicious behavior."),
+        ("Cloud IAM tabletop", "Review fictional permissions without accessing a cloud.", "Inspect a sample policy and identify excessive permissions against least privilege.", "Recommend reduced permissions and approval; make no provider calls."),
+        ("Container configuration review", "Inspect local Compose configuration.", "Review ports, networks, user, capabilities, mounts, and resource limits.", "Services use no privileged mode, Docker socket, or public ports."),
+        ("Synthetic secret handling", "Identify fictional values and design a safe handling workflow.", "Classify `SYNTHETIC` fields; propose rotation and deletion for a hypothetical case.", "Do not copy values to external systems; real secrets must not appear in logs."),
+        ("Professional report", "Communicate findings with proportional evidence.", "Turn a local observation into an executive summary, impact, evidence, and recommendation.", "Include scope, reasoned severity, and verifiable retest steps."),
+        ("Red capstone: safe assessment", "Combine scope, observation, and communication in a simulation.", "Analyze only the fictional package, record permitted actions, and submit a report.", "No lateral access, evasion, or extraction; provide a reproducible, remediable finding."),
+        ("Local API authorization matrix", "Verify four authorization decisions on a local target with fictional identities and records.", "Run `python src\\laboratorio\\api-lab\\check_matrix.py`; classify responses with the access matrix and document synthetic evidence. A nonzero exit is expected when the cross-owner case is detected.", "The owner may read their record; another user must be denied; missing identity must be rejected. The starter intentionally lacks one control."),
+        ("Guided finding handoff", "Complete an authorized cycle from known test through retest with explicit steps.", "Run the fixed Red 20 matrix, hand Blue the observed cross-owner result, then use Purple 21 to verify denial and owner access. Do not change scope or cases.", "Record scope, practice statuses 200/200/200/401, fictional owner, handoff, and reference retest 200/403/200/401."),
+        ("Contradictory evidence package", "Analyze multi-service evidence with partially inconsistent timestamps, versions, and traces.", "Review `scope.json`, web/API events, and `flows.csv`; distinguish observations, hypotheses, and uncorrelatable data. Submit analysis only; do not test or change services.", "Identify the practice cross-owner 200, reference 403, and synthetic web exposure; preserve run/trace uncertainty and do not infer intent."),
+        ("Local multi-point verification", "Run fixed tests on two local services and assess results without expanding scope.", "Start `red-23` and run `python src\\laboratorio\\cert-prep\\verify_controls.py --practice`; compare the known web route and API matrix to acceptance criteria.", "Reproduce only expected local statuses and label evidence; report differences without expansive retries."),
+        ("Integrated assessment and handoff", "Combine scope, web/API evidence, uncertainty, and coordinated retest in a local exercise.", "In `red-24`, run the fixed verifier, correlate traces only with the synthetic package, write a reproducible finding, hand it to Blue 24, and complete Purple 24 retest.", "Keep evidence minimal, distinguish practice from reference, set a closure criterion, and confirm owner access, cross-owner denial, and hardened web routes."),
+        ("Multi-zone DMZ assessment", "Assess a local service with a loopback-only gateway and private API.", "Start `red-25`; diagram the DMZ/application zones from Compose and run `verify_matrix.py --mode practice`. Do not scan or change the fixed target.", "Only the gateway publishes loopback port 8084; the API has no published port; practice returns 200 for the synthetic cross-owner case."),
+        ("Original CTF: benign static analysis", "Infer control flow in a non-malicious x86-64 function from source assembly.", "Read `branching_demo_x86_64.s` without compiling or executing; identify inputs, branches, returns, and trust limits.", "The example classifies values and returns constants; it contains no payload, exploit, or system behavior."),
+        ("Kubernetes posture review", "Prioritize identity, workload, and network controls from synthetic cluster evidence.", "Review `kubernetes-audit.jsonl`; rank excessive permissions, mounted token, unsigned image, and missing policy by impact and evidence.", "Recommend least privilege, non-root context, provenance review, and default network policy; contact no cluster."),
+        ("Cloud identity assessment", "Review synthetic permission changes and approvals without accessing cloud providers.", "Correlate `cloud-identity-events.jsonl` by principal, time, and ticket; report the privilege finding and missing evidence.", "A tenant-wide administrative change without approval is a control gap, not proof of misuse or real identity."),
+        ("Red capstone: DMZ, evidence, and retest", "Complete a scoped multi-zone assessment with finding, communication, and controlled retest.", "Start `red-29`, run the full fixed matrix, correlate only selected-profile logs, hand off to Blue 29 and Purple 29 for decision and retest.", "Report loopback scope, synthetic evidence, practice exposure, reference 403, and network diagram; backend services remain unpublished."),
+    ],
+    "blue": [
+        ("Duckling: event triage", "Read synthetic events and distinguish an alert from a confirmed incident.", "Run the local analyzer and verify counts and the `SYNTHETIC` label.", "Sensitive reading is simulated; gather context before escalation."),
+        ("Web baseline", "Recognize normal and anomalous events in practice logs.", "Compare health-check events with the simulated configuration read.", "The pattern merits triage but does not prove a real breach."),
+        ("Headers and hardening", "Verify controls in a local web response.", "Inspect the hardened response at `127.0.0.1:8081` and note present headers.", "Observe restrictive CSP, nosniff, and framing protection."),
+        ("Event quality", "Validate basic integrity of structured logs.", "Review JSONL, identify missing fields, and propose validation without storing secrets.", "Each record parses, includes an event type, and avoids sensitive data."),
+        ("Hijacked Day: triage", "Build a timeline for a fictional case.", "Order synthetic events and separate observations, decisions, and inferences.", "Preserve synthetic labels and do not attribute an actor."),
+        ("Offline network flows", "Assess traffic signals from fictional metadata.", "Group by client and calculate the interval of unknown requests.", "Three unknown routes in four seconds merit review, not attribution."),
+        ("BLE telemetry", "Interpret advertising fields without capturing radio traffic.", "Label synthetic UUID/RSSI values and document what cannot be inferred.", "Do not infer location or identity from fictional records."),
+        ("Detection logic", "Write a readable rule for synthetic events.", "Define condition, time window, severity, and benign exclusions in pseudocode.", "Explain why it alerts and how health-check noise is excluded."),
+        ("Initial incident investigation", "Practice evidence preservation and escalation.", "Use the synthetic timeline to state what to preserve, whom to notify, and what remains unknown.", "Preserve logs, validate scope, and avoid destructive changes."),
+        ("Data minimization", "Reduce exposure risk in fictional telemetry.", "Classify dataset fields and propose masking and retention.", "Log no secrets; retain only necessary fields for a defined period."),
+        ("Docker hardening", "Review local container controls.", "Inspect `compose.yaml` and record limits, ports, capabilities, and networks.", "The target runs unprivileged with loopback binding and explicit limits."),
+        ("Identity logs", "Design triage for fictional authentication events.", "Classify a hypothetical success/failure/MFA sequence without real credentials.", "Investigate context and frequency; never collect passwords."),
+        ("Vulnerability management", "Prioritize findings with business context.", "Rank three fictional findings by exposure, impact, mitigation, and owner.", "Document risk and date; do not rely on a score alone."),
+        ("Threats and controls", "Map threats to preventive and detective controls.", "Build an asset/event/control/evidence matrix for an invented app.", "Separate prevention, detection, response, and limitations."),
+        ("Ransomware tabletop", "Practice response without running malware or changing files.", "Analyze synthetic telemetry and write containment and recovery steps.", "Preserve evidence, activate the plan, and verify recovery from a clean backup."),
+        ("Cloud IAM review", "Review permissions on paper.", "Assess a fictional permission policy and record separation of duties.", "Minimize and review permissions; make no changes in real clouds."),
+        ("Static code review", "Recognize safe practices in a small benign sample.", "Read the assembly example and explain its function, registers, and analysis limits.", "Analyze statically; do not execute or turn it into a payload."),
+        ("Alert tuning", "Reduce false positives with synthetic benign cases.", "Add a benign control to the detection hypothesis and assess its effect.", "Distinguish health-checks from simulated reads and explain the decision."),
+        ("Purple validation", "Check detection and mitigation with a repeatable case.", "Define precondition, expected signal, evidence, and retest criteria.", "Cover positive and negative tests within local scope."),
+        ("Blue capstone: response", "Coordinate triage, decisions, and communication in a tabletop.", "Analyze the fictional timeline, write an escalation decision, and plan improvements.", "Respond proportionally and reversibly using synthetic evidence."),
+        ("Noisy telemetry parser", "Build a reproducible parser that normalizes timestamps and handles malformed and duplicate events.", "Complete `starter.py` under `blue/20-parser-eventos` and run its unit tests; preserve discard traceability, compare controls, and justify results.", "Produce a sorted timeline, preserve IDs, count duplicates and invalid records, and pass positive/negative tests."),
+        ("Guided incident closure", "Follow a runbook from a known alert through evidence, handoff, and retest.", "Use Red 21's synthetic record, verify four matrix events, classify the control failure, and file a ticket for Purple 21 retest.", "Record event IDs, observed status, fictional owner, stop condition, and corrected result; include no credentials or real data."),
+        ("Ambiguous evidence triage", "Assess correlated signals with partially conflicting timestamps and results.", "Analyze the shared package and build a confidence-rated timeline; distinguish duplicates, benign noise, practice execution, and reference retest. Do not code or change controls.", "Identify the practice cross-owner case and version/run uncertainty; request more evidence before declaring an incident."),
+        ("Multi-source correlation", "Build a parser to normalize and correlate synthetic web/API events.", "Complete `starter.py` under `blue/23-correlacion-multifuente`; normalize UTC, deduplicate per source, and correlate only matching run and trace IDs.", "Tests cover ordering, fractional precision, invalid records, duplicates, unmatched traces, and the sample package."),
+        ("Integrated response and retest", "Lead reproducible triage across services through closure and Purple retest.", "Run the Blue 23 parser solution on the package, compare Red 24's matrix, write timeline/impact/reversible containment, and hand retest criteria to Purple 24.", "Confirm the practice cross-owner event without unsupported attribution; corrected controls pass positive/negative tests and the ticket records residual risk and closure."),
+        ("Detection in segmented DMZ", "Correlate gateway and API events in a local topology with practice and hardened reference.", "Start `blue-25`, run the fixed full matrix, inspect Compose logs, and correlate trace ID, decision, and zone.", "Record practice 200 versus reference 403 for cross-owner access, preserve owner 200, omit sensitive bodies, and keep backend unpublished."),
+        ("Kubernetes audit hunt", "Prioritize identity, permission, and workload signals from synthetic audit data.", "Analyze `kubernetes-audit.jsonl`, build a timeline, link conclusions to event IDs, and separate risk from confirmed abuse.", "Prioritize broad cluster-scope rules and missing approval; note absent signals and preventive actions without attribution."),
+        ("Cloud identity hunt", "Detect privilege changes and approval gaps in fictional cloud events.", "Group `cloud-identity-events.jsonl` by principal; compare permissions, time window, and change ticket.", "A service principal gains tenant scope without an approved ticket; this is a prioritized hypothesis, not proof of intrusion."),
+        ("AI service triage", "Assess synthetic retrieval, tool authorization, and data-redaction events.", "Analyze `ai-service-events.jsonl`; identify safe decisions, missing context, and the point requiring human review.", "Recognize tool denial, redaction, and escalation; the dataset contains no exploit prompts or real data."),
+        ("Blue capstone: DMZ incident", "Lead triage, correlation, handoff, and retest in an isolated multi-zone application.", "Start `blue-29`, run the full verifier, correlate logs by trace ID, and give Purple 29 a control recommendation and closure criterion.", "Link practice case, corrected reference, event IDs, scope, and residual risk; retest allowed and denied access without expanding targets."),
+    ],
+    "purple": [
+        ("Duckling: Red ↔ Blue", "Correlate a local observation with telemetry and a control.", "Compare `/public-config` on the training target and hardened reference.", "Behavior changes from synthetic-data response 200 to controlled 404."),
+        ("Web acceptance test", "Define one shared test for finding and remediation.", "Agree on observed result, expected signal, and closure evidence across teams.", "The test is repeatable and contacts no host outside loopback."),
+        ("Hardening validation", "Compare exposure and headers before and after remediation.", "Validate both services and write a non-regression criterion.", "Check route, status, and headers without relying on a scanner."),
+        ("Event correlation", "Validate an alert with synthetic evidence.", "Compare JSONL, analyzer results, and Red's explanation.", "Reproduce the alert and document benign events."),
+        ("Hijacked Day: coordination", "Close an exercise with timeline, controls, and retest.", "Combine synthetic timeline and findings without a real intrusion chain.", "Link signal, evidence, control, and follow-up action."),
+        ("Flow validation", "Test a detection hypothesis on offline data.", "Compare `client-B` sequence with a benign event and note false positives.", "Flag the pattern for review, not as confirmed attack."),
+        ("BLE and privacy", "Validate cautious interpretation of BLE records.", "Compare Red and Blue interpretations of UUID, RSSI, and source.", "Do not identify real people or devices."),
+        ("Controlled decoding", "Validate local handling of encoded data.", "Decode the harmless sample locally and review how the finding is reported.", "Show that encoding is not encryption and do not upload data."),
+        ("Assembly review", "Review an independent interpretation of a benign example.", "Compare Red and Blue register analysis and record discrepancies.", "Describe an addition function and note analysis limits."),
+        ("Data minimization", "Verify that reports and telemetry do not expose values.", "Review synthetic fields and check minimization and retention policy.", "Keep context without credentials or personal data."),
+        ("Segmentation review", "Compare network design with configured exposure.", "Diagram services and verify Compose boundaries.", "Distinguish internal networks from VM isolation and loopback access."),
+        ("Identity and alerts", "Align identity control with detection signals.", "Validate a fictional MFA policy and audit evidence in a tabletop.", "Use no credentials or accounts; define a control test."),
+        ("Verifiable recovery", "Test continuity coordination without affecting real data.", "Design a restoration retest and assign fictional evidence and owners.", "Validate backup in a clean environment and preserve decision history."),
+        ("Cloud controls", "Connect least privilege, logging, and alerts in a tabletop.", "Review an invented architecture and map preventive control to evidence.", "Access no provider; document boundaries and owners."),
+        ("Web policy", "Validate header policy without introducing executable content.", "Review CSP, nosniff, and framing protection on the hardened service.", "Keep policy restrictive for the static target without breaking required features."),
+        ("Telemetry coverage", "Find observability gaps in a fictional scenario.", "Map required events to available sources and identify gaps.", "Each conclusion names missing evidence and an alternative detection."),
+        ("Finding prioritization", "Agree on severity and remediation in context.", "Red presents impact, Blue presents controls, and Purple agrees on retest.", "Closure includes owner, date, residual risk, and evidence."),
+        ("Coordinated response", "Rehearse response roles in a simulation.", "Assign roles, communication, and stop conditions for a fictional case.", "Containment is reversible, authorized, and preserves evidence."),
+        ("Regression tests", "Ensure a fix does not reintroduce exposure.", "Write positive and negative criteria for the hardened reference.", "Test safe behavior and controls without external traffic."),
+        ("Purple capstone: incident day", "Combine scope, detection, response, and improvement in a tabletop.", "Use synthetic artifacts, build a timeline, and agree on retest actions.", "Deliver a traceable report, mitigation, fictional owner, and closure."),
+        ("API record cycle: test, event, fix", "Demonstrate the Red→Blue→Purple cycle on a local fictional-data API.", "Run `compare_matrix.py`; correlate results with Compose logs, identify the missing control, and verify the reference preserves owner access while denying cross-owner access.", "Owner access works, cross-owner access is denied, logs contain no secrets, and automated retest passes against the corrected reference."),
+        ("Guided Red→Blue→Purple cycle", "Complete a runbook-driven known test, defensive signal, fix, and retest.", "Start `purple-21`, run the fixed API comparison from the root, and match each result to synthetic events using the documented handoff order.", "Record owner 200, practice cross-owner 200, reference 403, anonymous 401, owner, and closure criterion."),
+        ("Purple review of ambiguous evidence", "Resolve conflicts among logs, flows, and policy without over-interpreting evidence.", "Review the shared package, compare Red/Blue conclusions, and document confidence, limits, and pending tests; do not run a retest.", "Distinguish practice from reference, retain version uncertainty, and do not label an anomaly a confirmed intrusion."),
+        ("Multi-point regression", "Verify positive and negative controls across two local applications.", "Start `purple-23`; run the full fixed verifier and explain each practice/reference web/API difference with evidence.", "Reference hides synthetic configuration, allows owner reads, denies cross-owner/anonymous access, and uses only four fixed loopback ports."),
+        ("D4/T3 integrated capstone: assessment and retest", "Combine Red, Blue, and Purple in a local assessment with ambiguous evidence, remediation, and independent retest.", "Complete `starter.py` so only the owner can read a record; run unit tests, fixed Red/Purple matrices, Blue 23 parsing, handoff, and positive/negative checks; submit technical and executive reports.", "Link evidence across services, policy, logs, and tests; deny cross-owner/anonymous access, preserve owner access, pass reference regression, and document uncertainty/residual risk."),
+        ("Purple: independent DMZ validation", "Validate DMZ topology, detection, and authorization using evidence from both sides.", "Start `purple-25`; run the full matrix, capture synthetic logs, define detection criteria, and verify owner/cross-owner behavior on the reference.", "Correlate Red/Blue evidence; practice exposes the fictional record and reference denies it; ticket includes reproducible retest and residual risk."),
+        ("Original Fix-the-Flag: Kubernetes hardening", "Turn synthetic posture findings into preventive controls, audit evidence, and regression tests.", "Use `kubernetes-audit.jsonl`; propose hardened manifests and an acceptance test per finding without starting a cluster or copying challenges.", "Cover non-root, least privilege, optional token mounting, scoped RBAC, image provenance, and default-deny with verifiable evidence."),
+        ("Purple cloud identity cycle", "Align permission change, approval, detection, and retest in a fully synthetic cloud scenario.", "Compare `cloud-identity-events.jsonl` with approval policy; accept a scoped change and reject tenant-wide scope without a ticket.", "Red, Blue, and Purple share principal/time window; remediation requires least privilege and traceable approval, with no real accounts or APIs."),
+        ("Purple validation of AI controls", "Validate tenant isolation, tool authorization, and data minimization using synthetic events.", "Review `ai-service-events.jsonl`; define positive/negative cases for scope, tool authorization, redaction, and human escalation.", "Each safe decision has an observable signal; missing context is escalated without evasion or attack prompts."),
+        ("Purple capstone: multi-zone range", "Integrate authorized assessment, monitoring, remediation, and independent retest in a segmented Docker range.", "Start `purple-29`; run the fixed full matrix, correlate traces with logs, hand a ticket to Blue, and verify the corrected control against acceptance criteria.", "Show distinct internal DMZ/app networks, loopback-only ports, unpublished backend, denied cross-owner access, and preserved owner reads."),
+    ],
+}
+
+LABS = {
+    team: [
+        (
+            original[0],
+            *LABS_EN[team][index],
+            original[5],
+            original[6],
+        )
+        for index, original in enumerate(entries)
+    ]
+    for team, entries in LABS_ES.items()
+}
+
 TEAM_LABELS = {
-    "red": "Red Team autorizado",
-    "blue": "Blue Team defensivo",
-    "purple": "Purple Team de validación",
+    "red": "Authorized Red Team",
+    "blue": "Defensive Blue Team",
+    "purple": "Purple Team validation",
 }
 
 CERTIFICATION_TRACKS = {
-    "red": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
-    "blue": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
-    "purple": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+    "red": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+    "blue": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
+    "purple": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
 }
 
 CERTIFICATION_FOCI = {
-    ("red", "25"): "CCRTS/OSEP: alcance, arquitectura DMZ, hallazgo y retest; cobertura parcial y solo loopback.",
-    ("red", "26"): "Análisis estático y formato CTF original; fundamento transferible, sin equivalencia de examen.",
-    ("red", "27"): "Temas de hardening Kubernetes y contenedores de Black Hat Training; análisis defensivo, no operación sobre clústeres.",
-    ("red", "28"): "Temas de identidad cloud de rutas avanzadas; revisión sintética, sin APIs ni cuentas cloud reales.",
-    ("red", "29"): "CCRTS/OSEP: metodología de assessment y reporte integrado; no replica objetivos ni exámenes.",
-    ("blue", "25"): "GSE/GCIA: correlación de telemetría y respuesta en servicios locales segmentados.",
-    ("blue", "26"): "GSE/GCFA: análisis de auditoría Kubernetes y priorización basada en evidencia.",
-    ("blue", "27"): "GSE/GCIH/GCFA: investigación de cambios de identidad y aprobación en registros sintéticos.",
-    ("blue", "28"): "Temas de seguridad AI de Black Hat Training; triage defensivo, sin pruebas de evasión.",
-    ("blue", "29"): "GSE/GCFA/GCIH: investigación multifuente, handoff y cierre verificable.",
-    ("purple", "25"): "MITRE ATT&CK Defender Purple Teaming: prueba, señal, control corregido y retest.",
-    ("purple", "26"): "Formato CTF/Fix-the-Flag original inspirado en eventos públicos; hardening, no equivalencia de credencial.",
-    ("purple", "27"): "MITRE Purple: alinear cambio IAM, aprobación, detección y verificación.",
-    ("purple", "28"): "MITRE Purple: validar controles y telemetría de servicio AI; no certificación AI.",
-    ("purple", "29"): "MITRE Purple: ciclo integrado Red/Blue/retetest en infraestructura local aislada.",
+    ("red", "25"): "CCRTS/OSEP topics: scope, DMZ architecture, finding, and retest; partial coverage, loopback only.",
+    ("red", "26"): "Static analysis and an original CTF format; transferable fundamentals, not exam equivalence.",
+    ("red", "27"): "Black Hat Training topics in Kubernetes/container hardening; defensive analysis, no cluster operations.",
+    ("red", "28"): "Advanced-path cloud identity topics; synthetic review with no real cloud APIs or accounts.",
+    ("red", "29"): "CCRTS/OSEP topics: assessment methodology and integrated reporting; no exam or target replication.",
+    ("blue", "25"): "GSE/GCIA topics: telemetry correlation and response across segmented local services.",
+    ("blue", "26"): "GSE/GCFA topics: Kubernetes audit analysis and evidence-based prioritization.",
+    ("blue", "27"): "GSE/GCIH/GCFA topics: investigate identity changes and approval in synthetic logs.",
+    ("blue", "28"): "Black Hat Training AI-security topics; defensive triage without evasion tests.",
+    ("blue", "29"): "GSE/GCFA/GCIH topics: multi-source investigation, handoff, and verifiable closure.",
+    ("purple", "25"): "MITRE ATT&CK Defender Purple Teaming: test, signal, corrected control, and retest.",
+    ("purple", "26"): "Original CTF/Fix-the-Flag format inspired by public events; hardening, not credential equivalence.",
+    ("purple", "27"): "MITRE Purple topics: align IAM change, approval, detection, and verification.",
+    ("purple", "28"): "MITRE Purple topics: validate AI-service controls and telemetry; not an AI certification.",
+    ("purple", "29"): "MITRE Purple topics: integrated Red/Blue/retest cycle in isolated local infrastructure.",
 }
 
 PLANNING = {
@@ -234,6 +347,105 @@ PLANNING = {
     ],
 }
 
+PREREQUISITES_EN = {
+    "red": [
+        "None.",
+        "Basic familiarity with a browser and URLs.",
+        "Basic HTTP and JSON reading.",
+        "Read CSV tables and sort observations.",
+        "Write facts, impact, and recommendations.",
+        "Know the general purpose of HTTP headers.",
+        "Know assets, threats, impact, and controls.",
+        "Know authentication, MFA, and sessions.",
+        "Understand data validation and types.",
+        "Know HTTP methods and basic authorization.",
+        "Know Docker networks, loopback, and segmentation.",
+        "Read event tables and timestamps.",
+        "Understand UUID, RSSI, and BLE conceptually.",
+        "None; the sample is decoded locally.",
+        "Know x86-64 registers and calling conventions.",
+        "Know cloud roles and least privilege.",
+        "Know container images, ports, and capabilities.",
+        "Distinguish secrets, public data, and logs.",
+        "Write a short technical report.",
+        "Complete scope, evidence, and reporting fundamentals.",
+        "Know HTTP, lab authentication, and basic authorization criteria.",
+        "Complete Red 20 and know the handoff format.",
+        "Read JSONL/CSV, normalize times, and reason about scope and versions.",
+        "Basic Python and HTTP; run tests only on loopback.",
+        "Complete Red/Blue/Purple 21–23 and produce reproducible evidence.",
+        "Know HTTP, internal Docker networks, and local DMZ boundaries.",
+        "Read x86-64 assembly and reason about control flow.",
+        "Understand Kubernetes workloads, RBAC, identities, and network policies.",
+        "Read synthetic IAM audit events and reason about least privilege.",
+        "Complete Red/Blue/Purple 25–28 and produce local evidence, handoff, and retest.",
+    ],
+    "blue": [
+        "None; follow the README steps.",
+        "Read JSONL events and distinguish event types.",
+        "Know the purpose of HTTP headers.",
+        "Understand JSON and required event fields.",
+        "Build a timeline and separate facts from hypotheses.",
+        "Group CSV rows by source and time.",
+        "Know UUID, RSSI, and privacy limits.",
+        "Define a condition, time window, and false positive.",
+        "Know evidence preservation and escalation.",
+        "Classify data and propose retention.",
+        "Know networks and basic container controls.",
+        "Know authentication, MFA, and audit events.",
+        "Compare exposure, impact, and mitigation.",
+        "Know assets, threats, and controls.",
+        "Know general response and recovery steps.",
+        "Understand cloud roles and least privilege.",
+        "Read simple x86-64 instructions.",
+        "Know alerts, baselines, and false positives.",
+        "Design positive and negative validation criteria.",
+        "Complete triage, evidence, and communication fundamentals.",
+        "Basic Python, JSON, timestamps, and unit tests.",
+        "Read a synthetic ticket and follow a runbook.",
+        "Correlate JSONL, CSV, UTC, run IDs, and trace IDs.",
+        "Python, unit tests, JSONL, and correlation keys.",
+        "Complete Blue/Red/Purple 21–23 and write a verifiable closure.",
+        "Read service logs and correlate gateway/API trace IDs.",
+        "Know Kubernetes audit events and workload controls.",
+        "Know IAM, approvals, and structured cloud events.",
+        "Understand authorization, privacy, and AI telemetry.",
+        "Complete Red/Blue/Purple 25–28 and close a verifiable multi-zone case.",
+    ],
+    "purple": [
+        "Complete the Red 00 and Blue 00 guides.",
+        "Know acceptance criteria and reproducible evidence.",
+        "Read HTTP statuses and compare controls before/after.",
+        "Read JSONL events and assess an alert.",
+        "Complete Red/Blue foundations and correlate timelines.",
+        "Group CSV data and reason about false positives.",
+        "Know UUID, RSSI, and inference limits.",
+        "None; knowing Base64 is reversible encoding is helpful.",
+        "Read simple x86-64 registers.",
+        "Classify data, secrets, and retention requirements.",
+        "Know loopback, internal networks, and container isolation.",
+        "Know MFA and authentication logs.",
+        "Know backups, restoration validation, and continuity.",
+        "Know cloud roles, least privilege, and auditing.",
+        "Know the purpose of CSP, nosniff, and framing controls.",
+        "Define telemetry sources and expected coverage.",
+        "Compare impact, likelihood, and residual risk.",
+        "Know incident roles, evidence, and stop conditions.",
+        "Write positive and negative test cases.",
+        "Complete Red/Blue modules and write an improvement plan.",
+        "HTTP, JSON log reading, automated tests, and Red/Blue 20.",
+        "Know Red/Blue 20 and follow the Purple 21 runbook.",
+        "Separate facts, hypotheses, uncertainty, and acceptance criteria.",
+        "Docker Compose, HTTP, and local positive/negative tests.",
+        "Complete Red/Blue/Purple 21–23 and validate an independent retest.",
+        "Know internal Docker networks, HTTP, and authorization controls.",
+        "Know Kubernetes manifests, RBAC, and workload controls.",
+        "Know change control, least privilege, and IAM auditing.",
+        "Know trust boundaries, authorization, and privacy in AI applications.",
+        "Complete Red/Blue/Purple 25–28 with handoff, remediation, and retest.",
+    ],
+}
+
 DIFFICULTY = {
     "red": [
         "D1", "D1", "D1", "D2", "D2", "D1", "D2", "D2", "D2", "D2",
@@ -277,17 +489,17 @@ PROFESSIONAL_DEPTH = {
 }
 
 DIFFICULTY_LABELS = {
-    "D1": "Guiado: operación conocida con pasos explícitos",
-    "D2": "Aplicado: evidencia acotada y alternativas limitadas",
-    "D3": "Práctico: varios pasos independientes y resolución de problemas",
-    "D4": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+    "D1": "Guided: known operation with explicit steps",
+    "D2": "Applied: bounded evidence and limited alternatives",
+    "D3": "Practical: multiple independent steps and problem-solving",
+    "D4": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
 }
 
 DEPTH_LABELS = {
-    "T0": "Exposición: reconocimiento o lectura guiada",
-    "T1": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
-    "T2": "Operativo local: tarea ejecutable con resultado y verificación reproducibles",
-    "T3": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+    "T0": "Exposure: recognition or guided reading",
+    "T1": "Work sample: bounded analysis; full operation is not demonstrated",
+    "T2": "Local operational practice: executable task with reproducible result and verification",
+    "T3": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
 }
 
 SERVICES_BY_PROFILE = {
@@ -323,133 +535,136 @@ SERVICES_BY_PROFILE = {
 
 def build_guide(team, number, title, objective, exercise, artifact, profile):
     index = int(number)
-    _planning_label, minutes, prerequisites = PLANNING[team][index]
+    _planning_label, minutes, _prerequisites = PLANNING[team][index]
+    prerequisites = PREREQUISITES_EN[team][index]
     difficulty = DIFFICULTY[team][index]
     depth = PROFESSIONAL_DEPTH[team][index]
     if profile:
         profile_text = (
-            f"El perfil Compose exclusivo es `{profile}`. Desde la raíz ejecuta "
-            f"`src\\scripts\\iniciar-laboratorio.ps1 -Equipo {team} -Numero {number}`. "
-            "El lanzador detiene otros servicios de este proyecto antes de iniciar este reto."
+            f"The exclusive Compose profile is `{profile}`. From the repository root, run "
+            f"`src\\scripts\\iniciar-laboratorio.ps1 -Team {team} -Number {number}`. "
+            "The launcher stops other services in this project before starting this lab."
         )
         if "web-demo" in SERVICES_BY_PROFILE[profile]:
-            profile_text += " Objetivo didáctico: `http://127.0.0.1:8080`."
+            profile_text += " Training target: `http://127.0.0.1:8080`."
         if "web-hardened" in SERVICES_BY_PROFILE[profile]:
-            profile_text += " Referencia endurecida: `http://127.0.0.1:8081`."
+            profile_text += " Hardened reference: `http://127.0.0.1:8081`."
         if "api-practice" in SERVICES_BY_PROFILE[profile]:
-            profile_text += " API de práctica: `http://127.0.0.1:8082`."
+            profile_text += " Practice API: `http://127.0.0.1:8082`."
         if "api-reference" in SERVICES_BY_PROFILE[profile]:
-            profile_text += " API de referencia corregida: `http://127.0.0.1:8083`."
+            profile_text += " Corrected reference API: `http://127.0.0.1:8083`."
         if "dmz-gateway-practice" in SERVICES_BY_PROFILE[profile]:
-            profile_text += " Gateway de práctica de la DMZ: `http://127.0.0.1:8084`; la API backend no publica puertos."
+            profile_text += " DMZ practice gateway: `http://127.0.0.1:8084`; the backend API publishes no ports."
         if "dmz-gateway-reference" in SERVICES_BY_PROFILE[profile]:
-            profile_text += " Gateway endurecido: `http://127.0.0.1:8085`; la API backend no publica puertos."
+            profile_text += " Hardened gateway: `http://127.0.0.1:8085`; the backend API publishes no ports."
         if "blue-analyzer" in SERVICES_BY_PROFILE[profile]:
-            profile_text += " El analizador es de una sola ejecución y termina al mostrar el resultado."
-        profile_text += " Detén el reto con `src\\scripts\\detener-laboratorio.ps1`."
+            profile_text += " The analyzer runs once and exits after displaying its result."
+        profile_text += " Stop the lab with `src\\scripts\\detener-laboratorio.ps1`."
     else:
         profile_text = (
-            "Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. "
-            "Realiza únicamente el análisis del artefacto indicado."
+            "This is an offline/tabletop lab: it needs no container and consumes no Docker resources. "
+            "Analyze only the specified artifact."
         )
-    artifact_text = f" Artefacto: `{artifact}`." if artifact else ""
+    artifact_text = f" Artifact: `{artifact}`." if artifact else ""
     certification_focus = CERTIFICATION_FOCI.get((team, number))
     certification_focus_text = (
-        f"**Foco orientativo del reto:** {certification_focus}  \n"
+        f"**Suggested lab focus:** {certification_focus}<br>\n"
         if certification_focus
         else ""
     )
     return f"""# {number} — {title}
 
-**Equipo:** {TEAM_LABELS[team]}.  
-**Dificultad del reto:** {difficulty} — {DIFFICULTY_LABELS[difficulty]}.  
-**Profundidad profesional demostrada:** {depth} — {DEPTH_LABELS[depth]}.  
-**Ruta de certificación orientativa:** {CERTIFICATION_TRACKS[team]} Consulta `src\\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
+
+**Team:** {TEAM_LABELS[team]}.<br>
+**Lab difficulty:** {difficulty} — {DIFFICULTY_LABELS[difficulty]}.<br>
+**Demonstrated professional depth:** {depth} — {DEPTH_LABELS[depth]}.<br>
+**Suggested certification path:** {CERTIFICATION_TRACKS[team]} See `src\\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 {certification_focus_text}
-**Tiempo estimado:** {minutes} min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** {prerequisites}  
-**Objetivo:** {objective}
+**Estimated time:** {minutes} min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** {prerequisites}<br>
+**Objective:** {objective}
 
-## Preparación
+## Preparation
 
-Lee `../../src/REGLAS.md`. {profile_text}{artifact_text}
+Read `../../src/REGLAS.md`. {profile_text}{artifact_text}
 
-## Ejercicio
+## Exercise
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
+1. Confirm exact scope and record time, source, and synthetic evidence.
 2. {exercise}
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-## Entrega
+## Deliverable
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.
 """
 
 
 SOLUTION_OVERRIDES = {
-    ("red", "25"): """# Surrender — R25: Assessment de DMZ multi-zona
+    ("red", "25"): """# Surrender — R25: Multi-zone DMZ assessment
 
-1. En `compose.yaml`, confirma que solo `dmz-gateway-practice` publica `127.0.0.1:8084`; `dmz-api-practice` no tiene `ports` y solo pertenece a la red `application`.
-2. Ejecuta `verify_matrix.py --mode practice`. Salud, propietario, identidad cruzada y anónimo devuelven 200 en este objetivo deliberadamente vulnerable. La lectura cruzada/anónima del registro `SYNTHETIC-ALPHA` es el hallazgo; no es una autorización segura.
-3. La corrección debe comprobar identidad y propietario antes de devolver el registro; no basta con esconder la ruta o el backend.
-4. El retest de referencia está en Purple 25 y debe mantener propietario 200, cruce 403 y anónimo 403. El gateway de práctica sirve solo al alcance loopback documentado.
+1. In `compose.yaml`, confirm only `dmz-gateway-practice` publishes `127.0.0.1:8084`; `dmz-api-practice` has no `ports` and belongs only to the `application` network.
+2. Run `verify_matrix.py --mode practice`. Health, owner, cross-owner, and anonymous cases return 200 on this intentionally vulnerable target. Cross-owner/anonymous reads of `SYNTHETIC-ALPHA` are the finding, not secure authorization.
+3. The fix must verify identity and ownership before returning the record; hiding the route or backend is insufficient.
+4. Purple 25 retests the reference: owner remains 200, cross-owner is 403, and anonymous is 403. The practice gateway serves only the documented loopback scope.
 """,
-    ("red", "26"): """# Surrender — R26: CTF original de análisis estático
+    ("red", "26"): """# Surrender — R26: Original static-analysis CTF
 
-Lee `branching_demo_x86_64.s` como fuente, sin compilar ni ejecutar. `%rdi` es el argumento; `test` seguido de `jl` y `je` separa negativo, cero y positivo. El valor de retorno en `%eax` es respectivamente `-1`, `0` o `1`. No hay llamadas al sistema ni acceso a memoria. Reporta esta interpretación y el límite: leer una función no prueba comportamiento de un programa mayor.
+Read `branching_demo_x86_64.s` as source; do not compile or execute it. `%rdi` is the argument; `test` followed by `jl` and `je` separates negative, zero, and positive values. `%eax` returns `-1`, `0`, or `1`, respectively. There are no system calls or memory accesses. Report this interpretation and its limit: reading one function does not establish a larger program's behavior.
 """,
-    ("red", "27"): """# Surrender — R27: Postura Kubernetes
+    ("red", "27"): """# Surrender — R27: Kubernetes posture
 
-Los seis eventos son sintéticos. Prioriza el binding de alcance `cluster` con regla `*/*` (`kube-003/004`); después limita el token automático (`kube-002`), exige contexto no-root y deshabilita elevación (`kube-001`), verifica procedencia de imagen (`kube-005`) y define default-deny con excepciones mínimas (`kube-006`). Ningún evento demuestra abuso o acceso al clúster.
+All six events are synthetic. Prioritize the cluster-scoped binding with a `*/*` rule (`kube-003/004`); then limit automatic tokens (`kube-002`), require a non-root context and disable escalation (`kube-001`), verify image provenance (`kube-005`), and define default-deny with minimal exceptions (`kube-006`). No event proves abuse or cluster access.
 """,
-    ("red", "28"): """# Surrender — R28: Identidad cloud
+    ("red", "28"): """# Surrender — R28: Cloud identity
 
-`service-demo` pasa de `resource.read` en `project-demo` a `resource.admin` en `tenant-demo` (`iam-003/004`); el registro de aprobación (`iam-005`) está ausente. El acceso de `analyst-7` muestra MFA satisfecho desde dispositivo gestionado (`iam-001/006`) y no prueba relación con el cambio. Recomienda reducir el permiso al recurso necesario, exigir ticket aprobado y retestar la política en papel.
+`service-demo` changes from `resource.read` in `project-demo` to `resource.admin` in `tenant-demo` (`iam-003/004`); the approval record (`iam-005`) is missing. `analyst-7` has successful MFA from a managed device (`iam-001/006`), which does not establish a connection to the change. Recommend restricting permissions to the required resource, requiring an approved ticket, and retesting the policy on paper.
 """,
-    ("red", "29"): """# Surrender — R29: Capstone DMZ
+    ("red", "29"): """# Surrender — R29: DMZ capstone
 
-`verify_matrix.py --mode full` debe producir practice/reference: health `200/200`, propietario `200/200`, cruce `200/403`, anónimo `200/403`. Correlaciona únicamente los `trace_id` fijos y las etiquetas `SYNTHETIC`. El reporte debe señalar que solo los gateways publican `127.0.0.1:8084/8085`; las APIs están en `application` sin puertos del host. Entrega la corrección por handoff a Blue/Purple y valida el retest independiente.
+`verify_matrix.py --mode full` should return practice/reference: health `200/200`, owner `200/200`, cross-owner `200/403`, anonymous `200/403`. Correlate only fixed `trace_id` values and `SYNTHETIC` labels. Report that only gateways publish `127.0.0.1:8084/8085`; APIs are on `application` with no host ports. Hand off remediation to Blue/Purple and validate the independent retest.
 """,
-    ("blue", "25"): """# Surrender — B25: Detección en DMZ
+    ("blue", "25"): """# Surrender — B25: DMZ detection
 
-Ejecuta la matriz fija y correlaciona los eventos gateway/API por `trace_id`. Para `dmz-cross-owner`, la práctica registra 200 y la referencia 403; `dmz-owner` permanece 200 en ambas. Distingue el estado observado del riesgo: la práctica autoriza una identidad cruzada. Los eventos registran identidad sintética, estado y traza, no el cuerpo del registro. Las APIs no tienen publicación al host.
+Run the fixed matrix and correlate gateway/API events by `trace_id`. For `dmz-cross-owner`, practice records 200 and reference 403; `dmz-owner` remains 200 on both. Distinguish observed status from risk: practice permits a cross-owner identity. Events record synthetic identity, status, and trace, not the record body. APIs have no host-published ports.
 """,
-    ("blue", "26"): """# Surrender — B26: Hunt Kubernetes
+    ("blue", "26"): """# Surrender — B26: Kubernetes hunt
 
-Ordena `kube-001` a `kube-006` por tiempo y agrupa por cluster, namespace y principal. La prioridad es regla `*/*` con alcance cluster (`kube-003/004`), seguida por elevación/token (`kube-001/002`), imagen sin firma (`kube-005`) y ausencia de default-deny (`kube-006`). Es señal de postura y no evidencia de explotación; anota qué logs de autorización y procedencia faltan.
+Sort `kube-001` through `kube-006` by time and group by cluster, namespace, and principal. Prioritize the cluster-scoped `*/*` rule (`kube-003/004`), then privilege/token settings (`kube-001/002`), unsigned image (`kube-005`), and missing default-deny (`kube-006`). This is posture evidence, not proof of exploitation; note missing authorization and provenance logs.
 """,
-    ("blue", "27"): """# Surrender — B27: Hunt de identidad cloud
+    ("blue", "27"): """# Surrender — B27: Cloud identity hunt
 
-La secuencia relevante es `iam-003` lectura acotada, `iam-004` privilegio admin tenant y `iam-005` aprobación faltante. Agrupa por `principal=service-demo`, tenant y hora; crea una alerta de cambio de privilegio sin ticket. `analyst-7` es otra identidad y sus inicios de sesión no atribuyen la modificación ni prueban compromiso.
+The relevant sequence is `iam-003` scoped read, `iam-004` tenant-admin privilege, and `iam-005` missing approval. Group by `principal=service-demo`, tenant, and time; alert on a privilege change without a ticket. `analyst-7` is a separate identity; its logins neither attribute the change nor prove compromise.
 """,
-    ("blue", "28"): """# Surrender — B28: Triage AI
+    ("blue", "28"): """# Surrender — B28: AI triage
 
-`ai-002` confirma scope válido, `ai-003` deniega la herramienta, `ai-004` redacta campos sensibles y `ai-006` solicita revisión al faltar contexto en `ai-005`. La respuesta segura es escalar el caso ambiguo y conservar el mínimo de metadatos. No se debe inferir fuga ni intentar sortear la política.
+`ai-002` confirms valid scope, `ai-003` denies the tool, `ai-004` redacts sensitive fields, and `ai-006` requests review because `ai-005` lacks context. Safely escalate the ambiguous case and retain minimal metadata. Do not infer leakage or attempt to bypass policy.
 """,
-    ("blue", "29"): """# Surrender — B29: Capstone SOC DMZ
+    ("blue", "29"): """# Surrender — B29: SOC DMZ capstone
 
-La matriz esperada es `200/200` para salud y propietario, `200/403` para acceso cruzado y `200/403` para anónimo (práctica/referencia). Une los logs solo por `trace_id`, conserva event IDs y etiqueta `SYNTHETIC`; entrega un ticket con alcance, decisión, control correctivo, responsable y retest. No atribuyas intención; el estado 200 de práctica demuestra solo el fallo de autorización del caso.
+Expected matrix: `200/200` for health and owner, `200/403` for cross-owner, and `200/403` for anonymous (practice/reference). Join logs only by `trace_id`, preserve event IDs, and retain `SYNTHETIC` labels. Create a ticket with scope, decision, corrective control, owner, and retest. Do not infer intent; practice status 200 demonstrates only this case's authorization flaw.
 """,
-    ("purple", "25"): """# Surrender — P25: Validación Purple de DMZ
+    ("purple", "25"): """# Surrender — P25: Purple DMZ validation
 
-La matriz full devuelve practice/reference: salud `200/200`, propietario `200/200`, cruce `200/403`, anónimo `200/403`. Correlaciona los logs por `trace_id`; Blue debe alertar el cruce 200 y Red debe limitarse a los destinos loopback fijos. El control de corrección exige identidad propietaria en API; retest positivo y negativo confirma que no se rompe lectura legítima.
+The full matrix returns practice/reference: health `200/200`, owner `200/200`, cross-owner `200/403`, anonymous `200/403`. Correlate logs by `trace_id`; Blue should alert on cross-owner 200, and Red must stay within fixed loopback targets. The API fix must require owner identity; positive and negative retests confirm legitimate reads still work.
 """,
-    ("purple", "26"): """# Surrender — P26: Fix-the-Flag original
+    ("purple", "26"): """# Surrender — P26: Original Fix-the-Flag
 
-Para cada hallazgo del paquete, define una configuración corregida y prueba: `runAsNonRoot=true`, `allowPrivilegeEscalation=false`, token automático deshabilitado salvo necesidad justificada, RBAC limitado a recursos/verbos concretos y namespace, procedencia de imagen verificada, y default-deny con excepciones documentadas. La entrega es manifiesto propuesto y criterios de aceptación; no se despliega clúster ni se copian flags.
+For each package finding, define a corrected setting and test: `runAsNonRoot=true`, `allowPrivilegeEscalation=false`, automatic token mounting disabled unless justified, RBAC limited to specific resources/verbs and namespace, verified image provenance, and default-deny with documented exceptions. Deliver a proposed manifest and acceptance criteria; do not deploy a cluster or copy flags.
 """,
-    ("purple", "27"): """# Surrender — P27: Ciclo de identidad cloud
+    ("purple", "27"): """# Surrender — P27: Cloud identity cycle
 
-Permite únicamente lectura del recurso del proyecto con rol mínimo. El cambio a `resource.admin` en todo el tenant debe rechazarse si carece de ticket aprobado (`iam-004/005`). Blue detecta el cambio por principal/tiempo; Red documenta el control sin llamar a una nube; Purple valida aprobación, scope y retest sobre la secuencia sintética.
+Allow only project-resource reads with a minimum role. Reject tenant-wide `resource.admin` without an approved ticket (`iam-004/005`). Blue detects the change by principal/time; Red documents the control without calling a cloud provider; Purple validates approval, scope, and retest against the synthetic sequence.
 """,
-    ("purple", "28"): """# Surrender — P28: Validación Purple de AI
+    ("purple", "28"): """# Surrender — P28: Purple AI validation
 
-Los tests positivos deben permitir una recuperación dentro del tenant y una herramienta autorizada. Los negativos deben denegar cruce de tenant y herramienta no autorizada, redactar email/ID de cuenta y escalar cuando falte contexto. Relaciona cada decisión con logs `ai-002` a `ai-006`; no incluyas prompts de evasión ni datos personales.
+Positive tests should allow retrieval within the tenant and an authorized tool. Negative tests should deny cross-tenant access and unauthorized tools, redact email/account IDs, and escalate missing context. Link each decision to logs `ai-002` through `ai-006`; include no evasion prompts or personal data.
 """,
-    ("purple", "29"): """# Surrender — P29: Capstone Purple multi-zona
+    ("purple", "29"): """# Surrender — P29: Purple multi-zone capstone
 
-La matriz completa valida health y propietario `200` en ambos lados, cruce y anónimo `200` solo en práctica y `403` en referencia. El gateway está en DMZ y application; cada API solo en application, sin puertos publicados, y las redes son internas. El ticket enlaza evidencia por traza, detección, corrección, retest independiente, riesgo residual y parada del perfil Docker.
+The full matrix verifies health and owner `200` on both sides, with cross-owner and anonymous `200` only in practice and `403` in reference. The gateway connects to DMZ and application; each API connects only to application, with no published ports, and both networks are internal. The ticket links trace evidence, detection, remediation, independent retest, residual risk, and Docker profile shutdown.
 """,
 }
 
@@ -458,9 +673,9 @@ def build_solution(team, number, title, objective, exercise, expected, artifact)
     if (team, number) in SOLUTION_OVERRIDES:
         return SOLUTION_OVERRIDES[(team, number)]
     if team == "blue" and number == "20":
-        return """# Surrender — B20: Parser de telemetría ruidosa
+        return """# Surrender — B20: Noisy telemetry parser
 
-Una solución correcta conserva el primer registro con `event_id` único, normaliza todas las fechas a UTC, ordena por instante y separa JSON inválido de registros con esquema/fecha inválidos.
+A correct solution keeps the first record with a unique `event_id`, normalizes all timestamps to UTC, sorts by instant, and separates invalid JSON from records with invalid schema/timestamps.
 
 ```python
 import json
@@ -521,10 +736,10 @@ def parse_events(lines):
     return results, stats
 ```
 
-La ordenación usa el instante `datetime`, no la cadena ISO: las fracciones de segundo tienen precisión variable y pueden quedar mal ordenadas lexicográficamente. La muestra es sintética; no genera actividad de red ni atribuye intención.
+Sort by the `datetime` instant, not the ISO string: fractional seconds have variable precision and may sort incorrectly as text. The sample is synthetic; it generates no network activity and attributes no intent.
 """
     if team == "blue" and number == "23":
-        return """# Surrender — B23: Correlación multifuente
+        return """# Surrender — B23: Multi-source correlation
 
 ```python
 import json
@@ -601,30 +816,30 @@ def correlate_sources(sources):
     return results, stats
 ```
 
-La correlación exige simultáneamente `run_id` y `trace_id`; compartir solo un identificador entre práctica y referencia no demuestra que dos eventos pertenezcan a la misma ejecución. Los resultados no atribuyen intención ni prueban actividad fuera del paquete sintético.
+Correlation requires both `run_id` and `trace_id`; sharing only one identifier between practice and reference does not prove that events belong to the same run. Results do not attribute intent or prove activity outside the synthetic package.
 """
     if team == "red" and number == "20":
-        return """# Surrender — R20: Matriz de autorización de API
+        return """# Surrender — R20: API authorization matrix
 
-1. Inicia solo `red/20` con `src\\scripts\\iniciar-laboratorio.ps1 -Equipo red -Numero 20`.
-2. Ejecuta `python src\\laboratorio\\api-lab\\check_matrix.py`. El caso del propietario y el anónimo deben dar `200` y `401`; el propietario de Alice leyendo el registro de Bob da `200` en el objetivo intencionalmente vulnerable, aunque el resultado seguro esperado es `403`.
-3. El script debe terminar con código distinto de cero: compara con la matriz segura, por lo que señala el fallo cruzado. Los cuerpos y registros usan sujetos y datos sintéticos; no se registran tokens.
-4. El retest de referencia está en el laboratorio Purple 20: allí la matriz debe ser `200, 403, 200, 401`. El control correcto comprueba identidad y propietario antes de devolver el registro.
+1. Start only `red/20` with `src\\scripts\\iniciar-laboratorio.ps1 -Team red -Number 20`.
+2. Run `python src\\laboratorio\\api-lab\\check_matrix.py`. The owner and anonymous cases should return `200` and `401`; Alice reading Bob's record returns `200` on the intentionally vulnerable target, although the safe expected result is `403`.
+3. The script should exit nonzero because it compares results with the secure matrix and detects cross-owner access. Bodies and logs use synthetic subjects/data; tokens are not logged.
+4. Purple 20 retests the reference, where the matrix should be `200, 403, 200, 401`. The correct control checks identity and ownership before returning the record.
 
-No interpretes este caso fijo como una prueba de seguridad general de APIs ni apuntes herramientas a otro host.
+Do not treat this fixed case as a general API security assessment or point tools at another host.
 """
     if team == "purple" and number == "20":
-        return """# Surrender — P20: Ciclo API, registro y corrección
+        return """# Surrender — P20: API test, logging, and remediation cycle
 
-1. Inicia solo `purple/20` con `src\\scripts\\iniciar-laboratorio.ps1 -Equipo purple -Numero 20`.
-2. Ejecuta `python src\\laboratorio\\api-lab\\compare_matrix.py`. La práctica responde `200, 200, 200, 401`; la referencia endurecida responde `200, 403, 200, 401`. El cambio deliberado es denegar la lectura cruzada, preservando lectura propia y rechazo anónimo.
-3. Correlaciona los cuatro casos con `docker compose logs api-practice api-reference`. Los eventos solo incluyen identidad sintética, identificador de registro, decisión HTTP y etiqueta `SYNTHETIC`; no deben registrar tokens.
-4. El retest reproducible es volver a ejecutar el comparador y comprobar que la matriz completa pasa. La práctica evidencia un fallo específico y la referencia demuestra el control previsto; no demuestra seguridad de una API general.
+1. Start only `purple/20` with `src\\scripts\\iniciar-laboratorio.ps1 -Team purple -Number 20`.
+2. Run `python src\\laboratorio\\api-lab\\compare_matrix.py`. Practice returns `200, 200, 200, 401`; the hardened reference returns `200, 403, 200, 401`. The intended change denies cross-owner reads while preserving owner access and anonymous rejection.
+3. Correlate four cases with `docker compose logs api-practice api-reference`. Events include only synthetic identity, record ID, HTTP decision, and `SYNTHETIC` label; tokens must not be logged.
+4. Retest by rerunning the comparator and confirming the full matrix passes. Practice demonstrates one specific flaw; the reference demonstrates the expected control, not general API security.
 """
     if team == "purple" and number == "24":
-        return """# Surrender — P24: Capstone integrado
+        return """# Surrender — P24: Integrated capstone
 
-Implementa la política mínima en `starter.py`:
+Implement the minimum policy in `starter.py`:
 
 ```python
 def may_read_record(subject, owner):
@@ -637,20 +852,20 @@ def may_read_record(subject, owner):
     )
 ```
 
-Ejecuta las pruebas desde `purple/24-capstone-integrado`. Deben permitir lectura del propietario y denegar identidad vacía, propietario vacío y lectura cruzada. Después:
+Run the tests from `purple/24-capstone-integrado`. They should allow owner reads and deny empty identity, empty owner, and cross-owner reads. Then:
 
-1. Ejecuta `python src\\laboratorio\\cert-prep\\verify_controls.py --full`.
-2. Procesa los eventos con la solución de Blue 23; correlaciona únicamente pares que coincidan en `run_id` y `trace_id`.
-3. Enlaza estados HTTP, política, eventos y flujos en el ticket; entrega el hallazgo a Blue y verifica el retest independiente.
+1. Run `python src\\laboratorio\\cert-prep\\verify_controls.py --full`.
+2. Process events with the Blue 23 solution; correlate only pairs matching both `run_id` and `trace_id`.
+3. Link HTTP statuses, policy, events, and flows in the ticket; hand off the finding to Blue and verify the independent retest.
 
-Resultado esperado: la práctica registra el cruce 200 y la referencia lo deniega con 403; la ruta web sintética expuesta queda oculta en la referencia; propietario 200 y anónimo 401 se conservan. No atribuyas intención y no amplíes los destinos fijos del laboratorio.
+Expected result: practice logs cross-owner 200 and the reference denies it with 403; the exposed synthetic web route is hidden in the reference; owner 200 and anonymous 401 are preserved. Do not infer intent or expand the lab's fixed targets.
 """
-    artifact_line = f" Artefacto de referencia: `{artifact}`. Usa únicamente datos etiquetados como sintéticos." if artifact else ""
+    artifact_line = f" Reference artifact: `{artifact}`. Use only data labeled synthetic." if artifact else ""
     return f"""# Surrender — {number}: {title}
 
-**Razonamiento esperado:** {expected}{artifact_line}
+**Expected reasoning:** {expected}{artifact_line}
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es {objective.lower()}
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to {objective.lower()}
 """
 
 
@@ -664,45 +879,45 @@ def build_team_index(team, entries):
         rows.append(f"| {number:02d} | [{title}]({folder}/GUIA.md) | {difficulty} | {depth} | {minutes} min | {mode} |")
 
     new_labs_note = (
-        "Los laboratorios 21–24 añaden una tarea guiada integrada (`D1/T3`), "
-        "análisis ambiguo sin operación (`D4/T1`), práctica verificable (`D3/T2`) "
-        "y un capstone multi-componente (`D4/T3`). Las clasificaciones 21–24 "
-        "son provisionales hasta probar el runtime y pilotear la rúbrica. "
-        "Los 25–29 añaden DMZ multi-zona, Kubernetes, identidad cloud y AI; "
-        "sus ratings también son provisionales y no equivalen a certificaciones."
+        "Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), "
+        "verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 "
+        "remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, "
+        "Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications."
     )
-    return f"""# Ruta {TEAM_LABELS[team]}
+    return f"""# {TEAM_LABELS[team]} track
 
-Hay {len(entries)} laboratorios numerados. El número no implica que la dificultad suba estrictamente de uno al siguiente. Cada reto tiene su guía y la solución con spoilers en `surrender/SOLUCION.md`.
-`D1–D4` estima complejidad; `T0–T3` estima profundidad demostrada. No son equivalencias oficiales NICE, SFIA, CREST u OSCP. Los primeros 20 son mayormente análisis guiado/documental (`D1/D2`, `T0/T1`). {new_labs_note}
+**Spanish:** [README.es.md](README.es.md)
 
-Para escoger un reto ejecutable con Docker, usa desde la raíz:
+This track contains {len(entries)} numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUCION.md`.
+`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). {new_labs_note}
+
+To select a Docker lab, run from the repository root:
 
 ```powershell
-.\\src\\scripts\\iniciar-laboratorio.ps1 -Equipo {team} -Numero 00
+.\\src\\scripts\\iniciar-laboratorio.ps1 -Team {team} -Number 00
 .\\src\\scripts\\detener-laboratorio.ps1
 ```
 
-Reemplaza `00` por el número deseado. Los retos indicados como Offline no inician contenedores.
+Replace `00` with the desired lab number. Labs marked Offline do not start containers.
 
-| # | Laboratorio | Dificultad | Profundidad | Minutos | Ejecución |
+| # | Lab | Difficulty | Depth | Minutes | Mode |
 |---:|---|---|---|---:|---|
 {chr(10).join(rows)}
 """
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Genera el catálogo de laboratorios.")
+    parser = argparse.ArgumentParser(description="Generate the cybersecurity lab catalog.")
     parser.add_argument(
         "--refresh",
         action="store_true",
-        help="Regenerar guías e índices existentes usando la matriz de ejercicios.",
+        help="Regenerate existing guides and indexes from the exercise matrix.",
     )
     args = parser.parse_args()
 
     for team, entries in LABS.items():
         if len(entries) != 30:
-            raise ValueError(f"{team} debe tener exactamente 30 laboratorios")
+            raise ValueError(f"{team} must have exactly 30 labs")
         for catalog_name, catalog in (
             ("PLANNING", PLANNING),
             ("DIFFICULTY", DIFFICULTY),
@@ -710,13 +925,15 @@ def main():
         ):
             if len(catalog[team]) != len(entries):
                 raise ValueError(
-                    f"{catalog_name}[{team}] debe tener {len(entries)} entradas"
+                    f"{catalog_name}[{team}] must have {len(entries)} entries"
                 )
+        if len(PREREQUISITES_EN[team]) != len(entries):
+            raise ValueError(f"PREREQUISITES_EN[{team}] must have {len(entries)} entries")
         for expected_number, entry in enumerate(entries):
             folder, title, objective, exercise, expected, artifact, profile = entry
             number = folder.split("-", 1)[0]
             if number != f"{expected_number:02d}":
-                raise ValueError(f"Secuencia inválida: {team}/{folder}")
+                raise ValueError(f"Invalid sequence: {team}/{folder}")
             lab_dir = ROOT / team / folder
             surrender_dir = lab_dir / "surrender"
             surrender_dir.mkdir(parents=True, exist_ok=True)
@@ -730,8 +947,11 @@ def main():
 
             solution_path = surrender_dir / "SOLUCION.md"
             if args.refresh or not solution_path.exists():
+                solution_text = build_solution(
+                    team, number, title, objective, exercise, expected, artifact
+                )
                 solution_path.write_text(
-                    build_solution(team, number, title, objective, exercise, expected, artifact),
+                    f"**Spanish:** [Spoiler solution](SOLUCION.es.md)\n\n{solution_text}",
                     encoding="utf-8",
                 )
 
@@ -752,7 +972,7 @@ def main():
                 "professional_depth": PROFESSIONAL_DEPTH[team][expected_number],
                 "professional_depth_label": DEPTH_LABELS[PROFESSIONAL_DEPTH[team][expected_number]],
                 "estimated_minutes": PLANNING[team][expected_number][1],
-                "prerequisites": PLANNING[team][expected_number][2],
+                "prerequisites": PREREQUISITES_EN[team][expected_number],
             }
             (lab_dir / "lab.json").write_text(
                 json.dumps(metadata, ensure_ascii=False, indent=2) + "\n",
@@ -761,7 +981,7 @@ def main():
         index_path = ROOT / team / "README.md"
         if args.refresh or not index_path.exists():
             index_path.write_text(build_team_index(team, entries), encoding="utf-8")
-    print("Generados/verificados 30 laboratorios por equipo (90 en total).")
+    print("Generated/verified 30 labs per team (90 total).")
 
 
 if __name__ == "__main__":

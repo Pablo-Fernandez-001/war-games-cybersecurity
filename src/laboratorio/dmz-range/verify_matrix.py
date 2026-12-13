@@ -59,7 +59,7 @@ def run_matrix(mode):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Verifica solo los objetivos loopback fijos del DMZ lab.")
+    parser = argparse.ArgumentParser(description="Verify only the fixed loopback targets in the DMZ lab.")
     parser.add_argument("--mode", choices=("practice", "full"), required=True)
     args = parser.parse_args()
     results = run_matrix(args.mode)

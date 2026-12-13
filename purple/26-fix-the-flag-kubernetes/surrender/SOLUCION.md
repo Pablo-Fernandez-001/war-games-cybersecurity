@@ -1,3 +1,5 @@
-# Surrender — P26: Fix-the-Flag original
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-Para cada hallazgo del paquete, define una configuración corregida y prueba: `runAsNonRoot=true`, `allowPrivilegeEscalation=false`, token automático deshabilitado salvo necesidad justificada, RBAC limitado a recursos/verbos concretos y namespace, procedencia de imagen verificada, y default-deny con excepciones documentadas. La entrega es manifiesto propuesto y criterios de aceptación; no se despliega clúster ni se copian flags.
+# Surrender — P26: Original Fix-the-Flag
+
+For each package finding, define a corrected setting and test: `runAsNonRoot=true`, `allowPrivilegeEscalation=false`, automatic token mounting disabled unless justified, RBAC limited to specific resources/verbs and namespace, verified image provenance, and default-deny with documented exceptions. Deliver a proposed manifest and acceptance criteria; do not deploy a cluster or copy flags.

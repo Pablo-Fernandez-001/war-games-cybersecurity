@@ -1,5 +1,7 @@
-# Surrender — 12: BLE: lectura offline
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** RSSI no prueba ubicación y las etiquetas no identifican un dispositivo real. Artefacto de referencia: `../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 12: Synthetic BLE records
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es interpretar campos ble ficticios sin acceder a radios.
+**Expected reasoning:** RSSI does not prove location, and labels identify no real device. Reference artifact: `../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to interpret fictional ble fields without accessing radios.

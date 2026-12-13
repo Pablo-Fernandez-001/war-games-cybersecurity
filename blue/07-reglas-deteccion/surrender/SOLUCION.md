@@ -1,5 +1,7 @@
-# Surrender — 07: Lógica de detección
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La regla debe explicar por qué alerta y cómo se evita alertar por health-check. Artefacto de referencia: `../../src/laboratorio/blue/data/events.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 07: Detection logic
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es escribir una regla legible sobre eventos sintéticos.
+**Expected reasoning:** Explain why it alerts and how health-check noise is excluded. Reference artifact: `../../src/laboratorio/blue/data/events.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to write a readable rule for synthetic events.

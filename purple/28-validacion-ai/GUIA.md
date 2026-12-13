@@ -1,26 +1,28 @@
-# 28 — Validación Purple de controles AI
+# 28 — Purple validation of AI controls
 
-**Equipo:** Purple Team de validación.  
-**Dificultad del reto:** D3 — Práctico: varios pasos independientes y resolución de problemas.  
-**Profundidad profesional demostrada:** T1 — Muestra de trabajo: análisis acotado; la operación completa no se demuestra.  
-**Ruta de certificación orientativa:** MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
-**Foco orientativo del reto:** MITRE Purple: validar controles y telemetría de servicio AI; no certificación AI.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 75 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Conocer límites de confianza, autorización y privacidad en aplicaciones AI.  
-**Objetivo:** Validar aislamiento de tenant, autorización de herramientas y minimización de datos mediante eventos sintéticos.
+**Team:** Purple Team validation.<br>
+**Lab difficulty:** D3 — Practical: multiple independent steps and problem-solving.<br>
+**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Suggested certification path:** MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
+**Suggested lab focus:** MITRE Purple topics: validate AI-service controls and telemetry; not an AI certification.<br>
 
-## Preparación
+**Estimated time:** 75 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Know trust boundaries, authorization, and privacy in AI applications.<br>
+**Objective:** Validate tenant isolation, tool authorization, and data minimization using synthetic events.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado. Artefacto: `../../src/laboratorio/cert-prep/evidence/ai-service-events.jsonl`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/laboratorio/cert-prep/evidence/ai-service-events.jsonl`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Revisa `ai-service-events.jsonl`; define casos positivos/negativos para scope, tool authorization, redacción y escalamiento humano.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Review `ai-service-events.jsonl`; define positive/negative cases for scope, tool authorization, redaction, and human escalation.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

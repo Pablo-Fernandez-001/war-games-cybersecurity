@@ -1,5 +1,7 @@
-# Surrender — 03: Calidad de eventos
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Cada registro debe parsearse, llevar tipo de evento y evitar datos sensibles.
+# Surrender — 03: Event quality
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es validar integridad básica de logs estructurados.
+**Expected reasoning:** Each record parses, includes an event type, and avoids sensitive data.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to validate basic integrity of structured logs.

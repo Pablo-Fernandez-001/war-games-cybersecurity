@@ -1,5 +1,7 @@
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
+
 # Surrender — 15: Cloud IAM tabletop
 
-**Razonamiento esperado:** La recomendación reduce permisos y requiere aprobación; no se hacen llamadas a proveedores.
+**Expected reasoning:** Recommend reduced permissions and approval; make no provider calls.
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es revisar permisos ficticios sin acceder a una nube.
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to review fictional permissions without accessing a cloud.

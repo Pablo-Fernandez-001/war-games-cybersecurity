@@ -1,5 +1,7 @@
-# Surrender — 09: Datos mínimos
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La evidencia conserva contexto sin incluir credenciales o PII. Artefacto de referencia: `../../src/laboratorio/sintetico/datos/records.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 09: Data minimization
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es validar que informes y telemetría no filtren valores.
+**Expected reasoning:** Keep context without credentials or personal data. Reference artifact: `../../src/laboratorio/sintetico/datos/records.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to verify that reports and telemetry do not expose values.

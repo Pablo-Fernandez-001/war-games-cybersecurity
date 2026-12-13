@@ -2,10 +2,10 @@
   "team": "purple",
   "number": "02",
   "folder": "02-intermedio",
-  "title": "Validación de hardening",
-  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "title": "Hardening validation",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
   "certification_focus": "",
-  "objective": "Comparar exposición y cabeceras antes/después.",
+  "objective": "Compare exposure and headers before and after remediation.",
   "artifact": "",
   "compose_profile": "purple-02",
   "services": [
@@ -14,9 +14,9 @@
   ],
   "mode": "container",
   "difficulty": "D2",
-  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
   "professional_depth": "T1",
-  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
   "estimated_minutes": 35,
-  "prerequisites": "Leer estados HTTP y comparar controles antes/después."
+  "prerequisites": "Read HTTP statuses and compare controls before/after."
 }

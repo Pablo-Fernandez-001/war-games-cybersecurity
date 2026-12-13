@@ -1,46 +1,48 @@
-# Ruta Blue Team defensivo
+# Defensive Blue Team track
 
-Hay 30 laboratorios numerados. El número no implica que la dificultad suba estrictamente de uno al siguiente. Cada reto tiene su guía y la solución con spoilers en `surrender/SOLUCION.md`.
-`D1–D4` estima complejidad; `T0–T3` estima profundidad demostrada. No son equivalencias oficiales NICE, SFIA, CREST u OSCP. Los primeros 20 son mayormente análisis guiado/documental (`D1/D2`, `T0/T1`). Los laboratorios 21–24 añaden una tarea guiada integrada (`D1/T3`), análisis ambiguo sin operación (`D4/T1`), práctica verificable (`D3/T2`) y un capstone multi-componente (`D4/T3`). Las clasificaciones 21–24 son provisionales hasta probar el runtime y pilotear la rúbrica. Los 25–29 añaden DMZ multi-zona, Kubernetes, identidad cloud y AI; sus ratings también son provisionales y no equivalen a certificaciones.
+**Spanish:** [README.es.md](README.es.md)
 
-Para escoger un reto ejecutable con Docker, usa desde la raíz:
+This track contains 30 numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUCION.md`.
+`D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), verifiable practice (`D3/T2`), and a multi-component capstone (`D4/T3`). Ratings 21–24 remain provisional until runtime testing and rubric pilots. Labs 25–29 add multi-zone DMZ, Kubernetes, cloud identity, and AI; those ratings are also provisional and are not certifications.
+
+To select a Docker lab, run from the repository root:
 
 ```powershell
-.\src\scripts\iniciar-laboratorio.ps1 -Equipo blue -Numero 00
+.\src\scripts\iniciar-laboratorio.ps1 -Team blue -Number 00
 .\src\scripts\detener-laboratorio.ps1
 ```
 
-Reemplaza `00` por el número deseado. Los retos indicados como Offline no inician contenedores.
+Replace `00` with the desired lab number. Labs marked Offline do not start containers.
 
-| # | Laboratorio | Dificultad | Profundidad | Minutos | Ejecución |
+| # | Lab | Difficulty | Depth | Minutes | Mode |
 |---:|---|---|---|---:|---|
-| 00 | [Patito: triage de eventos](00-patito/GUIA.md) | D1 | T0 | 15 min | Docker (`blue-00`) |
-| 01 | [Línea base web](01-principiante/GUIA.md) | D1 | T0 | 20 min | Docker (`blue-01`) |
-| 02 | [Cabeceras y hardening](02-intermedio/GUIA.md) | D1 | T0 | 20 min | Docker (`blue-02`) |
-| 03 | [Calidad de eventos](03-avanzado/GUIA.md) | D2 | T1 | 25 min | Docker (`blue-03`) |
+| 00 | [Duckling: event triage](00-patito/GUIA.md) | D1 | T0 | 15 min | Docker (`blue-00`) |
+| 01 | [Web baseline](01-principiante/GUIA.md) | D1 | T0 | 20 min | Docker (`blue-01`) |
+| 02 | [Headers and hardening](02-intermedio/GUIA.md) | D1 | T0 | 20 min | Docker (`blue-02`) |
+| 03 | [Event quality](03-avanzado/GUIA.md) | D2 | T1 | 25 min | Docker (`blue-03`) |
 | 04 | [Hijacked Day: triage](04-hijacked-day/GUIA.md) | D2 | T1 | 40 min | Offline |
-| 05 | [Flujos de red offline](05-flujos-red/GUIA.md) | D2 | T1 | 20 min | Offline |
-| 06 | [BLE: telemetría](06-ble-offline/GUIA.md) | D2 | T1 | 20 min | Offline |
-| 07 | [Lógica de detección](07-reglas-deteccion/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 08 | [Investigación inicial](08-investigacion-incidente/GUIA.md) | D2 | T1 | 40 min | Offline |
-| 09 | [Minimización de datos](09-proteccion-datos/GUIA.md) | D2 | T1 | 25 min | Offline |
-| 10 | [Hardening de Docker](10-hardening-docker/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 11 | [Logs de identidad](11-identidad-logs/GUIA.md) | D2 | T1 | 20 min | Offline |
-| 12 | [Gestión de vulnerabilidades](12-gestion-vulnerabilidades/GUIA.md) | D2 | T1 | 35 min | Offline |
-| 13 | [Amenazas y controles](13-modelado-amenazas/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 05 | [Offline network flows](05-flujos-red/GUIA.md) | D2 | T1 | 20 min | Offline |
+| 06 | [BLE telemetry](06-ble-offline/GUIA.md) | D2 | T1 | 20 min | Offline |
+| 07 | [Detection logic](07-reglas-deteccion/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 08 | [Initial incident investigation](08-investigacion-incidente/GUIA.md) | D2 | T1 | 40 min | Offline |
+| 09 | [Data minimization](09-proteccion-datos/GUIA.md) | D2 | T1 | 25 min | Offline |
+| 10 | [Docker hardening](10-hardening-docker/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 11 | [Identity logs](11-identidad-logs/GUIA.md) | D2 | T1 | 20 min | Offline |
+| 12 | [Vulnerability management](12-gestion-vulnerabilidades/GUIA.md) | D2 | T1 | 35 min | Offline |
+| 13 | [Threats and controls](13-modelado-amenazas/GUIA.md) | D2 | T1 | 30 min | Offline |
 | 14 | [Ransomware tabletop](14-ransomware-tabletop/GUIA.md) | D2 | T1 | 45 min | Offline |
 | 15 | [Cloud IAM review](15-cloud-iam-review/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 16 | [Revisión estática de código](16-revision-codigo/GUIA.md) | D1 | T0 | 20 min | Offline |
-| 17 | [Ajuste de alertas](17-ajuste-alertas/GUIA.md) | D2 | T1 | 30 min | Offline |
-| 18 | [Validación Purple](18-validacion-purple/GUIA.md) | D2 | T1 | 40 min | Offline |
-| 19 | [Capstone Blue: respuesta](19-capstone-blue/GUIA.md) | D2 | T1 | 60 min | Offline |
-| 20 | [Parser de telemetría ruidosa](20-parser-eventos/GUIA.md) | D3 | T2 | 150 min | Offline |
-| 21 | [Cierre guiado de incidente](21-cierre-guiado/GUIA.md) | D1 | T3 | 45 min | Offline |
-| 22 | [Triage de evidencia ambigua](22-triage-evidencia-ambigua/GUIA.md) | D4 | T1 | 120 min | Offline |
-| 23 | [Correlación multifuente](23-correlacion-multifuente/GUIA.md) | D3 | T2 | 180 min | Offline |
-| 24 | [Respuesta integrada y retest](24-respuesta-integrada/GUIA.md) | D4 | T3 | 240 min | Offline |
-| 25 | [Detección en DMZ segmentada](25-deteccion-dmz/GUIA.md) | D4 | T2 | 120 min | Docker (`blue-25`) |
-| 26 | [Hunt de auditoría Kubernetes](26-hunt-kubernetes/GUIA.md) | D4 | T1 | 90 min | Offline |
-| 27 | [Hunt de identidad cloud](27-hunt-identidad-cloud/GUIA.md) | D4 | T1 | 90 min | Offline |
-| 28 | [Triage de servicio AI](28-triage-ai/GUIA.md) | D3 | T1 | 75 min | Offline |
-| 29 | [Capstone Blue: incidente en DMZ](29-capstone-soc-dmz/GUIA.md) | D4 | T3 | 240 min | Docker (`blue-29`) |
+| 16 | [Static code review](16-revision-codigo/GUIA.md) | D1 | T0 | 20 min | Offline |
+| 17 | [Alert tuning](17-ajuste-alertas/GUIA.md) | D2 | T1 | 30 min | Offline |
+| 18 | [Purple validation](18-validacion-purple/GUIA.md) | D2 | T1 | 40 min | Offline |
+| 19 | [Blue capstone: response](19-capstone-blue/GUIA.md) | D2 | T1 | 60 min | Offline |
+| 20 | [Noisy telemetry parser](20-parser-eventos/GUIA.md) | D3 | T2 | 150 min | Offline |
+| 21 | [Guided incident closure](21-cierre-guiado/GUIA.md) | D1 | T3 | 45 min | Offline |
+| 22 | [Ambiguous evidence triage](22-triage-evidencia-ambigua/GUIA.md) | D4 | T1 | 120 min | Offline |
+| 23 | [Multi-source correlation](23-correlacion-multifuente/GUIA.md) | D3 | T2 | 180 min | Offline |
+| 24 | [Integrated response and retest](24-respuesta-integrada/GUIA.md) | D4 | T3 | 240 min | Offline |
+| 25 | [Detection in segmented DMZ](25-deteccion-dmz/GUIA.md) | D4 | T2 | 120 min | Docker (`blue-25`) |
+| 26 | [Kubernetes audit hunt](26-hunt-kubernetes/GUIA.md) | D4 | T1 | 90 min | Offline |
+| 27 | [Cloud identity hunt](27-hunt-identidad-cloud/GUIA.md) | D4 | T1 | 90 min | Offline |
+| 28 | [AI service triage](28-triage-ai/GUIA.md) | D3 | T1 | 75 min | Offline |
+| 29 | [Blue capstone: DMZ incident](29-capstone-soc-dmz/GUIA.md) | D4 | T3 | 240 min | Docker (`blue-29`) |

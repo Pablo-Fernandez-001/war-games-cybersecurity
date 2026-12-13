@@ -1,5 +1,7 @@
-# Surrender — 05: Validación de flujos
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** El patrón se marca para revisión, no como certeza de ataque. Artefacto de referencia: `../../src/laboratorio/sintetico/red/flows.csv`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 05: Flow validation
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es probar una hipótesis de detección sobre datos offline.
+**Expected reasoning:** Flag the pattern for review, not as confirmed attack. Reference artifact: `../../src/laboratorio/sintetico/red/flows.csv`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to test a detection hypothesis on offline data.

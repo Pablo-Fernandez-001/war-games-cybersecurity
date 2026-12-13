@@ -1,25 +1,27 @@
-# 17 — Manejo de secretos
+# 17 — Synthetic secret handling
 
-**Equipo:** Red Team autorizado.  
-**Dificultad del reto:** D1 — Guiado: operación conocida con pasos explícitos.  
-**Profundidad profesional demostrada:** T0 — Exposición: reconocimiento o lectura guiada.  
-**Ruta de certificación orientativa:** CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa. Consulta `src\CERTIFICACIONES.md`; no es equivalencia oficial.  
+**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
 
-**Tiempo estimado:** 25 min (estimación, aún no medida con cohortes).  
-**Prerrequisitos:** Distinguir secretos, datos públicos y logs.  
-**Objetivo:** Identificar valores ficticios y diseñar un flujo de manejo seguro.
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D1 — Guided: known operation with explicit steps.<br>
+**Demonstrated professional depth:** T0 — Exposure: recognition or guided reading.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICACIONES.md`; this is not an official equivalence.<br>
 
-## Preparación
+**Estimated time:** 25 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Distinguish secrets, public data, and logs.<br>
+**Objective:** Identify fictional values and design a safe handling workflow.
 
-Lee `../../src/REGLAS.md`. Este reto es offline/tabletop: no necesita contenedor ni consume recursos de Docker. Realiza únicamente el análisis del artefacto indicado. Artefacto: `../../src/laboratorio/sintetico/datos/records.jsonl`.
+## Preparation
 
-## Ejercicio
+Read `../../src/REGLAS.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/laboratorio/sintetico/datos/records.jsonl`.
 
-1. Confirma el alcance exacto y registra hora, fuente y evidencia sintética.
-2. Clasifica los campos marcados `SYNTHETIC`; propone rotación y eliminación para un caso hipotético.
-3. Explica impacto y límites de la conclusión; no pruebes sistemas ni dispositivos ajenos.
-4. Propón una mitigación o detección y define cómo comprobarías el retest.
+## Exercise
 
-## Entrega
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Classify `SYNTHETIC` fields; propose rotation and deletion for a hypothetical case.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
 
-Una ficha breve con objetivo, observación, evidencia, riesgo, control y criterio de cierre. No guardes secretos ni datos personales.
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

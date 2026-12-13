@@ -1,20 +1,20 @@
-# Reglas de alcance y seguridad
+# Scope and safety rules
 
-1. **Alcance autorizado:** solo `127.0.0.1:8080–8085` cuando el laboratorio elegido los requiera, los servicios de ese perfil Compose y los ficheros sintéticos del repositorio. Las APIs del rango DMZ no publican puertos del host y solo se alcanzan a través del gateway documentado. Nunca pruebes una IP, dominio, red, dispositivo Bluetooth o cuenta ajena.
-2. No uses técnicas de evasión, persistencia, espionaje, robo de credenciales, exfiltración ni malware. Aquí se estudian señales, prevención, detección y respuesta mediante simulaciones.
-3. Las cadenas `DEMO-*`, los usuarios y los eventos son ficticios. No introduzcas secretos, datos personales ni muestras reales.
-4. No añadas contenedores privilegiados, red del host, socket Docker, montajes del sistema anfitrión o puertos expuestos a `0.0.0.0`.
-5. Para redes y Bluetooth se usan PCAP, eventos o transcripciones sintéticas. Compose no recibe acceso a adaptadores físicos.
-6. Detén el ejercicio si aparece tráfico fuera del objetivo local, datos reales o un servicio que no reconoces. Guarda la evidencia sintética, detén Compose y revisa el alcance.
-7. El laboratorio no constituye autorización para evaluar sistemas de terceros. En el trabajo real, obtén permiso escrito, alcance, ventana, contactos de emergencia y reglas de parada.
-8. No se incluyen ransomware ejecutable, spyware, robo/exfiltración de datos, persistencia, evasión ni automatización de movimiento lateral. Esos temas se cubren desde prevención, análisis inocuo, detección, respuesta y ejercicios tabletop.
-9. Cada laboratorio dentro de `../red/`, `../blue/` o `../purple/` tiene una carpeta `surrender/` con spoilers didácticos. No copies valores ficticios a sistemas reales ni introduzcas datos reales en el laboratorio.
+1. **Authorized scope:** only `127.0.0.1:8080–8085` when required by the selected lab, services in that Compose profile, and synthetic repository files. DMZ APIs do not publish host ports and are reachable only through the documented gateway. Never test another person's IP, domain, network, Bluetooth device, or account.
+2. Do not use evasion, persistence, spying, credential theft, exfiltration, or malware techniques. This range studies signals, prevention, detection, and response through simulations.
+3. `DEMO-*` strings, users, and events are fictional. Do not enter secrets, personal data, or real samples.
+4. Do not add privileged containers, host networking, the Docker socket, host-system mounts, or ports exposed on `0.0.0.0`.
+5. Network and Bluetooth exercises use synthetic PCAPs, events, or transcripts. Compose does not access physical adapters.
+6. Stop the exercise if traffic leaves the documented local target, real data appears, or an unfamiliar service starts. Preserve synthetic evidence, stop Compose, and re-check scope.
+7. This range does not authorize assessment of third-party systems. In real work, obtain written permission, scope, a time window, emergency contacts, and stop rules.
+8. The project includes no executable ransomware, spyware, data theft/exfiltration, persistence, evasion, or automated lateral movement. These subjects are covered through prevention, benign analysis, detection, response, and tabletop exercises.
+9. Each lab under `../red/`, `../blue/`, or `../purple/` has a `surrender/` folder with educational spoilers. Do not copy fictional values into real systems or enter real data into the range.
 
-## Verificación rápida
+## Quick verification
 
 ```powershell
 docker compose config
 docker compose ps
 ```
 
-Comprueba que solo se publican los puertos necesarios del perfil elegido, siempre en loopback (`127.0.0.1`), y que no se han añadido capacidades ni montajes del host. Las redes `dmz` y `application` del rango nuevo son internas; el gateway es el único componente multi-homed y las APIs quedan privadas. El aislamiento de Docker reduce exposición, pero no sustituye una VM dedicada cuando se experimenta con software de riesgo. No hay muestras de malware para ejecutar.
+Confirm that only the ports needed by the selected profile are published, always on loopback (`127.0.0.1`), and that no capabilities or host mounts were added. The new `dmz` and `application` networks are internal; the gateway is the only multi-homed component, and the APIs remain private. Docker isolation reduces exposure but does not replace a dedicated VM when experimenting with risky software. There are no malware samples to execute.

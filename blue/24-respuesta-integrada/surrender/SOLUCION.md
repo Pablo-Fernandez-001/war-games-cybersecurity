@@ -1,5 +1,7 @@
-# Surrender — 24: Respuesta integrada y retest
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se confirma el evento cruzado de práctica, se evita atribución no sustentada, el control corregido pasa positivos y negativos y el ticket documenta evidencia, riesgo residual y cierre. Artefacto de referencia: `../../src/laboratorio/cert-prep/README.md`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 24: Integrated response and retest
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es conducir triage reproducible en varios servicios desde señal inicial hasta cierre y retest purple.
+**Expected reasoning:** Confirm the practice cross-owner event without unsupported attribution; corrected controls pass positive/negative tests and the ticket records residual risk and closure. Reference artifact: `../../src/laboratorio/cert-prep/README.md`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to lead reproducible triage across services through closure and purple retest.

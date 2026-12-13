@@ -1,5 +1,7 @@
-# Surrender — 13: Codificación no es cifrado
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Base64 es reversible y no protege secretos. Artefacto de referencia: `../../src/laboratorio/sintetico/decodificacion/mensaje.txt`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 13: Encoding is not encryption
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es reconocer formatos reversibles con datos inocuos.
+**Expected reasoning:** Base64 is reversible and does not protect secrets. Reference artifact: `../../src/laboratorio/sintetico/decodificacion/mensaje.txt`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to recognize reversible formats using harmless data.

@@ -1,5 +1,7 @@
-# Surrender — 07: Revisión de identidad
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La revisión recomienda MFA resistente al phishing, sesiones limitadas y recuperación auditable.
+# Surrender — 07: Identity review
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es evaluar requisitos de autenticación y sesión de forma documental.
+**Expected reasoning:** Recommend phishing-resistant MFA, limited sessions, and auditable recovery.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to review authentication and session requirements on paper.

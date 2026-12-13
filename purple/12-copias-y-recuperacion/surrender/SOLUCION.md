@@ -1,5 +1,7 @@
-# Surrender — 12: Recuperación verificable
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** La copia se valida en entorno limpio y se conserva la cadena de decisión. Artefacto de referencia: `../../src/laboratorio/sintetico/ransomware/telemetria.jsonl`. Usa únicamente datos etiquetados como sintéticos.
+# Surrender — 12: Verifiable recovery
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es probar coordinación de continuidad sin afectar datos reales.
+**Expected reasoning:** Validate backup in a clean environment and preserve decision history. Reference artifact: `../../src/laboratorio/sintetico/ransomware/telemetria.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to test continuity coordination without affecting real data.

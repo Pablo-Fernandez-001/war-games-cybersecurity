@@ -2,10 +2,10 @@
   "team": "red",
   "number": "00",
   "folder": "00-patito",
-  "title": "Patito: alcance y observación",
-  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "title": "Scope and observation",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
   "certification_focus": "",
-  "objective": "Practicar alcance y observación HTTP permitida.",
+  "objective": "Practice written scope and permitted HTTP observation.",
   "artifact": "",
   "compose_profile": "red-00",
   "services": [
@@ -13,9 +13,9 @@
   ],
   "mode": "container",
   "difficulty": "D1",
-  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "difficulty_label": "Guided: known operation with explicit steps",
   "professional_depth": "T0",
-  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "professional_depth_label": "Exposure: recognition or guided reading",
   "estimated_minutes": 15,
-  "prerequisites": "Ninguno."
+  "prerequisites": "None."
 }

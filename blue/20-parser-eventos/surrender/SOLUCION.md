@@ -1,6 +1,8 @@
-# Surrender — B20: Parser de telemetría ruidosa
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-Una solución correcta conserva el primer registro con `event_id` único, normaliza todas las fechas a UTC, ordena por instante y separa JSON inválido de registros con esquema/fecha inválidos.
+# Surrender — B20: Noisy telemetry parser
+
+A correct solution keeps the first record with a unique `event_id`, normalizes all timestamps to UTC, sorts by instant, and separates invalid JSON from records with invalid schema/timestamps.
 
 ```python
 import json
@@ -61,4 +63,4 @@ def parse_events(lines):
     return results, stats
 ```
 
-La ordenación usa el instante `datetime`, no la cadena ISO: las fracciones de segundo tienen precisión variable y pueden quedar mal ordenadas lexicográficamente. La muestra es sintética; no genera actividad de red ni atribuye intención.
+Sort by the `datetime` instant, not the ISO string: fractional seconds have variable precision and may sort incorrectly as text. The sample is synthetic; it generates no network activity and attributes no intent.

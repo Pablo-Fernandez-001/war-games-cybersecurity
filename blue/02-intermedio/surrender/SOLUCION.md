@@ -1,5 +1,7 @@
-# Surrender — 02: Cabeceras y hardening
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se observan CSP restrictiva, nosniff y protección de framing.
+# Surrender — 02: Headers and hardening
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es verificar controles de una respuesta web local.
+**Expected reasoning:** Observe restrictive CSP, nosniff, and framing protection.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to verify controls in a local web response.

@@ -1,5 +1,7 @@
-# Surrender — 11: Logs de identidad
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
 
-**Razonamiento esperado:** Se investiga contexto y frecuencia; nunca se recopilan contraseñas.
+# Surrender — 11: Identity logs
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es diseñar triage para eventos de autenticación ficticios.
+**Expected reasoning:** Investigate context and frequency; never collect passwords.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to design triage for fictional authentication events.

@@ -1,11 +1,11 @@
-# Artefactos sintéticos
+# Synthetic artifacts
 
-Todo en esta carpeta es inventado para formación: no procede de redes, radios, dispositivos ni incidentes reales.
+Everything in this directory is fictional and intended for training; it does not come from real networks, radios, devices, or incidents.
 
-- `red/flows.csv`: metadatos de flujos ficticios para análisis offline.
-- `bluetooth/anuncios.jsonl`: campos de anuncios BLE inventados; no son capturas de radio.
-- `reverse/suma_x86_64.s`: función inocua que suma dos enteros.
-- `decodificacion/mensaje.txt`: texto Base64 que no contiene credenciales.
-- `incidente/cronologia.jsonl`: cronología de un caso tabletop ficticio.
+- `red/flows.csv`: fictional flow metadata for offline analysis.
+- `bluetooth/anuncios.jsonl`: invented BLE advertising fields; not radio captures.
+- `reverse/suma_x86_64.s`: a benign function that adds two integers.
+- `decodificacion/mensaje.txt`: Base64 text containing no credentials.
+- `incidente/cronologia.jsonl`: timeline for a fictional tabletop case.
 
-No uses estos ejemplos para identificar dispositivos reales ni conectes el laboratorio a un adaptador Bluetooth.
+Do not use these examples to identify real devices or connect the range to a Bluetooth adapter.

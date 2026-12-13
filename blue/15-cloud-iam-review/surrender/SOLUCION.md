@@ -1,5 +1,7 @@
+**Spanish:** [Spoiler solution](SOLUCION.es.md)
+
 # Surrender — 15: Cloud IAM review
 
-**Razonamiento esperado:** Los permisos se minimizan y se revisan; no se realizan cambios en nubes reales.
+**Expected reasoning:** Minimize and review permissions; make no changes in real clouds.
 
-Una respuesta sólida respeta el alcance, diferencia hechos de hipótesis, propone una mitigación proporcionada y define un retest reproducible. El objetivo del ejercicio es validar revisión de permisos en papel.
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to review permissions on paper.

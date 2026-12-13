@@ -2,10 +2,10 @@
   "team": "purple",
   "number": "25",
   "folder": "25-purple-dmz",
-  "title": "Purple: validación independiente de DMZ",
-  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
-  "certification_focus": "MITRE ATT&CK Defender Purple Teaming: prueba, señal, control corregido y retest.",
-  "objective": "Validar topología DMZ, detección y control de autorización con evidencia desde ambos extremos.",
+  "title": "Purple: independent DMZ validation",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "MITRE ATT&CK Defender Purple Teaming: test, signal, corrected control, and retest.",
+  "objective": "Validate DMZ topology, detection, and authorization using evidence from both sides.",
   "artifact": "../../src/laboratorio/dmz-range/README.md",
   "compose_profile": "purple-25",
   "services": [
@@ -16,9 +16,9 @@
   ],
   "mode": "container",
   "difficulty": "D4",
-  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
   "professional_depth": "T3",
-  "professional_depth_label": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
   "estimated_minutes": 180,
-  "prerequisites": "Conocer redes Docker internas, HTTP y controles de autorización."
+  "prerequisites": "Know internal Docker networks, HTTP, and authorization controls."
 }
