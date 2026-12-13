@@ -1,0 +1,21 @@
+{
+  "team": "blue",
+  "number": "00",
+  "folder": "00-duckling",
+  "title": "Duckling: event triage",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
+  "certification_focus": "",
+  "objective": "Read synthetic events and distinguish an alert from a confirmed incident.",
+  "artifact": "../../src/labs/blue/data/events.jsonl",
+  "compose_profile": "blue-00",
+  "services": [
+    "blue-analyzer"
+  ],
+  "mode": "container",
+  "difficulty": "D1",
+  "difficulty_label": "Guided: known operation with explicit steps",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposure: recognition or guided reading",
+  "estimated_minutes": 15,
+  "prerequisites": "None; follow the README steps."
+}

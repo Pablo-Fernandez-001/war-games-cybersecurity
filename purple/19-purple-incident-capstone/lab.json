@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "19",
+  "folder": "19-purple-incident-capstone",
+  "title": "Purple capstone: incident day",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "",
+  "objective": "Combine scope, detection, response, and improvement in a tabletop.",
+  "artifact": "../../src/labs/synthetic/incident/timeline.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 60,
+  "prerequisites": "Complete Red/Blue modules and write an improvement plan."
+}

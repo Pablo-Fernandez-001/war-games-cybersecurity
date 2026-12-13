@@ -1,0 +1,5 @@
+# Surrender — 06: BLE and privacy
+
+**Expected reasoning:** Do not identify real people or devices. Reference artifact: `../../src/labs/synthetic/bluetooth/advertisements.jsonl`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to validate cautious interpretation of ble records.

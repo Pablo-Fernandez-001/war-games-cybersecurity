@@ -6,7 +6,7 @@
   "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
   "certification_focus": "",
   "objective": "Build a timeline for a fictional case.",
-  "artifact": "../../src/laboratorio/sintetico/incidente/cronologia.jsonl",
+  "artifact": "../../src/labs/synthetic/incident/timeline.jsonl",
   "compose_profile": "",
   "services": [],
   "mode": "offline",

@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "14",
+  "folder": "14-static-assembly-analysis",
+  "title": "Static assembly analysis",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "",
+  "objective": "Trace registers and control flow in benign code.",
+  "artifact": "../../src/labs/synthetic/reverse/sum_x86_64.s",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D1",
+  "difficulty_label": "Guided: known operation with explicit steps",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposure: recognition or guided reading",
+  "estimated_minutes": 30,
+  "prerequisites": "Know x86-64 registers and calling conventions."
+}

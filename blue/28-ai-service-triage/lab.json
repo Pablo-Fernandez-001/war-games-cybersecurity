@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "28",
+  "folder": "28-ai-service-triage",
+  "title": "AI service triage",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
+  "certification_focus": "Black Hat Training AI-security topics; defensive triage without evasion tests.",
+  "objective": "Assess synthetic retrieval, tool authorization, and data-redaction events.",
+  "artifact": "../../src/labs/cert-prep/evidence/ai-service-events.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 75,
+  "prerequisites": "Understand authorization, privacy, and AI telemetry."
+}

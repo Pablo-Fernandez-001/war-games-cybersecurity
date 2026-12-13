@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "16",
+  "folder": "16-static-code-review",
+  "title": "Static code review",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
+  "certification_focus": "",
+  "objective": "Recognize safe practices in a small benign sample.",
+  "artifact": "../../src/labs/synthetic/reverse/sum_x86_64.s",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D1",
+  "difficulty_label": "Guided: known operation with explicit steps",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposure: recognition or guided reading",
+  "estimated_minutes": 20,
+  "prerequisites": "Read simple x86-64 instructions."
+}

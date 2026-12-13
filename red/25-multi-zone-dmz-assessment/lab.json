@@ -1,0 +1,22 @@
+{
+  "team": "red",
+  "number": "25",
+  "folder": "25-multi-zone-dmz-assessment",
+  "title": "Multi-zone DMZ assessment",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "CCRTS/OSEP topics: scope, DMZ architecture, finding, and retest; partial coverage, loopback only.",
+  "objective": "Assess a local service with a loopback-only gateway and private API.",
+  "artifact": "../../src/labs/dmz-range/README.md",
+  "compose_profile": "red-25",
+  "services": [
+    "dmz-gateway-practice",
+    "dmz-api-practice"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T2",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
+  "estimated_minutes": 120,
+  "prerequisites": "Know HTTP, internal Docker networks, and local DMZ boundaries."
+}

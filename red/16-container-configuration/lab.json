@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "16",
+  "folder": "16-container-configuration",
+  "title": "Container configuration review",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "",
+  "objective": "Inspect local Compose configuration.",
+  "artifact": "",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 30,
+  "prerequisites": "Know container images, ports, and capabilities."
+}

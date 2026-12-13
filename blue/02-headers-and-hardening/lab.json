@@ -1,0 +1,21 @@
+{
+  "team": "blue",
+  "number": "02",
+  "folder": "02-headers-and-hardening",
+  "title": "Headers and hardening",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
+  "certification_focus": "",
+  "objective": "Verify controls in a local web response.",
+  "artifact": "",
+  "compose_profile": "blue-02",
+  "services": [
+    "web-hardened"
+  ],
+  "mode": "container",
+  "difficulty": "D1",
+  "difficulty_label": "Guided: known operation with explicit steps",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposure: recognition or guided reading",
+  "estimated_minutes": 20,
+  "prerequisites": "Know the purpose of HTTP headers."
+}

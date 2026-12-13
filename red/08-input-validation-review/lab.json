@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "08",
+  "folder": "08-input-validation-review",
+  "title": "Input validation review",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "",
+  "objective": "Find validation flaws in benign code review.",
+  "artifact": "",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 20,
+  "prerequisites": "Understand data validation and types."
+}

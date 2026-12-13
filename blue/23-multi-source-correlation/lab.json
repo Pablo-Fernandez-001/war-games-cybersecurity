@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "23",
+  "folder": "23-multi-source-correlation",
+  "title": "Multi-source correlation",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
+  "certification_focus": "",
+  "objective": "Build a parser to normalize and correlate synthetic web/API events.",
+  "artifact": "../../src/labs/cert-prep/evidence",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T2",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
+  "estimated_minutes": 180,
+  "prerequisites": "Python, unit tests, JSONL, and correlation keys."
+}

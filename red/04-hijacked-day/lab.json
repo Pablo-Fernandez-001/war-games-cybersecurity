@@ -6,7 +6,7 @@
   "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
   "certification_focus": "",
   "objective": "Write a scoped, authorized finding.",
-  "artifact": "../../src/laboratorio/sintetico/incidente/cronologia.jsonl",
+  "artifact": "../../src/labs/synthetic/incident/timeline.jsonl",
   "compose_profile": "",
   "services": [],
   "mode": "offline",

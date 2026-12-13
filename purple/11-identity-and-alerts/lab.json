@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "11",
+  "folder": "11-identity-and-alerts",
+  "title": "Identity and alerts",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "",
+  "objective": "Align identity control with detection signals.",
+  "artifact": "",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 30,
+  "prerequisites": "Know MFA and authentication logs."
+}

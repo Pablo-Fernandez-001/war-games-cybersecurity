@@ -1,0 +1,21 @@
+{
+  "team": "red",
+  "number": "21",
+  "folder": "21-guided-finding-handoff",
+  "title": "Guided finding handoff",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "",
+  "objective": "Complete an authorized cycle from known test through retest with explicit steps.",
+  "artifact": "../../src/labs/api-lab/README.md",
+  "compose_profile": "red-21",
+  "services": [
+    "api-practice"
+  ],
+  "mode": "container",
+  "difficulty": "D1",
+  "difficulty_label": "Guided: known operation with explicit steps",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 45,
+  "prerequisites": "Complete Red 20 and know the handoff format."
+}

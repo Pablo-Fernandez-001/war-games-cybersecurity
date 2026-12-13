@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "09",
+  "folder": "09-data-minimization",
+  "title": "Data minimization",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "",
+  "objective": "Verify that reports and telemetry do not expose values.",
+  "artifact": "../../src/labs/synthetic/data/records.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 25,
+  "prerequisites": "Classify data, secrets, and retention requirements."
+}

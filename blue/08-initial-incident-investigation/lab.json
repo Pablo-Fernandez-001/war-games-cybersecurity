@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "08",
+  "folder": "08-initial-incident-investigation",
+  "title": "Initial incident investigation",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
+  "certification_focus": "",
+  "objective": "Practice evidence preservation and escalation.",
+  "artifact": "../../src/labs/synthetic/incident/timeline.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 40,
+  "prerequisites": "Know evidence preservation and escalation."
+}

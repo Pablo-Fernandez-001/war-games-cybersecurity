@@ -1,6 +1,0 @@
-{"case_id":"HIJACKED-DAY-01","time":"09:00","event":"exercise_started","detail":"Alerta ficticia recibida por el equipo"}
-{"case_id":"HIJACKED-DAY-01","time":"09:05","event":"synthetic_web_signal","detail":"Three unknown routes in the practice flow dataset"}
-{"case_id":"HIJACKED-DAY-01","time":"09:12","event":"triage","detail":"Blue confirms all data is labeled SYNTHETIC"}
-{"case_id":"HIJACKED-DAY-01","time":"09:20","event":"red_observation","detail":"Red documents sample configuration exposure on the local target"}
-{"case_id":"HIJACKED-DAY-01","time":"09:35","event":"purple_validation","detail":"Purple compares observation, log, and detection criteria"}
-{"case_id":"HIJACKED-DAY-01","time":"09:50","event":"exercise_closed","detail":"Fictional remediation, owner, and retest date are assigned"}

@@ -3,7 +3,7 @@ name: cybersecurity-lab
 services:
   web-demo:
     build:
-      context: ./src/laboratorio/web-demo
+      context: ./src/labs/web-demo
     profiles:
       - red-00
       - red-01
@@ -33,7 +33,7 @@ services:
 
   web-hardened:
     build:
-      context: ./src/laboratorio/web-demo
+      context: ./src/labs/web-demo
     profiles:
       - blue-02
       - purple-00
@@ -71,7 +71,7 @@ services:
     network_mode: "none"
     read_only: true
     volumes:
-      - ./src/laboratorio/blue:/lab:ro
+      - ./src/labs/blue:/lab:ro
     cap_drop: ["ALL"]
     security_opt:
       - no-new-privileges:true
@@ -82,7 +82,7 @@ services:
 
   api-practice:
     build:
-      context: ./src/laboratorio/api-lab
+      context: ./src/labs/api-lab
     profiles:
       - red-20
       - red-21
@@ -109,7 +109,7 @@ services:
 
   api-reference:
     build:
-      context: ./src/laboratorio/api-lab
+      context: ./src/labs/api-lab
     profiles:
       - purple-20
       - purple-21
@@ -134,7 +134,7 @@ services:
 
   dmz-gateway-practice:
     build:
-      context: ./src/laboratorio/dmz-range
+      context: ./src/labs/dmz-range
     command: ["python", "-u", "gateway.py"]
     environment:
       UPSTREAM_URL: http://dmz-api-practice:8000
@@ -163,7 +163,7 @@ services:
 
   dmz-api-practice:
     build:
-      context: ./src/laboratorio/dmz-range
+      context: ./src/labs/dmz-range
     command: ["python", "-u", "api.py"]
     environment:
       LAB_MODE: practice
@@ -187,7 +187,7 @@ services:
 
   dmz-gateway-reference:
     build:
-      context: ./src/laboratorio/dmz-range
+      context: ./src/labs/dmz-range
     command: ["python", "-u", "gateway.py"]
     environment:
       UPSTREAM_URL: http://dmz-api-reference:8000
@@ -215,7 +215,7 @@ services:
 
   dmz-api-reference:
     build:
-      context: ./src/laboratorio/dmz-range
+      context: ./src/labs/dmz-range
     command: ["python", "-u", "api.py"]
     environment:
       LAB_MODE: secure

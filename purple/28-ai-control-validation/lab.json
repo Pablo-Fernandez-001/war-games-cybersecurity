@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "28",
+  "folder": "28-ai-control-validation",
+  "title": "Purple validation of AI controls",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "MITRE Purple topics: validate AI-service controls and telemetry; not an AI certification.",
+  "objective": "Validate tenant isolation, tool authorization, and data minimization using synthetic events.",
+  "artifact": "../../src/labs/cert-prep/evidence/ai-service-events.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 75,
+  "prerequisites": "Know trust boundaries, authorization, and privacy in AI applications."
+}

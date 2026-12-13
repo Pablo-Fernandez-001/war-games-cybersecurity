@@ -1,0 +1,25 @@
+# 12 — Synthetic BLE records
+
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D2 — Applied: bounded evidence and limited alternatives.<br>
+**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICATIONS.md`; this is not an official equivalence.<br>
+
+**Estimated time:** 20 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Understand UUID, RSSI, and BLE conceptually.<br>
+**Objective:** Interpret fictional BLE fields without accessing radios.
+
+## Preparation
+
+Read `../../src/SAFETY.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/labs/synthetic/bluetooth/advertisements.jsonl`.
+
+## Exercise
+
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Compare UUID, RSSI, and labels in the synthetic records.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
+
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

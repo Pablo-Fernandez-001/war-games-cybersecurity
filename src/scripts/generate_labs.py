@@ -6,106 +6,105 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 # Each row: folder, title, objective, exercise, expected result, artifact, Compose profile.
-LABS_ES = {
-    "red": [
-        ("00-patito", "Patito: alcance y observación", "Practicar alcance y observación HTTP permitida.", "Consulta solo la página inicial local y registra estado, contenido y alcance.", "El objetivo autorizado es únicamente loopback; una observación no demuestra impacto fuera de ese alcance.", "", "red-00"),
-        ("01-principiante", "HTTP sin adivinar", "Documentar respuestas de rutas expresamente conocidas.", "Compara `/` y `/health` en el objetivo local; anota método, estado y tipo de contenido.", "Las dos rutas documentadas son evidencia reproducible; no es necesario buscar rutas adicionales.", "", "red-01"),
-        ("02-intermedio", "Configuración de demostración", "Identificar una divulgación deliberada de datos ficticios.", "Consulta `/public-config` solo en el objetivo local y registra por qué `DEMO-NOT-A-SECRET` no es una credencial.", "La configuración pública y `debug` ilustran exposición; el dato está marcado como sintético.", "", "red-02"),
-        ("03-avanzado", "Lectura de flujos offline", "Analizar metadatos de red sin generar tráfico.", "Agrupa filas por origen y describe la secuencia temporal de la muestra sintética.", "El análisis identifica patrones y limitaciones, no una identidad ni una intrusión real.", "../../src/laboratorio/sintetico/red/flows.csv", ""),
-        ("04-hijacked-day", "Hijacked Day: informe", "Redactar un hallazgo autorizado y acotado.", "Usa la cronología sintética para redactar impacto, evidencia mínima, mitigación y retest.", "El informe separa hechos de hipótesis y no atribuye un actor.", "../../src/laboratorio/sintetico/incidente/cronologia.jsonl", ""),
-        ("05-cabeceras-http", "Inventario de cabeceras", "Revisar controles HTTP sin explotar entradas.", "Compara las cabeceras observables del objetivo didáctico y formula una recomendación.", "Los controles se informan como brechas de configuración, no como prueba de explotación.", "", "red-05"),
-        ("06-modelado-amenazas", "Modelado de amenazas", "Definir activos, límites y abuso potencial en un sistema ficticio.", "Dibuja los límites de confianza de una aplicación de ejemplo y prioriza tres riesgos.", "Cada riesgo incluye activo, condición, impacto y control; no incluye una cadena de ataque.", "", ""),
-        ("07-identidad-segura", "Revisión de identidad", "Evaluar requisitos de autenticación y sesión de forma documental.", "Revisa una política ficticia de MFA, expiración y recuperación; señala controles faltantes.", "La revisión recomienda MFA resistente al phishing, sesiones limitadas y recuperación auditable.", "", ""),
-        ("08-validacion-entradas", "Revisión de validación", "Encontrar fallos de validación mediante revisión de código inocuo.", "Inspecciona un pseudocódigo de formulario y anota límites, tipos y errores esperables.", "La validación se realiza en servidor, con allowlist y mensajes que no revelan detalles internos.", "", ""),
-        ("09-api-contratos", "API: contrato documentado", "Revisar un contrato ficticio sin enumerar servicios.", "Evalúa métodos, autorización declarada y minimización de respuestas en un contrato de ejemplo.", "Cada operación tiene autorización explícita y devuelve solo los campos necesarios.", "", ""),
-        ("10-redes-segmentadas", "Segmentación: diseño", "Analizar una topología autorizada sin probar otras redes.", "Dibuja los servicios del Compose y etiqueta exposición local, red interna y servicio sin red.", "El diagrama distingue host, loopback, red interna y `network_mode: none`.", "", ""),
-        ("11-dns-forense", "DNS: análisis de registros", "Interpretar registros DNS sintéticos offline.", "Agrupa las consultas por nombre y cliente en la muestra DNS; identifica repetición temporal y separa dato observado de hipótesis.", "Los nombres usan dominios reservados para documentación; los patrones sirven para practicar triage y nunca deben consultarse externamente.", "../../src/laboratorio/sintetico/dns/queries.csv", ""),
-        ("12-ble-sintetico", "BLE: lectura offline", "Interpretar campos BLE ficticios sin acceder a radios.", "Compara UUID, RSSI y etiquetas de los registros sintéticos.", "RSSI no prueba ubicación y las etiquetas no identifican un dispositivo real.", "../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl", ""),
-        ("13-codificacion", "Codificación no es cifrado", "Reconocer formatos reversibles con datos inocuos.", "Decodifica localmente la cadena de práctica y explica su límite de confidencialidad.", "Base64 es reversible y no protege secretos.", "../../src/laboratorio/sintetico/decodificacion/mensaje.txt", ""),
-        ("14-assembly-estatico", "Assembly estático", "Seguir registros y flujo de control en código benigno.", "Anota los argumentos y el valor de retorno de la función de suma sin ejecutarla.", "La función suma dos enteros y retorna; la muestra no permite inferir comportamiento malicioso.", "../../src/laboratorio/sintetico/reverse/suma_x86_64.s", ""),
-        ("15-cloud-iam-tabletop", "Cloud IAM tabletop", "Revisar permisos ficticios sin acceder a una nube.", "Inspecciona una política de ejemplo e identifica permisos excesivos por principio de mínimo privilegio.", "La recomendación reduce permisos y requiere aprobación; no se hacen llamadas a proveedores.", "", ""),
-        ("16-config-contenedores", "Configuración de contenedores", "Inspeccionar configuración local de Compose.", "Revisa puertos, redes, usuario, capacidades, montajes y límites de recursos.", "Los servicios no usan modo privilegiado, socket Docker ni puertos públicos.", "", ""),
-        ("17-secretos-sinteticos", "Manejo de secretos", "Identificar valores ficticios y diseñar un flujo de manejo seguro.", "Clasifica los campos marcados `SYNTHETIC`; propone rotación y eliminación para un caso hipotético.", "No se copia ningún valor a sistemas externos; los secretos reales no deben estar en logs.", "../../src/laboratorio/sintetico/datos/records.jsonl", ""),
-        ("18-informe-profesional", "Informe profesional", "Comunicar hallazgos con evidencia proporcional.", "Convierte una observación local en resumen ejecutivo, impacto, evidencia y recomendación.", "El informe incluye alcance, severidad razonada y pasos de retest verificables.", "", ""),
-        ("19-capstone-red", "Capstone Red: evaluación segura", "Integrar alcance, observación y comunicación en una simulación.", "Analiza únicamente el paquete ficticio, registra acciones permitidas y entrega un informe.", "No hay acceso lateral, evasión ni extracción; se entrega un hallazgo reproducible y remediable.", "../../src/laboratorio/sintetico/incidente/cronologia.jsonl", ""),
-        ("20-api-autorizacion", "Matriz de autorización de API local", "Verificar cuatro decisiones de autorización en un objetivo local con identidades y registros ficticios.", "Ejecuta `python src\\laboratorio\\api-lab\\check_matrix.py`; clasifica cada respuesta con la matriz de acceso y documenta solo evidencia sintética. El código de salida distinto de cero es esperado si detecta el caso cruzado.", "La prueba confirma que el usuario propietario puede leer su registro, que otro usuario no debe poder leerlo y que la ausencia de identidad debe rechazarse. El objetivo inicial muestra intencionalmente un control faltante.", "../../src/laboratorio/api-lab/README.md", "red-20"),
-        ("21-handoff-guiado", "Handoff guiado de un hallazgo", "Completar un ciclo autorizado con pasos explícitos, desde la prueba conocida hasta el retest.", "Ejecuta la matriz fija de Red 20, entrega al equipo Blue el estado cruzado observado y usa Purple 21 para verificar el rechazo y la lectura propietaria. No cambies el alcance ni los casos.", "La ficha conserva alcance, estados 200/200/200/401 en práctica, propietario ficticio, handoff y retest 200/403/200/401 en referencia.", "../../src/laboratorio/api-lab/README.md", "red-21"),
-        ("22-evidencia-ambigua", "Paquete de evidencia contradictoria", "Analizar evidencia de varios servicios con timestamps, versiones y trazas parcialmente inconsistentes.", "Revisa `scope.json`, `web-events.jsonl`, `api-events.jsonl` y `flows.csv`; separa observación, hipótesis y datos que no pueden correlacionarse. Entrega solo un informe analítico, sin probar ni corregir servicios.", "El informe identifica la lectura cruzada 200 en la práctica, el rechazo 403 en referencia y la exposición sintética web; conserva incertidumbres de run_id/trace_id y no atribuye intención.", "../../src/laboratorio/cert-prep/evidence", ""),
-        ("23-verificacion-multipunto", "Verificación multipunto local", "Ejecutar pruebas fijas en dos servicios locales y evaluar el resultado sin ampliar el alcance.", "Inicia el perfil red-23 y ejecuta `python src\\laboratorio\\cert-prep\\verify_controls.py --practice`; compara la ruta web conocida y la matriz API con el criterio de aceptación.", "La prueba reproduce únicamente los estados esperados del objetivo local y genera evidencia etiquetada; cualquier diferencia se reporta sin reintentos expansivos.", "../../src/laboratorio/cert-prep/README.md", "red-23"),
-        ("24-assessment-integrado", "Assessment integrado con handoff", "Integrar alcance, evidencia web/API, incertidumbre y coordinación de retest en un ejercicio local.", "En red-24 ejecuta `python src\\laboratorio\\cert-prep\\verify_controls.py --practice`, correlaciona sus trazas con el paquete sintético y redacta un hallazgo reproducible; entrega el caso a Blue 24 y completa el retest Purple 24 contra los servicios corregidos.", "Se conserva evidencia mínima, se distingue práctica de referencia, el handoff tiene criterio de cierre y el retest confirma propietario permitido, acceso cruzado denegado y rutas web endurecidas.", "../../src/laboratorio/cert-prep/README.md", "red-24"),
-        ("25-dmz-multizona", "Assessment de DMZ multi-zona", "Evaluar un servicio local con gateway publicado solo en loopback y API privada.", "Inicia red-25; dibuja DMZ y zona de aplicación desde Compose y ejecuta `python src\\laboratorio\\dmz-range\\verify_matrix.py --mode practice`. No uses escáneres ni cambies el destino fijo.", "El gateway expone únicamente el puerto loopback 8084; la API no publica puertos; el caso sintético de acceso cruzado devuelve 200 en práctica y queda documentado como hallazgo.", "../../src/laboratorio/dmz-range/README.md", "red-25"),
-        ("26-reverse-estatico", "CTF original: análisis estático benigno", "Inferir el flujo de control de una función x86-64 no maliciosa a partir de assembly fuente.", "Lee `branching_demo_x86_64.s` sin compilar ni ejecutar; identifica entradas, ramas, retornos y límites de confianza para cada caso.", "El ejemplo solo clasifica valores y retorna códigos constantes; no contiene payload, explotación ni comportamiento de sistema.", "../../src/laboratorio/sintetico/reverse/branching_demo_x86_64.s", ""),
-        ("27-kubernetes-postura", "Revisión de postura Kubernetes", "Analizar configuración y eventos sintéticos de clúster para priorizar controles de identidad, workload y red.", "Revisa `kubernetes-audit.jsonl`; clasifica exposición de permisos, token montado, imagen sin firma y ausencia de política por impacto y evidencia.", "Se proponen mínimo privilegio, contexto no-root, revisión de procedencia y política de red por defecto; no se inicia ni contacta ningún clúster.", "../../src/laboratorio/cert-prep/evidence/kubernetes-audit.jsonl", ""),
-        ("28-cloud-identidad", "Assessment de identidad cloud", "Revisar una secuencia sintética de cambios de permisos y aprobaciones sin acceder a proveedores cloud.", "Correlaciona `cloud-identity-events.jsonl` por principal, tiempo y ticket; redacta el hallazgo de privilegio y la evidencia que falta.", "El cambio administrativo de alcance tenant sin aprobación es una brecha de control; no prueba uso indebido ni identidad real.", "../../src/laboratorio/cert-prep/evidence/cloud-identity-events.jsonl", ""),
-        ("29-capstone-dmz", "Capstone Red: DMZ, evidencia y retest", "Completar un assessment acotado en una topología multi-zona con hallazgo, comunicación y retest controlado.", "Inicia red-29, ejecuta la matriz `--mode full`, correlaciona solo los logs del perfil elegido y entrega el hallazgo a Blue 29 y Purple 29 para decisión y retest.", "El reporte conserva alcance loopback, evidencia sintética, exposición del caso de práctica, denegación 403 de la referencia y diagrama de redes; ningún servicio backend está publicado en el host.", "../../src/laboratorio/dmz-range/README.md", "red-29"),
+LAB_PATHS = {
+    'red': [
+        ("00-duckling", "", "red-00"),
+        ("01-known-http-routes", "", "red-01"),
+        ("02-demo-configuration", "", "red-02"),
+        ("03-offline-flow-analysis", "../../src/labs/synthetic/network/flows.csv", ""),
+        ("04-hijacked-day", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("05-http-header-inventory", "", "red-05"),
+        ("06-threat-modeling", "", ""),
+        ("07-identity-review", "", ""),
+        ("08-input-validation-review", "", ""),
+        ("09-api-contracts", "", ""),
+        ("10-network-segmentation", "", ""),
+        ("11-dns-log-forensics", "../../src/labs/synthetic/dns/queries.csv", ""),
+        ("12-synthetic-ble", "../../src/labs/synthetic/bluetooth/advertisements.jsonl", ""),
+        ("13-encoding-not-encryption", "../../src/labs/synthetic/decoding/message.txt", ""),
+        ("14-static-assembly-analysis", "../../src/labs/synthetic/reverse/sum_x86_64.s", ""),
+        ("15-cloud-iam-tabletop", "", ""),
+        ("16-container-configuration", "", ""),
+        ("17-synthetic-secret-handling", "../../src/labs/synthetic/data/records.jsonl", ""),
+        ("18-professional-report", "", ""),
+        ("19-red-capstone", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("20-local-api-authorization-matrix", "../../src/labs/api-lab/README.md", "red-20"),
+        ("21-guided-finding-handoff", "../../src/labs/api-lab/README.md", "red-21"),
+        ("22-contradictory-evidence", "../../src/labs/cert-prep/evidence", ""),
+        ("23-local-multi-point-verification", "../../src/labs/cert-prep/README.md", "red-23"),
+        ("24-integrated-assessment", "../../src/labs/cert-prep/README.md", "red-24"),
+        ("25-multi-zone-dmz-assessment", "../../src/labs/dmz-range/README.md", "red-25"),
+        ("26-original-static-analysis", "../../src/labs/synthetic/reverse/branching_demo_x86_64.s", ""),
+        ("27-kubernetes-posture", "../../src/labs/cert-prep/evidence/kubernetes-audit.jsonl", ""),
+        ("28-cloud-identity-assessment", "../../src/labs/cert-prep/evidence/cloud-identity-events.jsonl", ""),
+        ("29-dmz-capstone", "../../src/labs/dmz-range/README.md", "red-29"),
     ],
-    "blue": [
-        ("00-patito", "Patito: triage de eventos", "Leer eventos sintéticos y separar alerta de incidente confirmado.", "Ejecuta el analizador local y verifica el recuento y la etiqueta `SYNTHETIC`.", "La lectura sensible es simulada; se pide contexto antes de escalar.", "../../src/laboratorio/blue/data/events.jsonl", "blue-00"),
-        ("01-principiante", "Línea base web", "Reconocer eventos normales y anómalos en registros de práctica.", "Compara los eventos de health-check con la lectura de configuración simulada.", "El patrón requiere triage pero no prueba una brecha real.", "../../src/laboratorio/blue/data/events.jsonl", "blue-01"),
-        ("02-intermedio", "Cabeceras y hardening", "Verificar controles de una respuesta web local.", "Inspecciona la respuesta endurecida en `127.0.0.1:8081` y anota cabeceras presentes.", "Se observan CSP restrictiva, nosniff y protección de framing.", "", "blue-02"),
-        ("03-avanzado", "Calidad de eventos", "Validar integridad básica de logs estructurados.", "Revisa el JSONL, identifica campos ausentes y propone validación sin almacenar secretos.", "Cada registro debe parsearse, llevar tipo de evento y evitar datos sensibles.", "", "blue-03"),
-        ("04-hijacked-day", "Hijacked Day: triage", "Construir una cronología de un caso ficticio.", "Ordena los eventos sintéticos y separa observaciones, decisiones e inferencias.", "La cronología conserva etiquetas sintéticas y no atribuye un actor.", "../../src/laboratorio/sintetico/incidente/cronologia.jsonl", ""),
-        ("05-flujos-red", "Flujos de red offline", "Evaluar señales de tráfico a partir de metadatos ficticios.", "Agrupa por cliente y calcula el intervalo de solicitudes desconocidas.", "Tres rutas desconocidas en cuatro segundos merecen revisión, no atribución.", "../../src/laboratorio/sintetico/red/flows.csv", ""),
-        ("06-ble-offline", "BLE: telemetría", "Interpretar campos de anuncios sin capturar radio.", "Etiqueta UUID y RSSI sintéticos y documenta qué no se puede inferir.", "No se deduce ubicación ni identidad de registros ficticios.", "../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl", ""),
-        ("07-reglas-deteccion", "Lógica de detección", "Escribir una regla legible sobre eventos sintéticos.", "Define condición, ventana temporal, severidad y exclusiones benignas en pseudocódigo.", "La regla debe explicar por qué alerta y cómo se evita alertar por health-check.", "../../src/laboratorio/blue/data/events.jsonl", ""),
-        ("08-investigacion-incidente", "Investigación inicial", "Practicar preservación de evidencia y escalamiento.", "Usa la cronología y redacta qué conservarías, a quién avisarías y qué falta saber.", "Se preservan registros, se valida el alcance y se evitan cambios destructivos.", "../../src/laboratorio/sintetico/incidente/cronologia.jsonl", ""),
-        ("09-proteccion-datos", "Minimización de datos", "Reducir riesgo de exposición en telemetría ficticia.", "Clasifica los campos del dataset y propone enmascarado y retención.", "No se registran secretos; solo se conservan campos necesarios durante plazo definido.", "../../src/laboratorio/sintetico/datos/records.jsonl", ""),
-        ("10-hardening-docker", "Hardening de Docker", "Revisar controles locales de contenedores.", "Inspecciona `compose.yaml` y registra límites, puertos, capacidades y red.", "El objetivo corre sin privilegios, con loopback y límites explícitos.", "", ""),
-        ("11-identidad-logs", "Logs de identidad", "Diseñar triage para eventos de autenticación ficticios.", "Clasifica una secuencia hipotética de éxito, fallo y MFA sin usar credenciales reales.", "Se investiga contexto y frecuencia; nunca se recopilan contraseñas.", "", ""),
-        ("12-gestion-vulnerabilidades", "Gestión de vulnerabilidades", "Priorizar hallazgos con contexto de negocio.", "Ordena tres hallazgos ficticios por exposición, impacto, mitigación disponible y propietario.", "La prioridad no depende solo de una puntuación; se documenta riesgo y fecha.", "", ""),
-        ("13-modelado-amenazas", "Amenazas y controles", "Mapear amenazas a controles preventivos y detectivos.", "Construye una matriz de activo, evento, control y evidencia para una app inventada.", "La matriz separa prevención, detección, respuesta y limitaciones.", "", ""),
-        ("14-ransomware-tabletop", "Ransomware tabletop", "Practicar respuesta sin ejecutar malware ni modificar archivos.", "Analiza la telemetría marcada como sintética y redacta contención y recuperación.", "Se preserva evidencia, se activa el plan y se valida restauración desde copia limpia.", "../../src/laboratorio/sintetico/ransomware/telemetria.jsonl", ""),
-        ("15-cloud-iam-review", "Cloud IAM review", "Validar revisión de permisos en papel.", "Evalúa una política ficticia de permisos y registra separación de funciones.", "Los permisos se minimizan y se revisan; no se realizan cambios en nubes reales.", "", ""),
-        ("16-revision-codigo", "Revisión estática de código", "Reconocer prácticas seguras en fuente pequeño e inocuo.", "Lee el ejemplo de assembly y explica función, registros y límites del análisis.", "Se analiza estáticamente; no se ejecuta ni se convierte en payload.", "../../src/laboratorio/sintetico/reverse/suma_x86_64.s", ""),
-        ("17-ajuste-alertas", "Ajuste de alertas", "Reducir falsos positivos con casos benignos sintéticos.", "Añade un control benigno a la hipótesis de detección y evalúa su efecto.", "La regla distingue health-check de la lectura simulada y explica la decisión.", "../../src/laboratorio/blue/data/events.jsonl", ""),
-        ("18-validacion-purple", "Validación Purple", "Comprobar detección y mitigación con un caso repetible.", "Define precondición, señal esperada, evidencia y criterio de retest.", "Un test cubre positivo y negativo y mantiene alcance local.", "", ""),
-        ("19-capstone-blue", "Capstone Blue: respuesta", "Coordinar triage, decisión y comunicación en tabletop.", "Analiza la cronología ficticia, redacta decisión de escalamiento y plan de mejora.", "La respuesta es proporcional, reversible y basada en evidencia sintética.", "../../src/laboratorio/sintetico/incidente/cronologia.jsonl", ""),
-        ("20-parser-eventos", "Parser de telemetría ruidosa", "Implementar un parser reproducible que normalice timestamps y descarte o aísle eventos malformados y duplicados.", "Desde `blue/20-parser-eventos`, completa `starter.py` y ejecuta `python -m unittest discover -s tests -v`; conserva trazabilidad de descartes, compara controles y justifica los resultados.", "El parser produce una cronología ordenada, conserva IDs y contabiliza duplicados y registros inválidos; las pruebas positivas y negativas pasan.", "data/events.jsonl", ""),
-        ("21-cierre-guiado", "Cierre guiado de incidente", "Seguir un runbook explícito desde una alerta conocida hasta evidencia, handoff y retest.", "Usa la ficha sintética de Red 21, verifica los cuatro eventos de la matriz, clasifica el caso como control fallido y entrega un ticket a Purple 21 para el retest.", "El ticket conserva IDs de evento, estado observado, responsable ficticio, condición de parada y resultado corregido; no contiene credenciales ni datos reales.", "../../src/laboratorio/cert-prep/evidence", ""),
-        ("22-triage-evidencia-ambigua", "Triage de evidencia ambigua", "Evaluar señales correlacionadas con timestamps y resultados parcialmente contradictorios.", "Analiza el paquete compartido y elabora una cronología con confianza por conclusión; distingue duplicados, ruido benigno, ejecución de práctica y retest de referencia. No escribas código ni cambies controles.", "El análisis identifica el caso cruzado de práctica y la diferencia de versión/run_id; reporta qué evidencia adicional pediría antes de declarar incidente.", "../../src/laboratorio/cert-prep/evidence", ""),
-        ("23-correlacion-multifuente", "Correlación multifuente", "Implementar un parser para normalizar y correlacionar eventos web/API sintéticos.", "Desde `blue/23-correlacion-multifuente`, completa `starter.py` y ejecuta `python -m unittest discover -s tests -v`; conserva procedencia, normaliza UTC, deduplica por fuente e identifica correlaciones solo cuando coinciden run_id y trace_id.", "Las pruebas cubren orden temporal, precisión fraccionaria, registros inválidos, duplicados, trazas no correlacionables y el paquete real de muestra.", "../../src/laboratorio/cert-prep/evidence", ""),
-        ("24-respuesta-integrada", "Respuesta integrada y retest", "Conducir triage reproducible en varios servicios desde señal inicial hasta cierre y retest Purple.", "Ejecuta la solución del parser Blue 23 sobre el paquete, compara la matriz de Red 24, redacta cronología/impacto/contención reversible y entrega criterios de retest a Purple 24.", "Se confirma el evento cruzado de práctica, se evita atribución no sustentada, el control corregido pasa positivos y negativos y el ticket documenta evidencia, riesgo residual y cierre.", "../../src/laboratorio/cert-prep/README.md", ""),
-        ("25-deteccion-dmz", "Detección en DMZ segmentada", "Correlacionar eventos de gateway y API en una topología local con práctica y referencia endurecida.", "Inicia blue-25; ejecuta la matriz fija `--mode full`, revisa `docker compose logs dmz-gateway-practice dmz-api-practice dmz-gateway-reference dmz-api-reference` y correlaciona `trace_id`, decisión y zona.", "La evidencia registra práctica 200 frente a referencia 403 para acceso cruzado, conserva lectura propia 200 y no incluye cuerpos sensibles; el backend permanece sin puerto publicado.", "../../src/laboratorio/dmz-range/README.md", "blue-25"),
-        ("26-hunt-kubernetes", "Hunt de auditoría Kubernetes", "Priorizar señales de identidad, permisos y configuración de workloads a partir de auditoría sintética.", "Analiza `kubernetes-audit.jsonl`, construye timeline, enlaza cada conclusión con event_id y separa riesgo de abuso confirmado.", "El caso prioritario combina regla amplia, scope cluster y falta de aprobación; el informe identifica señales ausentes y medidas preventivas sin atribuir actividad.", "../../src/laboratorio/cert-prep/evidence/kubernetes-audit.jsonl", ""),
-        ("27-hunt-identidad-cloud", "Hunt de identidad cloud", "Detectar cambios de privilegio y brechas de aprobación a partir de eventos cloud ficticios.", "Agrupa `cloud-identity-events.jsonl` por principal; compara permisos previos/posteriores, ventana temporal y ticket de cambio.", "El principal de servicio amplía permisos a tenant sin ticket aprobado; la alerta es una hipótesis priorizada, no evidencia de intrusión.", "../../src/laboratorio/cert-prep/evidence/cloud-identity-events.jsonl", ""),
-        ("28-triage-ai", "Triage de servicio AI", "Evaluar eventos sintéticos de recuperación, autorización de herramientas y redacción de datos.", "Analiza `ai-service-events.jsonl`; identifica las decisiones seguras, el contexto faltante y el punto que requiere revisión humana.", "Se reconoce la denegación de herramienta, la redacción y la solicitud de revisión; el dataset no contiene prompts de explotación ni datos reales.", "../../src/laboratorio/cert-prep/evidence/ai-service-events.jsonl", ""),
-        ("29-capstone-soc-dmz", "Capstone Blue: incidente en DMZ", "Conducir triage, correlación, handoff y retest en una aplicación multi-zona aislada.", "Inicia blue-29; ejecuta `verify_matrix.py --mode full`, correlaciona los logs por trace_id y entrega a Purple 29 una recomendación de control con criterio de cierre.", "El ticket enlaza caso de práctica, referencia corregida, IDs de eventos, alcance y riesgo residual; el retest prueba accesos permitidos y denegados sin ampliar destinos.", "../../src/laboratorio/dmz-range/README.md", "blue-29"),
+    'blue': [
+        ("00-duckling", "../../src/labs/blue/data/events.jsonl", "blue-00"),
+        ("01-web-baseline", "../../src/labs/blue/data/events.jsonl", "blue-01"),
+        ("02-headers-and-hardening", "", "blue-02"),
+        ("03-event-quality", "", "blue-03"),
+        ("04-hijacked-day", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("05-offline-network-flows", "../../src/labs/synthetic/network/flows.csv", ""),
+        ("06-ble-telemetry", "../../src/labs/synthetic/bluetooth/advertisements.jsonl", ""),
+        ("07-detection-logic", "../../src/labs/blue/data/events.jsonl", ""),
+        ("08-initial-incident-investigation", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("09-data-minimization", "../../src/labs/synthetic/data/records.jsonl", ""),
+        ("10-docker-hardening", "", ""),
+        ("11-identity-logs", "", ""),
+        ("12-vulnerability-management", "", ""),
+        ("13-threats-and-controls", "", ""),
+        ("14-ransomware-tabletop", "../../src/labs/synthetic/ransomware/telemetry.jsonl", ""),
+        ("15-cloud-iam-review", "", ""),
+        ("16-static-code-review", "../../src/labs/synthetic/reverse/sum_x86_64.s", ""),
+        ("17-alert-tuning", "../../src/labs/blue/data/events.jsonl", ""),
+        ("18-purple-validation", "", ""),
+        ("19-blue-response-capstone", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("20-noisy-telemetry-parser", "data/events.jsonl", ""),
+        ("21-guided-incident-closure", "../../src/labs/cert-prep/evidence", ""),
+        ("22-ambiguous-evidence-triage", "../../src/labs/cert-prep/evidence", ""),
+        ("23-multi-source-correlation", "../../src/labs/cert-prep/evidence", ""),
+        ("24-integrated-response-retest", "../../src/labs/cert-prep/README.md", ""),
+        ("25-segmented-dmz-detection", "../../src/labs/dmz-range/README.md", "blue-25"),
+        ("26-kubernetes-audit-hunt", "../../src/labs/cert-prep/evidence/kubernetes-audit.jsonl", ""),
+        ("27-cloud-identity-hunt", "../../src/labs/cert-prep/evidence/cloud-identity-events.jsonl", ""),
+        ("28-ai-service-triage", "../../src/labs/cert-prep/evidence/ai-service-events.jsonl", ""),
+        ("29-soc-dmz-capstone", "../../src/labs/dmz-range/README.md", "blue-29"),
     ],
-    "purple": [
-        ("00-patito", "Patito: Red ↔ Blue", "Correlacionar una observación local con telemetría y control.", "Compara `/public-config` en el objetivo didáctico y la referencia endurecida.", "El comportamiento cambia de respuesta 200 con dato falso a 404 con controles defensivos.", "", "purple-00"),
-        ("01-principiante", "Prueba de aceptación web", "Definir un test común para hallazgo y remediación.", "Acordar entre equipos resultado observado, señal esperada y evidencia de cierre.", "La verificación es repetible y no consulta ningún host fuera de loopback.", "", "purple-01"),
-        ("02-intermedio", "Validación de hardening", "Comparar exposición y cabeceras antes/después.", "Valida respuesta de los dos servicios y redacta un criterio de no regresión.", "El test verifica ruta, estado y cabeceras sin depender de un escáner.", "", "purple-02"),
-        ("03-avanzado", "Correlación de eventos", "Validar una alerta con evidencia sintética.", "Contrasta el JSONL, el analizador y la explicación de Red.", "La alerta se reproduce y los eventos benignos quedan documentados.", "../../src/laboratorio/blue/data/events.jsonl", "purple-03"),
-        ("04-hijacked-day", "Hijacked Day: coordinación", "Cerrar un ejercicio con timeline, controles y retest.", "Integra cronología sintética y hallazgos, sin cadena de intrusión real.", "El informe relaciona señal, evidencia, control y acción de seguimiento.", "../../src/laboratorio/sintetico/incidente/cronologia.jsonl", ""),
-        ("05-flujos-y-alertas", "Validación de flujos", "Probar una hipótesis de detección sobre datos offline.", "Compara la secuencia de `client-B` con un evento benigno y anota falsos positivos.", "El patrón se marca para revisión, no como certeza de ataque.", "../../src/laboratorio/sintetico/red/flows.csv", ""),
-        ("06-ble-privacidad", "BLE y privacidad", "Validar interpretación prudente de registros BLE.", "Contrasta la interpretación Red y Blue de UUID, RSSI y origen.", "La prueba no identifica personas ni dispositivos reales.", "../../src/laboratorio/sintetico/bluetooth/anuncios.jsonl", ""),
-        ("07-codificacion-segura", "Decodificación controlada", "Validar proceso local de manejo de datos codificados.", "Decodifica la muestra inocua localmente y revisa cómo se reporta el hallazgo.", "Se demuestra que codificación no cifra y no se suben datos.", "../../src/laboratorio/sintetico/decodificacion/mensaje.txt", ""),
-        ("08-analisis-estatico", "Revisión assembly", "Revisar interpretación independiente de un ejemplo benigno.", "Compara la lectura de registros de Red y Blue y registra discrepancias.", "El consenso describe una suma; se anotan límites del análisis.", "../../src/laboratorio/sintetico/reverse/suma_x86_64.s", ""),
-        ("09-datos-minimos", "Datos mínimos", "Validar que informes y telemetría no filtren valores.", "Revisa campos sintéticos y comprueba política de minimización y retención.", "La evidencia conserva contexto sin incluir credenciales o PII.", "../../src/laboratorio/sintetico/datos/records.jsonl", ""),
-        ("10-segmentacion", "Revisión de segmentación", "Contrastar diseño de red con exposición configurada.", "Dibuja servicios y verifica límites documentales de Compose.", "Se distingue red interna del aislamiento de VM y del acceso loopback.", "", ""),
-        ("11-identidad-y-alertas", "Identidad y alertas", "Alinear control de identidad con señal de detección.", "Valida en tabletop una política MFA ficticia y su evidencia de auditoría.", "No se usan credenciales ni se prueban cuentas; se define un test de control.", "", ""),
-        ("12-copias-y-recuperacion", "Recuperación verificable", "Probar coordinación de continuidad sin afectar datos reales.", "Diseña un retest de restauración y asigna evidencia y responsables ficticios.", "La copia se valida en entorno limpio y se conserva la cadena de decisión.", "../../src/laboratorio/sintetico/ransomware/telemetria.jsonl", ""),
-        ("13-cloud-controles", "Controles Cloud", "Relacionar permisos mínimos, logging y alertas en tabletop.", "Revisa una arquitectura inventada y mapea control preventivo y evidencia.", "No se accede a proveedores; se documentan límites y responsables.", "", ""),
-        ("14-politica-web", "Política web", "Validar una política de cabeceras sin introducir contenido ejecutable.", "Revisa CSP, nosniff y protección de framing en el servicio endurecido.", "La política es restrictiva para el objetivo estático y no rompe funciones necesarias.", "", "purple-14"),
-        ("15-telemetria", "Cobertura de telemetría", "Encontrar brechas de observabilidad frente a un escenario ficticio.", "Alinea eventos requeridos con fuentes disponibles y señala huecos.", "Cada conclusión identifica evidencia ausente y alternativa de detección.", "", ""),
-        ("16-priorizacion", "Priorización de hallazgos", "Acordar severidad y mitigación con contexto.", "Red presenta impacto, Blue presenta controles y Purple acuerda el retest.", "El cierre tiene responsable, fecha, riesgo residual y evidencia.", "", ""),
-        ("17-respuesta-coordinada", "Respuesta coordinada", "Ensayar responsabilidades de respuesta en una simulación.", "Distribuye roles, comunicación y condiciones de parada para un caso ficticio.", "La contención es reversible, autorizada y preserva evidencia.", "../../src/laboratorio/sintetico/incidente/cronologia.jsonl", ""),
-        ("18-regresion", "Pruebas de regresión", "Asegurar que un arreglo no reintroduce exposición.", "Escribe criterios positivos y negativos para la referencia endurecida.", "La prueba comprueba comportamiento seguro y controles sin tráfico externo.", "", ""),
-        ("19-capstone-purple", "Capstone Purple: día de incidente", "Integrar alcance, detección, respuesta y mejora en un tabletop.", "Usa los artefactos sintéticos, construye timeline y acuerda acciones de retest.", "Se entrega informe trazable, mitigación, responsable ficticio y cierre.", "../../src/laboratorio/sintetico/incidente/cronologia.jsonl", ""),
-        ("20-ciclo-api-registro", "Ciclo API: prueba, evento y corrección", "Demostrar el ciclo Red→Blue→Purple en una API local de datos ficticios.", "Ejecuta `python src\\laboratorio\\api-lab\\compare_matrix.py`; correlaciona los resultados con `docker compose logs api-practice api-reference`, identifica el control faltante y valida que la referencia mantenga acceso propietario y deniegue el acceso cruzado.", "El acceso propio sigue funcionando, el acceso cruzado se deniega, el evento queda registrado sin secretos y el retest automatizado pasa contra la referencia corregida.", "../../src/laboratorio/api-lab/README.md", "purple-20"),
-        ("21-ciclo-guiado", "Ciclo guiado Red→Blue→Purple", "Completar con runbook el ciclo de una prueba conocida, su señal defensiva, corrección y retest.", "Inicia el perfil purple-21 y desde la raíz ejecuta `python src\\laboratorio\\api-lab\\compare_matrix.py`; relaciona cada resultado con el evento sintético y completa la ficha de handoff usando el orden indicado.", "Se conserva evidencia de propietario 200, acceso cruzado de práctica 200 y referencia 403, anónimo 401, responsable y criterio de cierre.", "../../src/laboratorio/api-lab/README.md", "purple-21"),
-        ("22-revision-ambigua", "Revisión Purple de evidencia ambigua", "Resolver contradicciones entre logs, flujos y política sin sobreinterpretar la evidencia.", "Revisa el paquete compartido, contrasta conclusiones Red y Blue y entrega una decisión documentada con confianza, limitaciones y prueba pendiente; no ejecutes retest.", "La decisión distingue la práctica de la referencia, conserva las dudas por versión y no etiqueta una anomalía como intrusión confirmada.", "../../src/laboratorio/cert-prep/evidence", ""),
-        ("23-regresion-multipunto", "Regresión multipunto", "Verificar controles positivos y negativos en dos aplicaciones locales.", "Inicia purple-23 y ejecuta `python src\\laboratorio\\cert-prep\\verify_controls.py --full`; compara web/API de práctica y referencia y explica cada diferencia con evidencia.", "La referencia oculta la configuración sintética, permite lecturas propietarias y rechaza acceso cruzado/anónimo; las pruebas se limitan a cuatro puertos loopback fijos.", "../../src/laboratorio/cert-prep/README.md", "purple-23"),
-        ("24-capstone-integrado", "Capstone D4/T3: evaluación y retest", "Integrar Red, Blue y Purple en una evaluación local con evidencia ambigua, mitigación y retest independiente.", "Completa `starter.py` para que solo el propietario pueda leer un registro; desde `purple/24-capstone-integrado` ejecuta `python -m unittest discover -s tests -v`; corre las matrices fijas de Red 24 y Purple 24, procesa el paquete con Blue 23, registra el handoff y verifica criterios positivos/negativos; entrega informe técnico y resumen ejecutivo.", "El cierre enlaza evidencia de varios servicios, política, logs y pruebas; la política niega acceso cruzado/anónimo y conserva el acceso propio, la referencia pasa regresión y el informe documenta incertidumbre/riesgo residual.", "../../src/laboratorio/cert-prep/README.md", "purple-24"),
-        ("25-purple-dmz", "Purple: validación independiente de DMZ", "Validar topología DMZ, detección y control de autorización con evidencia desde ambos extremos.", "Inicia purple-25; ejecuta `verify_matrix.py --mode full`, captura los logs sintéticos, define criterio de detección y comprueba la referencia con acceso propio y cruzado.", "Se conserva evidencia Red/Blue correlacionada; práctica expone el registro ficticio y referencia lo deniega; el ticket incluye retest reproducible y riesgo residual.", "../../src/laboratorio/dmz-range/README.md", "purple-25"),
-        ("26-fix-the-flag-kubernetes", "Fix-the-Flag original: hardening Kubernetes", "Convertir una revisión de postura sintética en controles preventivos, evidencia de auditoría y prueba de regresión.", "Usa `kubernetes-audit.jsonl`; propone el manifiesto endurecido y un test de aceptación por cada hallazgo, sin levantar clúster ni copiar retos de terceros.", "Los controles cubren no-root, privilegios mínimos, token no automático, RBAC acotado, procedencia de imagen y default-deny; cada uno tiene evidencia verificable.", "../../src/laboratorio/cert-prep/evidence/kubernetes-audit.jsonl", ""),
-        ("27-ciclo-identidad-cloud", "Purple: ciclo de identidad cloud", "Alinear cambio de permisos, aprobación, detección y retest sobre un escenario cloud totalmente sintético.", "Contrasta `cloud-identity-events.jsonl` con la política de aprobación; crea un test que acepte el cambio acotado y rechace el alcance tenant sin ticket.", "Red, Blue y Purple comparten el mismo principal y ventana; la mitigación exige mínimo privilegio y aprobación trazable, sin usar cuentas o APIs reales.", "../../src/laboratorio/cert-prep/evidence/cloud-identity-events.jsonl", ""),
-        ("28-validacion-ai", "Validación Purple de controles AI", "Validar aislamiento de tenant, autorización de herramientas y minimización de datos mediante eventos sintéticos.", "Revisa `ai-service-events.jsonl`; define casos positivos/negativos para scope, tool authorization, redacción y escalamiento humano.", "Cada decisión segura tiene señal observable; una condición con contexto faltante se escala sin intentar evadir controles ni introducir prompts de ataque.", "../../src/laboratorio/cert-prep/evidence/ai-service-events.jsonl", ""),
-        ("29-capstone-rango-integrado", "Capstone Purple: rango multi-zona", "Integrar assessment autorizado, monitoreo, remediación y retest independiente en un rango Docker segmentado.", "Inicia purple-29; ejecuta la matriz fija completa, relaciona trazas con logs, entrega un ticket a Blue y verifica el control corregido frente al criterio de aceptación.", "El cierre demuestra DMZ y app en redes internas distintas, puertos loopback solamente, backend sin publicación, acceso cruzado denegado y lectura propietaria preservada.", "../../src/laboratorio/dmz-range/README.md", "purple-29"),
+    'purple': [
+        ("00-duckling", "", "purple-00"),
+        ("01-web-acceptance-test", "", "purple-01"),
+        ("02-hardening-validation", "", "purple-02"),
+        ("03-event-correlation", "../../src/labs/blue/data/events.jsonl", "purple-03"),
+        ("04-hijacked-day", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("05-flow-and-alert-validation", "../../src/labs/synthetic/network/flows.csv", ""),
+        ("06-ble-privacy", "../../src/labs/synthetic/bluetooth/advertisements.jsonl", ""),
+        ("07-controlled-decoding", "../../src/labs/synthetic/decoding/message.txt", ""),
+        ("08-assembly-review", "../../src/labs/synthetic/reverse/sum_x86_64.s", ""),
+        ("09-data-minimization", "../../src/labs/synthetic/data/records.jsonl", ""),
+        ("10-segmentation-review", "", ""),
+        ("11-identity-and-alerts", "", ""),
+        ("12-verifiable-recovery", "../../src/labs/synthetic/ransomware/telemetry.jsonl", ""),
+        ("13-cloud-controls", "", ""),
+        ("14-web-policy", "", "purple-14"),
+        ("15-telemetry-coverage", "", ""),
+        ("16-finding-prioritization", "", ""),
+        ("17-coordinated-response", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("18-regression-testing", "", ""),
+        ("19-purple-incident-capstone", "../../src/labs/synthetic/incident/timeline.jsonl", ""),
+        ("20-api-record-cycle", "../../src/labs/api-lab/README.md", "purple-20"),
+        ("21-guided-purple-cycle", "../../src/labs/api-lab/README.md", "purple-21"),
+        ("22-ambiguous-evidence-review", "../../src/labs/cert-prep/evidence", ""),
+        ("23-multi-point-regression", "../../src/labs/cert-prep/README.md", "purple-23"),
+        ("24-integrated-capstone", "../../src/labs/cert-prep/README.md", "purple-24"),
+        ("25-purple-dmz-validation", "../../src/labs/dmz-range/README.md", "purple-25"),
+        ("26-kubernetes-fix-the-flag", "../../src/labs/cert-prep/evidence/kubernetes-audit.jsonl", ""),
+        ("27-cloud-identity-cycle", "../../src/labs/cert-prep/evidence/cloud-identity-events.jsonl", ""),
+        ("28-ai-control-validation", "../../src/labs/cert-prep/evidence/ai-service-events.jsonl", ""),
+        ("29-integrated-multi-zone-capstone", "../../src/labs/dmz-range/README.md", "purple-29"),
     ],
 }
 
-# Stable slugs, artifact paths, and Compose profiles remain unchanged.
 LABS_EN = {
     "red": [
         ("Scope and observation", "Practice written scope and permitted HTTP observation.", "Visit only the local homepage; record status, content, and scope.", "The authorized target is loopback only; observation does not establish impact outside scope."),
@@ -128,10 +127,10 @@ LABS_EN = {
         ("Synthetic secret handling", "Identify fictional values and design a safe handling workflow.", "Classify `SYNTHETIC` fields; propose rotation and deletion for a hypothetical case.", "Do not copy values to external systems; real secrets must not appear in logs."),
         ("Professional report", "Communicate findings with proportional evidence.", "Turn a local observation into an executive summary, impact, evidence, and recommendation.", "Include scope, reasoned severity, and verifiable retest steps."),
         ("Red capstone: safe assessment", "Combine scope, observation, and communication in a simulation.", "Analyze only the fictional package, record permitted actions, and submit a report.", "No lateral access, evasion, or extraction; provide a reproducible, remediable finding."),
-        ("Local API authorization matrix", "Verify four authorization decisions on a local target with fictional identities and records.", "Run `python src\\laboratorio\\api-lab\\check_matrix.py`; classify responses with the access matrix and document synthetic evidence. A nonzero exit is expected when the cross-owner case is detected.", "The owner may read their record; another user must be denied; missing identity must be rejected. The starter intentionally lacks one control."),
+        ("Local API authorization matrix", "Verify four authorization decisions on a local target with fictional identities and records.", "Run `python src\\labs\\api-lab\\check_matrix.py`; classify responses with the access matrix and document synthetic evidence. A nonzero exit is expected when the cross-owner case is detected.", "The owner may read their record; another user must be denied; missing identity must be rejected. The starter intentionally lacks one control."),
         ("Guided finding handoff", "Complete an authorized cycle from known test through retest with explicit steps.", "Run the fixed Red 20 matrix, hand Blue the observed cross-owner result, then use Purple 21 to verify denial and owner access. Do not change scope or cases.", "Record scope, practice statuses 200/200/200/401, fictional owner, handoff, and reference retest 200/403/200/401."),
         ("Contradictory evidence package", "Analyze multi-service evidence with partially inconsistent timestamps, versions, and traces.", "Review `scope.json`, web/API events, and `flows.csv`; distinguish observations, hypotheses, and uncorrelatable data. Submit analysis only; do not test or change services.", "Identify the practice cross-owner 200, reference 403, and synthetic web exposure; preserve run/trace uncertainty and do not infer intent."),
-        ("Local multi-point verification", "Run fixed tests on two local services and assess results without expanding scope.", "Start `red-23` and run `python src\\laboratorio\\cert-prep\\verify_controls.py --practice`; compare the known web route and API matrix to acceptance criteria.", "Reproduce only expected local statuses and label evidence; report differences without expansive retries."),
+        ("Local multi-point verification", "Run fixed tests on two local services and assess results without expanding scope.", "Start `red-23` and run `python src\\labs\\cert-prep\\verify_controls.py --practice`; compare the known web route and API matrix to acceptance criteria.", "Reproduce only expected local statuses and label evidence; report differences without expansive retries."),
         ("Integrated assessment and handoff", "Combine scope, web/API evidence, uncertainty, and coordinated retest in a local exercise.", "In `red-24`, run the fixed verifier, correlate traces only with the synthetic package, write a reproducible finding, hand it to Blue 24, and complete Purple 24 retest.", "Keep evidence minimal, distinguish practice from reference, set a closure criterion, and confirm owner access, cross-owner denial, and hardened web routes."),
         ("Multi-zone DMZ assessment", "Assess a local service with a loopback-only gateway and private API.", "Start `red-25`; diagram the DMZ/application zones from Compose and run `verify_matrix.py --mode practice`. Do not scan or change the fixed target.", "Only the gateway publishes loopback port 8084; the API has no published port; practice returns 200 for the synthetic cross-owner case."),
         ("Original CTF: benign static analysis", "Infer control flow in a non-malicious x86-64 function from source assembly.", "Read `branching_demo_x86_64.s` without compiling or executing; identify inputs, branches, returns, and trust limits.", "The example classifies values and returns constants; it contains no payload, exploit, or system behavior."),
@@ -160,10 +159,10 @@ LABS_EN = {
         ("Alert tuning", "Reduce false positives with synthetic benign cases.", "Add a benign control to the detection hypothesis and assess its effect.", "Distinguish health-checks from simulated reads and explain the decision."),
         ("Purple validation", "Check detection and mitigation with a repeatable case.", "Define precondition, expected signal, evidence, and retest criteria.", "Cover positive and negative tests within local scope."),
         ("Blue capstone: response", "Coordinate triage, decisions, and communication in a tabletop.", "Analyze the fictional timeline, write an escalation decision, and plan improvements.", "Respond proportionally and reversibly using synthetic evidence."),
-        ("Noisy telemetry parser", "Build a reproducible parser that normalizes timestamps and handles malformed and duplicate events.", "Complete `starter.py` under `blue/20-parser-eventos` and run its unit tests; preserve discard traceability, compare controls, and justify results.", "Produce a sorted timeline, preserve IDs, count duplicates and invalid records, and pass positive/negative tests."),
+        ("Noisy telemetry parser", "Build a reproducible parser that normalizes timestamps and handles malformed and duplicate events.", "Complete `starter.py` under `blue/20-noisy-telemetry-parser` and run its unit tests; preserve discard traceability, compare controls, and justify results.", "Produce a sorted timeline, preserve IDs, count duplicates and invalid records, and pass positive/negative tests."),
         ("Guided incident closure", "Follow a runbook from a known alert through evidence, handoff, and retest.", "Use Red 21's synthetic record, verify four matrix events, classify the control failure, and file a ticket for Purple 21 retest.", "Record event IDs, observed status, fictional owner, stop condition, and corrected result; include no credentials or real data."),
         ("Ambiguous evidence triage", "Assess correlated signals with partially conflicting timestamps and results.", "Analyze the shared package and build a confidence-rated timeline; distinguish duplicates, benign noise, practice execution, and reference retest. Do not code or change controls.", "Identify the practice cross-owner case and version/run uncertainty; request more evidence before declaring an incident."),
-        ("Multi-source correlation", "Build a parser to normalize and correlate synthetic web/API events.", "Complete `starter.py` under `blue/23-correlacion-multifuente`; normalize UTC, deduplicate per source, and correlate only matching run and trace IDs.", "Tests cover ordering, fractional precision, invalid records, duplicates, unmatched traces, and the sample package."),
+        ("Multi-source correlation", "Build a parser to normalize and correlate synthetic web/API events.", "Complete `starter.py` under `blue/23-multi-source-correlation`; normalize UTC, deduplicate per source, and correlate only matching run and trace IDs.", "Tests cover ordering, fractional precision, invalid records, duplicates, unmatched traces, and the sample package."),
         ("Integrated response and retest", "Lead reproducible triage across services through closure and Purple retest.", "Run the Blue 23 parser solution on the package, compare Red 24's matrix, write timeline/impact/reversible containment, and hand retest criteria to Purple 24.", "Confirm the practice cross-owner event without unsupported attribution; corrected controls pass positive/negative tests and the ticket records residual risk and closure."),
         ("Detection in segmented DMZ", "Correlate gateway and API events in a local topology with practice and hardened reference.", "Start `blue-25`, run the fixed full matrix, inspect Compose logs, and correlate trace ID, decision, and zone.", "Record practice 200 versus reference 403 for cross-owner access, preserve owner 200, omit sensitive bodies, and keep backend unpublished."),
         ("Kubernetes audit hunt", "Prioritize identity, permission, and workload signals from synthetic audit data.", "Analyze `kubernetes-audit.jsonl`, build a timeline, link conclusions to event IDs, and separate risk from confirmed abuse.", "Prioritize broad cluster-scope rules and missing approval; note absent signals and preventive actions without attribution."),
@@ -207,15 +206,10 @@ LABS_EN = {
 
 LABS = {
     team: [
-        (
-            original[0],
-            *LABS_EN[team][index],
-            original[5],
-            original[6],
-        )
-        for index, original in enumerate(entries)
+        (folder, *LABS_EN[team][index], artifact, profile)
+        for index, (folder, artifact, profile) in enumerate(entries)
     ]
-    for team, entries in LABS_ES.items()
+    for team, entries in LAB_PATHS.items()
 }
 
 TEAM_LABELS = {
@@ -248,103 +242,10 @@ CERTIFICATION_FOCI = {
     ("purple", "29"): "MITRE Purple topics: integrated Red/Blue/retest cycle in isolated local infrastructure.",
 }
 
-PLANNING = {
-    "red": [
-        ("Inicial", 15, "Ninguno."),
-        ("Inicial", 15, "Familiaridad básica con navegador y URL."),
-        ("Básico", 20, "Lectura básica de HTTP y JSON."),
-        ("Básico", 20, "Leer una tabla CSV y ordenar observaciones."),
-        ("Básico", 30, "Redactar hechos, impacto y recomendación."),
-        ("Básico", 20, "Conocer propósito general de cabeceras HTTP."),
-        ("Básico", 25, "Conocer activo, amenaza, impacto y control."),
-        ("Intermedio", 30, "Conocer autenticación, MFA y sesiones."),
-        ("Básico", 20, "Comprender validación de datos y tipos."),
-        ("Básico", 25, "Conocer métodos HTTP y autorización básica."),
-        ("Intermedio", 30, "Conocer redes Docker, loopback y segmentación."),
-        ("Básico", 20, "Leer tablas de eventos y marcas de tiempo."),
-        ("Básico", 20, "Conocer a nivel conceptual UUID, RSSI y BLE."),
-        ("Inicial", 15, "Ninguno; la muestra se decodifica localmente."),
-        ("Intermedio", 30, "Conocer registros x86-64 y convenio de llamada."),
-        ("Intermedio", 30, "Conocer mínimo privilegio y roles cloud."),
-        ("Intermedio", 30, "Conocer imágenes, puertos y capacidades de contenedores."),
-        ("Intermedio", 25, "Distinguir secretos, datos públicos y logs."),
-        ("Intermedio", 30, "Escribir un informe técnico breve."),
-        ("Integrador", 60, "Completar fundamentos de alcance, evidencia y reporte."),
-        ("Aplicado", 90, "Conocer HTTP, autenticación de laboratorio y criterios básicos de autorización."),
-        ("Guiado e integrado", 45, "Completar Red 20 y conocer el formato de handoff."),
-        ("Análisis avanzado", 120, "Leer JSONL/CSV, normalizar tiempos y razonar sobre alcance y versiones."),
-        ("Práctico", 90, "Python básico y HTTP; ejecutar pruebas solo en loopback."),
-        ("Integrador avanzado", 240, "Completar Red/Blue/Purple 21–23 y producir evidencia reproducible."),
-        ("Práctico avanzado", 120, "Conocer HTTP, redes Docker internas y límites de la topología DMZ local."),
-        ("Análisis avanzado", 75, "Leer assembly x86-64 y razonar sobre flujo de control."),
-        ("Análisis avanzado", 90, "Comprender workloads, RBAC, identidades y políticas de red Kubernetes."),
-        ("Análisis avanzado", 90, "Leer auditoría IAM sintética y razonar sobre mínimo privilegio."),
-        ("Integrador avanzado", 240, "Completar Red/Blue/Purple 25–28 y producir evidencia, handoff y retest local."),
-    ],
-    "blue": [
-        ("Inicial", 15, "Ninguno; seguir los pasos del README."),
-        ("Básico", 20, "Leer eventos JSONL y distinguir tipos de evento."),
-        ("Básico", 20, "Conocer propósito de cabeceras HTTP."),
-        ("Básico", 25, "Comprender JSON y campos obligatorios de un evento."),
-        ("Intermedio", 40, "Construir una cronología y separar hechos de hipótesis."),
-        ("Básico", 20, "Agrupar filas CSV por origen y tiempo."),
-        ("Básico", 20, "Conocer UUID, RSSI y límites de privacidad."),
-        ("Intermedio", 30, "Definir condición, ventana y falso positivo."),
-        ("Intermedio", 40, "Conocer preservación de evidencia y escalamiento."),
-        ("Básico", 25, "Clasificar datos y proponer retención."),
-        ("Intermedio", 30, "Conocer redes y controles básicos de contenedores."),
-        ("Básico", 20, "Conocer autenticación, MFA y eventos de auditoría."),
-        ("Intermedio", 35, "Comparar exposición, impacto y mitigación."),
-        ("Intermedio", 30, "Conocer activos, amenazas y controles."),
-        ("Intermedio", 45, "Conocer pasos generales de respuesta y recuperación."),
-        ("Intermedio", 30, "Comprender mínimo privilegio y roles cloud."),
-        ("Básico", 20, "Leer instrucciones x86-64 sencillas."),
-        ("Intermedio", 30, "Conocer alertas, línea base y falsos positivos."),
-        ("Intermedio", 40, "Diseñar criterios positivos y negativos de validación."),
-        ("Integrador", 60, "Completar fundamentos de triage, evidencia y comunicación."),
-        ("Práctico", 150, "Python básico, JSON, timestamps y lectura de tests unitarios."),
-        ("Guiado e integrado", 45, "Leer un ticket sintético y seguir un runbook paso a paso."),
-        ("Análisis avanzado", 120, "Correlacionar JSONL, CSV, UTC, run_id y trace_id."),
-        ("Práctico", 180, "Python, pruebas unitarias, JSONL y claves de correlación."),
-        ("Integrador avanzado", 240, "Completar Blue/Red/Purple 21–23 y redactar un cierre verificable."),
-        ("Práctico avanzado", 120, "Leer logs de servicios y correlacionar trace_id entre gateway y API."),
-        ("Análisis avanzado", 90, "Conocer eventos de auditoría Kubernetes y controles de workloads."),
-        ("Análisis avanzado", 90, "Conocer IAM, aprobaciones y eventos cloud estructurados."),
-        ("Análisis avanzado", 75, "Comprender controles de autorización, privacidad y telemetría de AI."),
-        ("Integrador avanzado", 240, "Completar Red/Blue/Purple 25–28 y cerrar un caso multi-zona verificable."),
-    ],
-    "purple": [
-        ("Básico", 25, "Completar las guías Red 00 y Blue 00."),
-        ("Básico", 30, "Conocer criterios de aceptación y evidencia reproducible."),
-        ("Intermedio", 35, "Leer estados HTTP y comparar controles antes/después."),
-        ("Intermedio", 35, "Leer eventos JSONL y evaluar una alerta."),
-        ("Integrador", 60, "Completar módulos básicos Red y Blue y correlacionar cronologías."),
-        ("Intermedio", 30, "Agrupar datos CSV y razonar sobre falsos positivos."),
-        ("Básico", 20, "Conocer UUID, RSSI y límites de inferencia."),
-        ("Inicial", 15, "Ninguno; conocer que Base64 es codificación reversible ayuda."),
-        ("Intermedio", 30, "Leer registros x86-64 sencillos."),
-        ("Básico", 25, "Clasificar datos, secretos y requisitos de retención."),
-        ("Intermedio", 30, "Conocer loopback, redes internas y aislamiento de contenedores."),
-        ("Intermedio", 30, "Conocer MFA y registros de autenticación."),
-        ("Intermedio", 40, "Conocer copias, validación de restauración y continuidad."),
-        ("Intermedio", 35, "Conocer roles, mínimo privilegio y auditoría cloud."),
-        ("Básico", 25, "Conocer la función de CSP, nosniff y framing."),
-        ("Intermedio", 35, "Definir fuentes de telemetría y cobertura esperada."),
-        ("Intermedio", 35, "Comparar impacto, probabilidad y riesgo residual."),
-        ("Integrador", 50, "Conocer roles de incidente, evidencia y condiciones de parada."),
-        ("Intermedio", 30, "Escribir casos de prueba positivos y negativos."),
-        ("Integrador", 60, "Completar módulos Red/Blue y redactar un plan de mejora."),
-        ("Práctico", 120, "HTTP, lectura de JSON logs, pruebas automatizadas y los laboratorios Red/Blue 20."),
-        ("Guiado e integrado", 60, "Conocer Red/Blue 20 y seguir el runbook de Purple 21."),
-        ("Análisis avanzado", 120, "Separar hechos, hipótesis, incertidumbre y criterios de aceptación."),
-        ("Práctico", 90, "Docker Compose, HTTP y pruebas positivas/negativas locales."),
-        ("Integrador avanzado", 240, "Completar Red/Blue/Purple 21–23 y validar retest independiente."),
-        ("Integrador avanzado", 180, "Conocer redes Docker internas, HTTP y controles de autorización."),
-        ("Análisis avanzado", 90, "Conocer manifiestos Kubernetes, RBAC y controles de workload."),
-        ("Análisis avanzado", 90, "Conocer control de cambios, mínimo privilegio y auditoría IAM."),
-        ("Análisis avanzado", 75, "Conocer límites de confianza, autorización y privacidad en aplicaciones AI."),
-        ("Integrador avanzado", 240, "Completar Red/Blue/Purple 25–28 con handoff, remediación y retest."),
-    ],
+ESTIMATED_MINUTES = {
+    'red': [15, 15, 20, 20, 30, 20, 25, 30, 20, 25, 30, 20, 20, 15, 30, 30, 30, 25, 30, 60, 90, 45, 120, 90, 240, 120, 75, 90, 90, 240],
+    'blue': [15, 20, 20, 25, 40, 20, 20, 30, 40, 25, 30, 20, 35, 30, 45, 30, 20, 30, 40, 60, 150, 45, 120, 180, 240, 120, 90, 90, 75, 240],
+    'purple': [25, 30, 35, 35, 60, 30, 20, 15, 30, 25, 30, 30, 40, 35, 25, 35, 35, 50, 30, 60, 120, 60, 120, 90, 240, 180, 90, 90, 75, 240],
 }
 
 PREREQUISITES_EN = {
@@ -535,14 +436,14 @@ SERVICES_BY_PROFILE = {
 
 def build_guide(team, number, title, objective, exercise, artifact, profile):
     index = int(number)
-    _planning_label, minutes, _prerequisites = PLANNING[team][index]
+    minutes = ESTIMATED_MINUTES[team][index]
     prerequisites = PREREQUISITES_EN[team][index]
     difficulty = DIFFICULTY[team][index]
     depth = PROFESSIONAL_DEPTH[team][index]
     if profile:
         profile_text = (
             f"The exclusive Compose profile is `{profile}`. From the repository root, run "
-            f"`src\\scripts\\iniciar-laboratorio.ps1 -Team {team} -Number {number}`. "
+            f"`src\\scripts\\start-lab.ps1 -Team {team} -Number {number}`. "
             "The launcher stops other services in this project before starting this lab."
         )
         if "web-demo" in SERVICES_BY_PROFILE[profile]:
@@ -559,7 +460,7 @@ def build_guide(team, number, title, objective, exercise, artifact, profile):
             profile_text += " Hardened gateway: `http://127.0.0.1:8085`; the backend API publishes no ports."
         if "blue-analyzer" in SERVICES_BY_PROFILE[profile]:
             profile_text += " The analyzer runs once and exits after displaying its result."
-        profile_text += " Stop the lab with `src\\scripts\\detener-laboratorio.ps1`."
+        profile_text += " Stop the lab with `src\\scripts\\stop-lab.ps1`."
     else:
         profile_text = (
             "This is an offline/tabletop lab: it needs no container and consumes no Docker resources. "
@@ -574,12 +475,10 @@ def build_guide(team, number, title, objective, exercise, artifact, profile):
     )
     return f"""# {number} — {title}
 
-**Spanish:** [Lab guide](GUIA.es.md) · [Spoiler solution](surrender/SOLUCION.es.md)
-
 **Team:** {TEAM_LABELS[team]}.<br>
 **Lab difficulty:** {difficulty} — {DIFFICULTY_LABELS[difficulty]}.<br>
 **Demonstrated professional depth:** {depth} — {DEPTH_LABELS[depth]}.<br>
-**Suggested certification path:** {CERTIFICATION_TRACKS[team]} See `src\\CERTIFICACIONES.md`; this is not an official equivalence.<br>
+**Suggested certification path:** {CERTIFICATION_TRACKS[team]} See `src\\CERTIFICATIONS.md`; this is not an official equivalence.<br>
 {certification_focus_text}
 **Estimated time:** {minutes} min (estimate; not yet measured with cohorts).<br>
 **Prerequisites:** {prerequisites}<br>
@@ -587,7 +486,7 @@ def build_guide(team, number, title, objective, exercise, artifact, profile):
 
 ## Preparation
 
-Read `../../src/REGLAS.md`. {profile_text}{artifact_text}
+Read `../../src/SAFETY.md`. {profile_text}{artifact_text}
 
 ## Exercise
 
@@ -821,8 +720,8 @@ Correlation requires both `run_id` and `trace_id`; sharing only one identifier b
     if team == "red" and number == "20":
         return """# Surrender — R20: API authorization matrix
 
-1. Start only `red/20` with `src\\scripts\\iniciar-laboratorio.ps1 -Team red -Number 20`.
-2. Run `python src\\laboratorio\\api-lab\\check_matrix.py`. The owner and anonymous cases should return `200` and `401`; Alice reading Bob's record returns `200` on the intentionally vulnerable target, although the safe expected result is `403`.
+1. Start only `red/20` with `src\\scripts\\start-lab.ps1 -Team red -Number 20`.
+2. Run `python src\\labs\\api-lab\\check_matrix.py`. The owner and anonymous cases should return `200` and `401`; Alice reading Bob's record returns `200` on the intentionally vulnerable target, although the safe expected result is `403`.
 3. The script should exit nonzero because it compares results with the secure matrix and detects cross-owner access. Bodies and logs use synthetic subjects/data; tokens are not logged.
 4. Purple 20 retests the reference, where the matrix should be `200, 403, 200, 401`. The correct control checks identity and ownership before returning the record.
 
@@ -831,8 +730,8 @@ Do not treat this fixed case as a general API security assessment or point tools
     if team == "purple" and number == "20":
         return """# Surrender — P20: API test, logging, and remediation cycle
 
-1. Start only `purple/20` with `src\\scripts\\iniciar-laboratorio.ps1 -Team purple -Number 20`.
-2. Run `python src\\laboratorio\\api-lab\\compare_matrix.py`. Practice returns `200, 200, 200, 401`; the hardened reference returns `200, 403, 200, 401`. The intended change denies cross-owner reads while preserving owner access and anonymous rejection.
+1. Start only `purple/20` with `src\\scripts\\start-lab.ps1 -Team purple -Number 20`.
+2. Run `python src\\labs\\api-lab\\compare_matrix.py`. Practice returns `200, 200, 200, 401`; the hardened reference returns `200, 403, 200, 401`. The intended change denies cross-owner reads while preserving owner access and anonymous rejection.
 3. Correlate four cases with `docker compose logs api-practice api-reference`. Events include only synthetic identity, record ID, HTTP decision, and `SYNTHETIC` label; tokens must not be logged.
 4. Retest by rerunning the comparator and confirming the full matrix passes. Practice demonstrates one specific flaw; the reference demonstrates the expected control, not general API security.
 """
@@ -852,9 +751,9 @@ def may_read_record(subject, owner):
     )
 ```
 
-Run the tests from `purple/24-capstone-integrado`. They should allow owner reads and deny empty identity, empty owner, and cross-owner reads. Then:
+Run the tests from `purple/24-integrated-capstone`. They should allow owner reads and deny empty identity, empty owner, and cross-owner reads. Then:
 
-1. Run `python src\\laboratorio\\cert-prep\\verify_controls.py --full`.
+1. Run `python src\\labs\\cert-prep\\verify_controls.py --full`.
 2. Process events with the Blue 23 solution; correlate only pairs matching both `run_id` and `trace_id`.
 3. Link HTTP statuses, policy, events, and flows in the ticket; hand off the finding to Blue and verify the independent retest.
 
@@ -874,9 +773,9 @@ def build_team_index(team, entries):
     for number, (folder, title, objective, _exercise, _expected, _artifact, profile) in enumerate(entries):
         difficulty = DIFFICULTY[team][number]
         depth = PROFESSIONAL_DEPTH[team][number]
-        _planning_label, minutes, _prerequisites = PLANNING[team][number]
+        minutes = ESTIMATED_MINUTES[team][number]
         mode = f"Docker (`{profile}`)" if profile else "Offline"
-        rows.append(f"| {number:02d} | [{title}]({folder}/GUIA.md) | {difficulty} | {depth} | {minutes} min | {mode} |")
+        rows.append(f"| {number:02d} | [{title}]({folder}/GUIDE.md) | {difficulty} | {depth} | {minutes} min | {mode} |")
 
     new_labs_note = (
         "Labs 21–24 add a guided integrated task (`D1/T3`), ambiguous analysis without operation (`D4/T1`), "
@@ -886,16 +785,14 @@ def build_team_index(team, entries):
     )
     return f"""# {TEAM_LABELS[team]} track
 
-**Spanish:** [README.es.md](README.es.md)
-
-This track contains {len(entries)} numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUCION.md`.
+This track contains {len(entries)} numbered labs. Difficulty does not necessarily increase with each number. Every lab has a guide and a spoiler solution in `surrender/SOLUTION.md`.
 `D1–D4` estimates complexity; `T0–T3` estimates demonstrated depth. These are not official NICE, SFIA, CREST, or OSCP equivalences. The first 20 are mostly guided/documentary analysis (`D1/D2`, `T0/T1`). {new_labs_note}
 
 To select a Docker lab, run from the repository root:
 
 ```powershell
-.\\src\\scripts\\iniciar-laboratorio.ps1 -Team {team} -Number 00
-.\\src\\scripts\\detener-laboratorio.ps1
+.\\src\\scripts\\start-lab.ps1 -Team {team} -Number 00
+.\\src\\scripts\\stop-lab.ps1
 ```
 
 Replace `00` with the desired lab number. Labs marked Offline do not start containers.
@@ -919,7 +816,7 @@ def main():
         if len(entries) != 30:
             raise ValueError(f"{team} must have exactly 30 labs")
         for catalog_name, catalog in (
-            ("PLANNING", PLANNING),
+            ("ESTIMATED_MINUTES", ESTIMATED_MINUTES),
             ("DIFFICULTY", DIFFICULTY),
             ("PROFESSIONAL_DEPTH", PROFESSIONAL_DEPTH),
         ):
@@ -938,20 +835,20 @@ def main():
             surrender_dir = lab_dir / "surrender"
             surrender_dir.mkdir(parents=True, exist_ok=True)
 
-            guide_path = lab_dir / "GUIA.md"
+            guide_path = lab_dir / "GUIDE.md"
             if args.refresh or not guide_path.exists():
                 guide_path.write_text(
                     build_guide(team, number, title, objective, exercise, artifact, profile),
                     encoding="utf-8",
                 )
 
-            solution_path = surrender_dir / "SOLUCION.md"
+            solution_path = surrender_dir / "SOLUTION.md"
             if args.refresh or not solution_path.exists():
                 solution_text = build_solution(
                     team, number, title, objective, exercise, expected, artifact
                 )
                 solution_path.write_text(
-                    f"**Spanish:** [Spoiler solution](SOLUCION.es.md)\n\n{solution_text}",
+                    solution_text,
                     encoding="utf-8",
                 )
 
@@ -971,7 +868,7 @@ def main():
                 "difficulty_label": DIFFICULTY_LABELS[DIFFICULTY[team][expected_number]],
                 "professional_depth": PROFESSIONAL_DEPTH[team][expected_number],
                 "professional_depth_label": DEPTH_LABELS[PROFESSIONAL_DEPTH[team][expected_number]],
-                "estimated_minutes": PLANNING[team][expected_number][1],
+                "estimated_minutes": ESTIMATED_MINUTES[team][expected_number],
                 "prerequisites": PREREQUISITES_EN[team][expected_number],
             }
             (lab_dir / "lab.json").write_text(

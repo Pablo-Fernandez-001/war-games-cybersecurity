@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "28",
+  "folder": "28-cloud-identity-assessment",
+  "title": "Cloud identity assessment",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "Advanced-path cloud identity topics; synthetic review with no real cloud APIs or accounts.",
+  "objective": "Review synthetic permission changes and approvals without accessing cloud providers.",
+  "artifact": "../../src/labs/cert-prep/evidence/cloud-identity-events.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 90,
+  "prerequisites": "Read synthetic IAM audit events and reason about least privilege."
+}

@@ -6,7 +6,7 @@
   "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIA for defensive specializations and relevant Black Hat Training; Blue 00–29 provides partial practice.",
   "certification_focus": "",
   "objective": "Practice response without running malware or changing files.",
-  "artifact": "../../src/laboratorio/sintetico/ransomware/telemetria.jsonl",
+  "artifact": "../../src/labs/synthetic/ransomware/telemetry.jsonl",
   "compose_profile": "",
   "services": [],
   "mode": "offline",

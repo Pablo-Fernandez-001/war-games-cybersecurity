@@ -1,0 +1,5 @@
+# Surrender — 14: Static assembly analysis
+
+**Expected reasoning:** The function adds two integers; the sample does not establish malicious behavior. Reference artifact: `../../src/labs/synthetic/reverse/sum_x86_64.s`. Use only data labeled synthetic.
+
+A strong response respects scope, distinguishes facts from hypotheses, proposes proportionate mitigation, and defines a reproducible retest. The objective is to trace registers and control flow in benign code.

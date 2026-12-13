@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "26",
+  "folder": "26-original-static-analysis",
+  "title": "Original CTF: benign static analysis",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "Static analysis and an original CTF format; transferable fundamentals, not exam equivalence.",
+  "objective": "Infer control flow in a non-malicious x86-64 function from source assembly.",
+  "artifact": "../../src/labs/synthetic/reverse/branching_demo_x86_64.s",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 75,
+  "prerequisites": "Read x86-64 assembly and reason about control flow."
+}

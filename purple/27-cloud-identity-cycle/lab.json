@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "27",
+  "folder": "27-cloud-identity-cycle",
+  "title": "Purple cloud identity cycle",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "MITRE Purple topics: align IAM change, approval, detection, and verification.",
+  "objective": "Align permission change, approval, detection, and retest in a fully synthetic cloud scenario.",
+  "artifact": "../../src/labs/cert-prep/evidence/cloud-identity-events.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 90,
+  "prerequisites": "Know change control, least privilege, and IAM auditing."
+}

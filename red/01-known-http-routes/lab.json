@@ -1,0 +1,21 @@
+{
+  "team": "red",
+  "number": "01",
+  "folder": "01-known-http-routes",
+  "title": "HTTP without guessing",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation.",
+  "certification_focus": "",
+  "objective": "Document responses from explicitly known routes.",
+  "artifact": "",
+  "compose_profile": "red-01",
+  "services": [
+    "web-demo"
+  ],
+  "mode": "container",
+  "difficulty": "D1",
+  "difficulty_label": "Guided: known operation with explicit steps",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposure: recognition or guided reading",
+  "estimated_minutes": 15,
+  "prerequisites": "Basic familiarity with a browser and URLs."
+}

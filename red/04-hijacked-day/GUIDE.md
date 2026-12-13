@@ -1,0 +1,25 @@
+# 04 — Hijacked Day: reporting
+
+**Team:** Authorized Red Team.<br>
+**Lab difficulty:** D2 — Applied: bounded evidence and limited alternatives.<br>
+**Demonstrated professional depth:** T1 — Work sample: bounded analysis; full operation is not demonstrated.<br>
+**Suggested certification path:** CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red 00–29 is supplementary, not complete preparation. See `src\CERTIFICATIONS.md`; this is not an official equivalence.<br>
+
+**Estimated time:** 30 min (estimate; not yet measured with cohorts).<br>
+**Prerequisites:** Write facts, impact, and recommendations.<br>
+**Objective:** Write a scoped, authorized finding.
+
+## Preparation
+
+Read `../../src/SAFETY.md`. This is an offline/tabletop lab: it needs no container and consumes no Docker resources. Analyze only the specified artifact. Artifact: `../../src/labs/synthetic/incident/timeline.jsonl`.
+
+## Exercise
+
+1. Confirm exact scope and record time, source, and synthetic evidence.
+2. Use the synthetic timeline to report impact, minimal evidence, remediation, and retest.
+3. Explain impact and limits; do not test unrelated systems or devices.
+4. Propose a mitigation or detection and define how to verify the retest.
+
+## Deliverable
+
+A concise record of objective, observation, evidence, risk, control, and closure criteria. Do not store secrets or personal data.

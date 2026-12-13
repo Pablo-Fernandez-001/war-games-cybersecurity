@@ -1,0 +1,24 @@
+{
+  "team": "purple",
+  "number": "29",
+  "folder": "29-integrated-multi-zone-capstone",
+  "title": "Purple capstone: multi-zone range",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "MITRE Purple topics: integrated Red/Blue/retest cycle in isolated local infrastructure.",
+  "objective": "Integrate authorized assessment, monitoring, remediation, and independent retest in a segmented Docker range.",
+  "artifact": "../../src/labs/dmz-range/README.md",
+  "compose_profile": "purple-29",
+  "services": [
+    "dmz-gateway-practice",
+    "dmz-api-practice",
+    "dmz-gateway-reference",
+    "dmz-api-reference"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 240,
+  "prerequisites": "Complete Red/Blue/Purple 25–28 with handoff, remediation, and retest."
+}

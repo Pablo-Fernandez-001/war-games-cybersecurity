@@ -1,0 +1,22 @@
+{
+  "team": "purple",
+  "number": "00",
+  "folder": "00-duckling",
+  "title": "Duckling: Red ↔ Blue",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "",
+  "objective": "Correlate a local observation with telemetry and a control.",
+  "artifact": "",
+  "compose_profile": "purple-00",
+  "services": [
+    "web-demo",
+    "web-hardened"
+  ],
+  "mode": "container",
+  "difficulty": "D2",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 25,
+  "prerequisites": "Complete the Red 00 and Blue 00 guides."
+}

@@ -1,0 +1,24 @@
+{
+  "team": "purple",
+  "number": "23",
+  "folder": "23-multi-point-regression",
+  "title": "Multi-point regression",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "",
+  "objective": "Verify positive and negative controls across two local applications.",
+  "artifact": "../../src/labs/cert-prep/README.md",
+  "compose_profile": "purple-23",
+  "services": [
+    "web-demo",
+    "web-hardened",
+    "api-practice",
+    "api-reference"
+  ],
+  "mode": "container",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T2",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
+  "estimated_minutes": 90,
+  "prerequisites": "Docker Compose, HTTP, and local positive/negative tests."
+}

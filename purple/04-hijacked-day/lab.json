@@ -6,7 +6,7 @@
   "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
   "certification_focus": "",
   "objective": "Close an exercise with timeline, controls, and retest.",
-  "artifact": "../../src/laboratorio/sintetico/incidente/cronologia.jsonl",
+  "artifact": "../../src/labs/synthetic/incident/timeline.jsonl",
   "compose_profile": "",
   "services": [],
   "mode": "offline",

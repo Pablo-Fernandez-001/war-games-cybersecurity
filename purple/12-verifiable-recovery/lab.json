@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "12",
+  "folder": "12-verifiable-recovery",
+  "title": "Verifiable recovery",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple 00–29 provides methodological practice, not equivalence.",
+  "certification_focus": "",
+  "objective": "Test continuity coordination without affecting real data.",
+  "artifact": "../../src/labs/synthetic/ransomware/telemetry.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Applied: bounded evidence and limited alternatives",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 40,
+  "prerequisites": "Know backups, restoration validation, and continuity."
+}
