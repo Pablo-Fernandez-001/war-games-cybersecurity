@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "23",
+  "folder": "23-correlacion-multifuente",
+  "title": "Correlación multifuente",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Implementar un parser para normalizar y correlacionar eventos web/API sintéticos.",
+  "artifact": "../../src/laboratorio/cert-prep/evidence",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Práctico: varios pasos independientes y resolución de problemas",
+  "professional_depth": "T2",
+  "professional_depth_label": "Operativo local: tarea ejecutable con resultado y verificación reproducibles",
+  "estimated_minutes": 180,
+  "prerequisites": "Python, pruebas unitarias, JSONL y claves de correlación."
+}

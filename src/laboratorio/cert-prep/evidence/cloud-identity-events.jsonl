@@ -1,0 +1,6 @@
+{"event_id":"iam-001","timestamp":"2026-10-13T08:12:00Z","tenant":"tenant-demo","principal":"analyst-7","event":"sign_in","mfa":"satisfied","source":"managed_device","result":"success","label":"SYNTHETIC"}
+{"event_id":"iam-002","timestamp":"2026-10-13T08:19:00Z","tenant":"tenant-demo","principal":"analyst-7","event":"role_assignment_review","role":"read-only","result":"approved","label":"SYNTHETIC"}
+{"event_id":"iam-003","timestamp":"2026-10-13T09:02:00Z","tenant":"tenant-demo","principal":"service-demo","event":"policy_change","permission":"resource.read","scope":"project-demo","result":"success","label":"SYNTHETIC"}
+{"event_id":"iam-004","timestamp":"2026-10-13T09:04:00Z","tenant":"tenant-demo","principal":"service-demo","event":"policy_change","permission":"resource.admin","scope":"tenant-demo","result":"success","label":"SYNTHETIC"}
+{"event_id":"iam-005","timestamp":"2026-10-13T09:05:00Z","tenant":"tenant-demo","principal":"service-demo","event":"approval_record","ticket":"CHG-SYNTH-42","result":"missing","label":"SYNTHETIC"}
+{"event_id":"iam-006","timestamp":"2026-10-13T09:20:00Z","tenant":"tenant-demo","principal":"analyst-7","event":"sign_in","mfa":"satisfied","source":"managed_device","result":"success","label":"SYNTHETIC"}

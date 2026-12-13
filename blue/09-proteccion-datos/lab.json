@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "09",
+  "folder": "09-proteccion-datos",
+  "title": "Minimización de datos",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Reducir riesgo de exposición en telemetría ficticia.",
+  "artifact": "../../src/laboratorio/sintetico/datos/records.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 25,
+  "prerequisites": "Clasificar datos y proponer retención."
+}

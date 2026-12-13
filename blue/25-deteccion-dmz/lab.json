@@ -1,0 +1,24 @@
+{
+  "team": "blue",
+  "number": "25",
+  "folder": "25-deteccion-dmz",
+  "title": "Detección en DMZ segmentada",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "GSE/GCIA: correlación de telemetría y respuesta en servicios locales segmentados.",
+  "objective": "Correlacionar eventos de gateway y API en una topología local con práctica y referencia endurecida.",
+  "artifact": "../../src/laboratorio/dmz-range/README.md",
+  "compose_profile": "blue-25",
+  "services": [
+    "dmz-gateway-practice",
+    "dmz-api-practice",
+    "dmz-gateway-reference",
+    "dmz-api-reference"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T2",
+  "professional_depth_label": "Operativo local: tarea ejecutable con resultado y verificación reproducibles",
+  "estimated_minutes": 120,
+  "prerequisites": "Leer logs de servicios y correlacionar trace_id entre gateway y API."
+}

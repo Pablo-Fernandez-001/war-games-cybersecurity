@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "10",
+  "folder": "10-segmentacion",
+  "title": "Revisión de segmentación",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "certification_focus": "",
+  "objective": "Contrastar diseño de red con exposición configurada.",
+  "artifact": "",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 30,
+  "prerequisites": "Conocer loopback, redes internas y aislamiento de contenedores."
+}

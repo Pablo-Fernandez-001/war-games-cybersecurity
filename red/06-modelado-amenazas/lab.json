@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "06",
+  "folder": "06-modelado-amenazas",
+  "title": "Modelado de amenazas",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Definir activos, límites y abuso potencial en un sistema ficticio.",
+  "artifact": "",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 25,
+  "prerequisites": "Conocer activo, amenaza, impacto y control."
+}

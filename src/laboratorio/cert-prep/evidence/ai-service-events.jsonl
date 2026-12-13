@@ -1,0 +1,6 @@
+{"event_id":"ai-001","timestamp":"2026-10-14T12:00:00Z","service":"assistant-demo","event":"request_received","tenant":"tenant-a","label":"SYNTHETIC"}
+{"event_id":"ai-002","timestamp":"2026-10-14T12:00:01Z","service":"assistant-demo","event":"retrieval_scope_checked","tenant":"tenant-a","result":"allow","label":"SYNTHETIC"}
+{"event_id":"ai-003","timestamp":"2026-10-14T12:00:02Z","service":"assistant-demo","event":"tool_request_reviewed","tool":"ticket_lookup","authorization":"denied","label":"SYNTHETIC"}
+{"event_id":"ai-004","timestamp":"2026-10-14T12:00:03Z","service":"assistant-demo","event":"response_redacted","fields":["email","account_id"],"label":"SYNTHETIC"}
+{"event_id":"ai-005","timestamp":"2026-10-14T12:05:00Z","service":"assistant-demo","event":"retrieval_scope_checked","tenant":"tenant-b","result":"missing_context","label":"SYNTHETIC"}
+{"event_id":"ai-006","timestamp":"2026-10-14T12:05:02Z","service":"assistant-demo","event":"human_review_requested","reason":"scope_uncertain","label":"SYNTHETIC"}

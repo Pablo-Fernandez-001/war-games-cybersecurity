@@ -1,0 +1,22 @@
+{
+  "team": "purple",
+  "number": "00",
+  "folder": "00-patito",
+  "title": "Patito: Red ↔ Blue",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "certification_focus": "",
+  "objective": "Correlacionar una observación local con telemetría y control.",
+  "artifact": "",
+  "compose_profile": "purple-00",
+  "services": [
+    "web-demo",
+    "web-hardened"
+  ],
+  "mode": "container",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 25,
+  "prerequisites": "Completar las guías Red 00 y Blue 00."
+}

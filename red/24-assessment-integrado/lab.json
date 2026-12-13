@@ -1,0 +1,22 @@
+{
+  "team": "red",
+  "number": "24",
+  "folder": "24-assessment-integrado",
+  "title": "Assessment integrado con handoff",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Integrar alcance, evidencia web/API, incertidumbre y coordinación de retest en un ejercicio local.",
+  "artifact": "../../src/laboratorio/cert-prep/README.md",
+  "compose_profile": "red-24",
+  "services": [
+    "web-demo",
+    "api-practice"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+  "estimated_minutes": 240,
+  "prerequisites": "Completar Red/Blue/Purple 21–23 y producir evidencia reproducible."
+}

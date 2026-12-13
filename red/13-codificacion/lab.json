@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "13",
+  "folder": "13-codificacion",
+  "title": "Codificación no es cifrado",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Reconocer formatos reversibles con datos inocuos.",
+  "artifact": "../../src/laboratorio/sintetico/decodificacion/mensaje.txt",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "estimated_minutes": 15,
+  "prerequisites": "Ninguno; la muestra se decodifica localmente."
+}

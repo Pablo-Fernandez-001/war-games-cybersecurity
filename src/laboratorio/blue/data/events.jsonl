@@ -1,0 +1,4 @@
+{"timestamp":"2026-01-15T10:00:00Z","event":"http_request","path":"/","status":200,"source":"training-client"}
+{"timestamp":"2026-01-15T10:00:05Z","event":"http_request","path":"/health","status":200,"source":"training-client"}
+{"timestamp":"2026-01-15T10:01:00Z","event":"simulated_sensitive_read","path":"/public-config","status":200,"source":"training-client","label":"SYNTHETIC"}
+{"timestamp":"2026-01-15T10:02:00Z","event":"http_request","path":"/missing","status":404,"source":"training-client"}

@@ -1,0 +1,21 @@
+{
+  "team": "red",
+  "number": "21",
+  "folder": "21-handoff-guiado",
+  "title": "Handoff guiado de un hallazgo",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Completar un ciclo autorizado con pasos explícitos, desde la prueba conocida hasta el retest.",
+  "artifact": "../../src/laboratorio/api-lab/README.md",
+  "compose_profile": "red-21",
+  "services": [
+    "api-practice"
+  ],
+  "mode": "container",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+  "estimated_minutes": 45,
+  "prerequisites": "Completar Red 20 y conocer el formato de handoff."
+}

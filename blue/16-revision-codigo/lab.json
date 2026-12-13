@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "16",
+  "folder": "16-revision-codigo",
+  "title": "Revisión estática de código",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Reconocer prácticas seguras en fuente pequeño e inocuo.",
+  "artifact": "../../src/laboratorio/sintetico/reverse/suma_x86_64.s",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "estimated_minutes": 20,
+  "prerequisites": "Leer instrucciones x86-64 sencillas."
+}

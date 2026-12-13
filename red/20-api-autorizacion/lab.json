@@ -1,0 +1,21 @@
+{
+  "team": "red",
+  "number": "20",
+  "folder": "20-api-autorizacion",
+  "title": "Matriz de autorización de API local",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Verificar cuatro decisiones de autorización en un objetivo local con identidades y registros ficticios.",
+  "artifact": "../../src/laboratorio/api-lab/README.md",
+  "compose_profile": "red-20",
+  "services": [
+    "api-practice"
+  ],
+  "mode": "container",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T2",
+  "professional_depth_label": "Operativo local: tarea ejecutable con resultado y verificación reproducibles",
+  "estimated_minutes": 90,
+  "prerequisites": "Conocer HTTP, autenticación de laboratorio y criterios básicos de autorización."
+}

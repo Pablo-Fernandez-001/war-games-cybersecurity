@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "05",
+  "folder": "05-flujos-red",
+  "title": "Flujos de red offline",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Evaluar señales de tráfico a partir de metadatos ficticios.",
+  "artifact": "../../src/laboratorio/sintetico/red/flows.csv",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 20,
+  "prerequisites": "Agrupar filas CSV por origen y tiempo."
+}

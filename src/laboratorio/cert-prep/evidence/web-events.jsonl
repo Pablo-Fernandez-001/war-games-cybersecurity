@@ -1,0 +1,7 @@
+{"event_id":"web-001","timestamp":"2026-03-04T09:00:02Z","service":"web-demo-practice","event":"config_view","status":200,"run_id":"practice-1","trace_id":"trace-case-1","label":"SYNTHETIC"}
+{"event_id":"web-002","timestamp":"2026-03-04T09:05:02+00:00","service":"web-demo-reference","event":"config_hidden","status":404,"run_id":"reference-1","trace_id":"trace-case-1","label":"SYNTHETIC"}
+{"event_id":"web-003","timestamp":"2026-03-04T09:01:00Z","service":"web-demo-practice","event":"health_check","status":200,"run_id":"practice-1","trace_id":"trace-case-2","label":"SYNTHETIC"}
+{"event_id":"web-004","timestamp":"2026-03-04T09:02:00.2Z","service":"web-demo-practice","event":"config_view","status":200,"run_id":"practice-2","trace_id":"trace-case-3","label":"SYNTHETIC"}
+{"event_id":"web-001","timestamp":"2026-03-04T09:00:03Z","service":"web-demo-practice","event":"config_view","status":200,"run_id":"practice-1","trace_id":"trace-case-1","label":"SYNTHETIC"}
+{malformed-synthetic-event
+{"event_id":"web-invalid","timestamp":"not-a-time","service":"web-demo-practice","event":"config_view","status":200,"trace_id":"trace-case-x","label":"SYNTHETIC"}

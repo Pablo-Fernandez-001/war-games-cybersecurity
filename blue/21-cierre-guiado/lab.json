@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "21",
+  "folder": "21-cierre-guiado",
+  "title": "Cierre guiado de incidente",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Seguir un runbook explícito desde una alerta conocida hasta evidencia, handoff y retest.",
+  "artifact": "../../src/laboratorio/cert-prep/evidence",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+  "estimated_minutes": 45,
+  "prerequisites": "Leer un ticket sintético y seguir un runbook paso a paso."
+}

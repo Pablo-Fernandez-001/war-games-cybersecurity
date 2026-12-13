@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "22",
+  "folder": "22-revision-ambigua",
+  "title": "Revisión Purple de evidencia ambigua",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "certification_focus": "",
+  "objective": "Resolver contradicciones entre logs, flujos y política sin sobreinterpretar la evidencia.",
+  "artifact": "../../src/laboratorio/cert-prep/evidence",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 120,
+  "prerequisites": "Separar hechos, hipótesis, incertidumbre y criterios de aceptación."
+}

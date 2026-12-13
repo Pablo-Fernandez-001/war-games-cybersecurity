@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "27",
+  "folder": "27-kubernetes-postura",
+  "title": "Revisión de postura Kubernetes",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "Temas de hardening Kubernetes y contenedores de Black Hat Training; análisis defensivo, no operación sobre clústeres.",
+  "objective": "Analizar configuración y eventos sintéticos de clúster para priorizar controles de identidad, workload y red.",
+  "artifact": "../../src/laboratorio/cert-prep/evidence/kubernetes-audit.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 90,
+  "prerequisites": "Comprender workloads, RBAC, identidades y políticas de red Kubernetes."
+}

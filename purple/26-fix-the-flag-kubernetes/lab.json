@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "26",
+  "folder": "26-fix-the-flag-kubernetes",
+  "title": "Fix-the-Flag original: hardening Kubernetes",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "certification_focus": "Formato CTF/Fix-the-Flag original inspirado en eventos públicos; hardening, no equivalencia de credencial.",
+  "objective": "Convertir una revisión de postura sintética en controles preventivos, evidencia de auditoría y prueba de regresión.",
+  "artifact": "../../src/laboratorio/cert-prep/evidence/kubernetes-audit.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Práctico: varios pasos independientes y resolución de problemas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 90,
+  "prerequisites": "Conocer manifiestos Kubernetes, RBAC y controles de workload."
+}

@@ -1,0 +1,2 @@
+{"timestamp":"2026-01-15T12:00:00Z","source_id":"SYN-BLE-001","address":"00:00:00:00:00:01","service_uuid":"f0000001-0451-4000-b000-000000000000","rssi_dbm":-61,"manufacturer_data":"DEMO","label":"SYNTHETIC"}
+{"timestamp":"2026-01-15T12:00:05Z","source_id":"SYN-BLE-002","address":"00:00:00:00:00:02","service_uuid":"f0000002-0451-4000-b000-000000000000","rssi_dbm":-78,"manufacturer_data":"TRAINING","label":"SYNTHETIC"}

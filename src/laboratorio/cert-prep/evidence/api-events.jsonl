@@ -1,0 +1,5 @@
+{"event_id":"api-001","timestamp":"2026-03-04T09:00:03Z","service":"api-practice","event":"record_read","status":200,"subject":"alice","record_owner":"alice","run_id":"practice-1","trace_id":"trace-case-1","label":"SYNTHETIC"}
+{"event_id":"api-002","timestamp":"2026-03-04T09:01:00.1Z","service":"api-practice","event":"record_read","status":200,"subject":"alice","record_owner":"bob","run_id":"practice-1","trace_id":"trace-case-2","label":"SYNTHETIC"}
+{"event_id":"api-003","timestamp":"2026-03-04T09:02:00Z","service":"api-practice","event":"authentication_denied","status":401,"subject":"anonymous","record_owner":"alice","run_id":"practice-2","trace_id":"trace-case-3","label":"SYNTHETIC"}
+{"event_id":"api-004","timestamp":"2026-03-04T09:05:03Z","service":"api-reference","event":"record_read","status":200,"subject":"alice","record_owner":"alice","run_id":"reference-1","trace_id":"trace-case-1","label":"SYNTHETIC"}
+{"event_id":"api-005","timestamp":"2026-03-04T09:06:00Z","service":"api-reference","event":"authorization_denied","status":403,"subject":"alice","record_owner":"bob","run_id":"reference-2","trace_id":"trace-case-3","label":"SYNTHETIC"}

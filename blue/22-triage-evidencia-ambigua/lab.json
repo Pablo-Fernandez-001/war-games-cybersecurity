@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "22",
+  "folder": "22-triage-evidencia-ambigua",
+  "title": "Triage de evidencia ambigua",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Evaluar señales correlacionadas con timestamps y resultados parcialmente contradictorios.",
+  "artifact": "../../src/laboratorio/cert-prep/evidence",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 120,
+  "prerequisites": "Correlacionar JSONL, CSV, UTC, run_id y trace_id."
+}

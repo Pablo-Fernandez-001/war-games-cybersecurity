@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "14",
+  "folder": "14-ransomware-tabletop",
+  "title": "Ransomware tabletop",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Practicar respuesta sin ejecutar malware ni modificar archivos.",
+  "artifact": "../../src/laboratorio/sintetico/ransomware/telemetria.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 45,
+  "prerequisites": "Conocer pasos generales de respuesta y recuperación."
+}

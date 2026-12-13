@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "11",
+  "folder": "11-identidad-logs",
+  "title": "Logs de identidad",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Diseñar triage para eventos de autenticación ficticios.",
+  "artifact": "",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 20,
+  "prerequisites": "Conocer autenticación, MFA y eventos de auditoría."
+}

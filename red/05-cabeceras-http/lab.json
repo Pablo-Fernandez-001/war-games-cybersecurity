@@ -1,0 +1,21 @@
+{
+  "team": "red",
+  "number": "05",
+  "folder": "05-cabeceras-http",
+  "title": "Inventario de cabeceras",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Revisar controles HTTP sin explotar entradas.",
+  "artifact": "",
+  "compose_profile": "red-05",
+  "services": [
+    "web-demo"
+  ],
+  "mode": "container",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "estimated_minutes": 20,
+  "prerequisites": "Conocer propósito general de cabeceras HTTP."
+}

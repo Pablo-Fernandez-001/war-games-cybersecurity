@@ -1,0 +1,19 @@
+{
+  "team": "purple",
+  "number": "04",
+  "folder": "04-hijacked-day",
+  "title": "Hijacked Day: coordinación",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "certification_focus": "",
+  "objective": "Cerrar un ejercicio con timeline, controles y retest.",
+  "artifact": "../../src/laboratorio/sintetico/incidente/cronologia.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 60,
+  "prerequisites": "Completar módulos básicos Red y Blue y correlacionar cronologías."
+}

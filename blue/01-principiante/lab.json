@@ -1,0 +1,21 @@
+{
+  "team": "blue",
+  "number": "01",
+  "folder": "01-principiante",
+  "title": "Línea base web",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Reconocer eventos normales y anómalos en registros de práctica.",
+  "artifact": "../../src/laboratorio/blue/data/events.jsonl",
+  "compose_profile": "blue-01",
+  "services": [
+    "blue-analyzer"
+  ],
+  "mode": "container",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "estimated_minutes": 20,
+  "prerequisites": "Leer eventos JSONL y distinguir tipos de evento."
+}

@@ -1,0 +1,6 @@
+timestamp,client_id,query_name,record_type,response_code,label
+2026-01-15T10:00:00Z,client-A,portal.example,A,NOERROR,SYNTHETIC
+2026-01-15T10:00:03Z,client-A,portal.example,A,NOERROR,SYNTHETIC
+2026-01-15T10:00:06Z,client-A,portal.example,A,NOERROR,SYNTHETIC
+2026-01-15T10:01:00Z,client-B,docs.example,AAAA,NOERROR,SYNTHETIC
+2026-01-15T10:01:10Z,client-B,missing.example,A,NXDOMAIN,SYNTHETIC

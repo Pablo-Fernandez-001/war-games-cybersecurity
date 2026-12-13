@@ -1,0 +1,3 @@
+{"case_id":"RANSOM-SIM-01","time":"14:00","event":"file_change_burst_simulated","host":"SYN-HOST-01","count":24,"label":"SYNTHETIC"}
+{"case_id":"RANSOM-SIM-01","time":"14:01","event":"backup_alert_simulated","host":"SYN-HOST-01","count":1,"label":"SYNTHETIC"}
+{"case_id":"RANSOM-SIM-01","time":"14:03","event":"response_decision_simulated","host":"SYN-HOST-01","action":"preserve-and-isolate-plan","label":"SYNTHETIC"}

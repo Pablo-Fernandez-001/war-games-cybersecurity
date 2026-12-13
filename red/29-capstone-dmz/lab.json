@@ -1,0 +1,24 @@
+{
+  "team": "red",
+  "number": "29",
+  "folder": "29-capstone-dmz",
+  "title": "Capstone Red: DMZ, evidencia y retest",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "CCRTS/OSEP: metodología de assessment y reporte integrado; no replica objetivos ni exámenes.",
+  "objective": "Completar un assessment acotado en una topología multi-zona con hallazgo, comunicación y retest controlado.",
+  "artifact": "../../src/laboratorio/dmz-range/README.md",
+  "compose_profile": "red-29",
+  "services": [
+    "dmz-gateway-practice",
+    "dmz-api-practice",
+    "dmz-gateway-reference",
+    "dmz-api-reference"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+  "estimated_minutes": 240,
+  "prerequisites": "Completar Red/Blue/Purple 25–28 y producir evidencia, handoff y retest local."
+}

@@ -1,0 +1,6 @@
+timestamp,source_id,destination_id,protocol,destination_port,event,path,label
+2026-01-15T10:00:00Z,client-A,web-demo,TCP,8080,connection,/health,SYNTHETIC
+2026-01-15T10:00:05Z,client-A,web-demo,TCP,8080,http_get,/public-config,SYNTHETIC
+2026-01-15T10:01:00Z,client-B,web-demo,TCP,8080,http_get,/missing-a,SYNTHETIC
+2026-01-15T10:01:02Z,client-B,web-demo,TCP,8080,http_get,/missing-b,SYNTHETIC
+2026-01-15T10:01:04Z,client-B,web-demo,TCP,8080,http_get,/missing-c,SYNTHETIC

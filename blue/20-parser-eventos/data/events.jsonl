@@ -1,0 +1,16 @@
+{"event_id":"EVT-003","timestamp":"2026-02-01T10:00:05Z","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-001","timestamp":"2026-02-01T10:00:01-05:00","event":"authorization_denied","source":"training-api","status":403,"label":"SYNTHETIC"}
+{"event_id":"EVT-002","timestamp":"2026-02-01T10:00:03Z","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-003","timestamp":"2026-02-01T10:00:06Z","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-004","timestamp":"2026-02-01T10:00:07Z","event":"authorization_denied","source":"training-api","status":403,"label":"SYNTHETIC"}
+{"event_id":"EVT-005","timestamp":"2026-02-01T10:00:08Z","event":"health_check","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-006","timestamp":"2026-02-01T10:00:09Z","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-007","timestamp":"2026-02-01T10:00:10Z","event":"authorization_denied","source":"training-api","status":403,"label":"SYNTHETIC"}
+{"event_id":"EVT-008","timestamp":"2026-02-01T10:00:11Z","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-009","timestamp":"not-a-time","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-010","timestamp":"2026-02-01T10:00:12Z","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"timestamp":"2026-02-01T10:00:13Z","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-011","timestamp":"2026-02-01T10:00:14Z","event":"health_check","source":"training-web","status":200,"label":"SYNTHETIC"}
+{"event_id":"EVT-012","timestamp":"2026-02-01T10:00:15Z","event":"authorization_denied","source":"training-api","status":403,"label":"SYNTHETIC"}
+{"event_id":"EVT-013","timestamp":"2026-02-01T10:00:16Z","event":"http_request","source":"training-web","status":200,"label":"SYNTHETIC"}
+{malformed-json

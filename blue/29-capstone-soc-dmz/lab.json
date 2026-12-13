@@ -1,0 +1,24 @@
+{
+  "team": "blue",
+  "number": "29",
+  "folder": "29-capstone-soc-dmz",
+  "title": "Capstone Blue: incidente en DMZ",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "GSE/GCFA/GCIH: investigación multifuente, handoff y cierre verificable.",
+  "objective": "Conducir triage, correlación, handoff y retest en una aplicación multi-zona aislada.",
+  "artifact": "../../src/laboratorio/dmz-range/README.md",
+  "compose_profile": "blue-29",
+  "services": [
+    "dmz-gateway-practice",
+    "dmz-api-practice",
+    "dmz-gateway-reference",
+    "dmz-api-reference"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+  "estimated_minutes": 240,
+  "prerequisites": "Completar Red/Blue/Purple 25–28 y cerrar un caso multi-zona verificable."
+}

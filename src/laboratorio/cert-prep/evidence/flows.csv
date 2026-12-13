@@ -1,0 +1,6 @@
+run_id,trace_id,source,destination,event_count,label
+practice-1,trace-case-1,test-runner,web-and-api,2,SYNTHETIC
+practice-1,trace-case-2,test-runner,web-and-api,2,SYNTHETIC
+practice-2,trace-case-3,test-runner,web-and-api,2,SYNTHETIC
+reference-1,trace-case-1,test-runner,web-and-api,2,SYNTHETIC
+reference-2,trace-case-3,test-runner,api-reference,1,SYNTHETIC

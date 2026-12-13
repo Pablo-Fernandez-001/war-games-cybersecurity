@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "26",
+  "folder": "26-hunt-kubernetes",
+  "title": "Hunt de auditoría Kubernetes",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "GSE/GCFA: análisis de auditoría Kubernetes y priorización basada en evidencia.",
+  "objective": "Priorizar señales de identidad, permisos y configuración de workloads a partir de auditoría sintética.",
+  "artifact": "../../src/laboratorio/cert-prep/evidence/kubernetes-audit.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 90,
+  "prerequisites": "Conocer eventos de auditoría Kubernetes y controles de workloads."
+}

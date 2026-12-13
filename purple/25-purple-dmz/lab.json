@@ -1,0 +1,24 @@
+{
+  "team": "purple",
+  "number": "25",
+  "folder": "25-purple-dmz",
+  "title": "Purple: validación independiente de DMZ",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "certification_focus": "MITRE ATT&CK Defender Purple Teaming: prueba, señal, control corregido y retest.",
+  "objective": "Validar topología DMZ, detección y control de autorización con evidencia desde ambos extremos.",
+  "artifact": "../../src/laboratorio/dmz-range/README.md",
+  "compose_profile": "purple-25",
+  "services": [
+    "dmz-gateway-practice",
+    "dmz-api-practice",
+    "dmz-gateway-reference",
+    "dmz-api-reference"
+  ],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+  "estimated_minutes": 180,
+  "prerequisites": "Conocer redes Docker internas, HTTP y controles de autorización."
+}

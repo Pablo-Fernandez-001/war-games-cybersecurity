@@ -1,0 +1,21 @@
+{
+  "team": "blue",
+  "number": "03",
+  "folder": "03-avanzado",
+  "title": "Calidad de eventos",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Validar integridad básica de logs estructurados.",
+  "artifact": "",
+  "compose_profile": "blue-03",
+  "services": [
+    "blue-analyzer"
+  ],
+  "mode": "container",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 25,
+  "prerequisites": "Comprender JSON y campos obligatorios de un evento."
+}

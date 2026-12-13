@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "17",
+  "folder": "17-secretos-sinteticos",
+  "title": "Manejo de secretos",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Identificar valores ficticios y diseñar un flujo de manejo seguro.",
+  "artifact": "../../src/laboratorio/sintetico/datos/records.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "estimated_minutes": 25,
+  "prerequisites": "Distinguir secretos, datos públicos y logs."
+}

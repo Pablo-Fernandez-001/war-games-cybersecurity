@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "20",
+  "folder": "20-parser-eventos",
+  "title": "Parser de telemetría ruidosa",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Implementar un parser reproducible que normalice timestamps y descarte o aísle eventos malformados y duplicados.",
+  "artifact": "data/events.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Práctico: varios pasos independientes y resolución de problemas",
+  "professional_depth": "T2",
+  "professional_depth_label": "Operativo local: tarea ejecutable con resultado y verificación reproducibles",
+  "estimated_minutes": 150,
+  "prerequisites": "Python básico, JSON, timestamps y lectura de tests unitarios."
+}

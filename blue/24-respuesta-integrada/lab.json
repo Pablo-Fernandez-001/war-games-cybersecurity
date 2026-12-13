@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "24",
+  "folder": "24-respuesta-integrada",
+  "title": "Respuesta integrada y retest",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Conducir triage reproducible en varios servicios desde señal inicial hasta cierre y retest Purple.",
+  "artifact": "../../src/laboratorio/cert-prep/README.md",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Avanzado: varios componentes, evidencia ambigua y decisiones con impacto",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrado: evidencia entre sistemas/roles, handoff, remediación y retest independiente",
+  "estimated_minutes": 240,
+  "prerequisites": "Completar Blue/Red/Purple 21–23 y redactar un cierre verificable."
+}

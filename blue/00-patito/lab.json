@@ -1,0 +1,21 @@
+{
+  "team": "blue",
+  "number": "00",
+  "folder": "00-patito",
+  "title": "Patito: triage de eventos",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Leer eventos sintéticos y separar alerta de incidente confirmado.",
+  "artifact": "../../src/laboratorio/blue/data/events.jsonl",
+  "compose_profile": "blue-00",
+  "services": [
+    "blue-analyzer"
+  ],
+  "mode": "container",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "estimated_minutes": 15,
+  "prerequisites": "Ninguno; seguir los pasos del README."
+}

@@ -1,0 +1,245 @@
+name: cybersecurity-lab
+
+services:
+  web-demo:
+    build:
+      context: ./src/laboratorio/web-demo
+    profiles:
+      - red-00
+      - red-01
+      - red-02
+      - red-05
+      - purple-00
+      - purple-01
+      - purple-02
+      - red-23
+      - red-24
+      - purple-23
+      - purple-24
+    ports:
+      - "127.0.0.1:8080:8000"
+    networks:
+      - range
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 128m
+    cpus: 0.50
+    restart: "no"
+
+  web-hardened:
+    build:
+      context: ./src/laboratorio/web-demo
+    profiles:
+      - blue-02
+      - purple-00
+      - purple-01
+      - purple-02
+      - purple-14
+      - purple-23
+      - purple-24
+    environment:
+      LAB_MODE: secure
+    ports:
+      - "127.0.0.1:8081:8000"
+    networks:
+      - range
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 128m
+    cpus: 0.50
+    restart: "no"
+
+  blue-analyzer:
+    image: python:3.12-slim
+    profiles:
+      - blue-00
+      - blue-01
+      - blue-03
+      - purple-03
+    working_dir: /lab
+    command: ["python", "scripts/analyze_logs.py", "data/events.jsonl"]
+    network_mode: "none"
+    read_only: true
+    volumes:
+      - ./src/laboratorio/blue:/lab:ro
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  api-practice:
+    build:
+      context: ./src/laboratorio/api-lab
+    profiles:
+      - red-20
+      - red-21
+      - red-23
+      - red-24
+      - purple-20
+      - purple-21
+      - purple-23
+      - purple-24
+    ports:
+      - "127.0.0.1:8082:8000"
+    networks:
+      - range
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 128m
+    cpus: 0.50
+    restart: "no"
+
+  api-reference:
+    build:
+      context: ./src/laboratorio/api-lab
+    profiles:
+      - purple-20
+      - purple-21
+      - purple-23
+      - purple-24
+    environment:
+      LAB_MODE: secure
+    ports:
+      - "127.0.0.1:8083:8000"
+    networks:
+      - range
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 128m
+    cpus: 0.50
+    restart: "no"
+
+  dmz-gateway-practice:
+    build:
+      context: ./src/laboratorio/dmz-range
+    command: ["python", "-u", "gateway.py"]
+    environment:
+      UPSTREAM_URL: http://dmz-api-practice:8000
+    profiles:
+      - red-25
+      - blue-25
+      - purple-25
+      - red-29
+      - blue-29
+      - purple-29
+    ports:
+      - "127.0.0.1:8084:8000"
+    networks:
+      - dmz
+      - application
+    depends_on:
+      - dmz-api-practice
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 48
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  dmz-api-practice:
+    build:
+      context: ./src/laboratorio/dmz-range
+    command: ["python", "-u", "api.py"]
+    environment:
+      LAB_MODE: practice
+    profiles:
+      - red-25
+      - blue-25
+      - purple-25
+      - red-29
+      - blue-29
+      - purple-29
+    networks:
+      - application
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 48
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  dmz-gateway-reference:
+    build:
+      context: ./src/laboratorio/dmz-range
+    command: ["python", "-u", "gateway.py"]
+    environment:
+      UPSTREAM_URL: http://dmz-api-reference:8000
+    profiles:
+      - blue-25
+      - purple-25
+      - red-29
+      - blue-29
+      - purple-29
+    ports:
+      - "127.0.0.1:8085:8000"
+    networks:
+      - dmz
+      - application
+    depends_on:
+      - dmz-api-reference
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 48
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  dmz-api-reference:
+    build:
+      context: ./src/laboratorio/dmz-range
+    command: ["python", "-u", "api.py"]
+    environment:
+      LAB_MODE: secure
+    profiles:
+      - blue-25
+      - purple-25
+      - red-29
+      - blue-29
+      - purple-29
+    networks:
+      - application
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 48
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+networks:
+  range:
+    internal: true
+  dmz:
+    internal: true
+  application:
+    internal: true

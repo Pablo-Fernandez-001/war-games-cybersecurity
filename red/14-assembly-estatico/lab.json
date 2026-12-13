@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "14",
+  "folder": "14-assembly-estatico",
+  "title": "Assembly estático",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Seguir registros y flujo de control en código benigno.",
+  "artifact": "../../src/laboratorio/sintetico/reverse/suma_x86_64.s",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D1",
+  "difficulty_label": "Guiado: operación conocida con pasos explícitos",
+  "professional_depth": "T0",
+  "professional_depth_label": "Exposición: reconocimiento o lectura guiada",
+  "estimated_minutes": 30,
+  "prerequisites": "Conocer registros x86-64 y convenio de llamada."
+}

@@ -1,0 +1,6 @@
+{"event_id":"kube-001","timestamp":"2026-10-12T10:00:00Z","cluster":"lab-cluster-a","namespace":"demo","event":"workload_created","run_as_non_root":false,"allow_privilege_escalation":true,"label":"SYNTHETIC"}
+{"event_id":"kube-002","timestamp":"2026-10-12T10:01:10Z","cluster":"lab-cluster-a","namespace":"demo","event":"service_account_token_mounted","workload":"report-viewer","label":"SYNTHETIC"}
+{"event_id":"kube-003","timestamp":"2026-10-12T10:04:30Z","cluster":"lab-cluster-a","namespace":"demo","event":"role_binding_created","subject":"report-viewer","scope":"cluster","label":"SYNTHETIC"}
+{"event_id":"kube-004","timestamp":"2026-10-12T10:05:00Z","cluster":"lab-cluster-a","namespace":"demo","event":"role_rule_reviewed","resource":"*","verb":"*","decision":"allow","label":"SYNTHETIC"}
+{"event_id":"kube-005","timestamp":"2026-10-12T10:07:45Z","cluster":"lab-cluster-a","namespace":"demo","event":"image_metadata_checked","signature":"missing","label":"SYNTHETIC"}
+{"event_id":"kube-006","timestamp":"2026-10-12T10:09:00Z","cluster":"lab-cluster-a","namespace":"demo","event":"network_policy_reviewed","default_deny":false,"label":"SYNTHETIC"}

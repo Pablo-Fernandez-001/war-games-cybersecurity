@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "03",
+  "folder": "03-avanzado",
+  "title": "Lectura de flujos offline",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Analizar metadatos de red sin generar tráfico.",
+  "artifact": "../../src/laboratorio/sintetico/red/flows.csv",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 20,
+  "prerequisites": "Leer una tabla CSV y ordenar observaciones."
+}

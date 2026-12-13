@@ -1,0 +1,19 @@
+{
+  "team": "blue",
+  "number": "17",
+  "folder": "17-ajuste-alertas",
+  "title": "Ajuste de alertas",
+  "certification_track": "GIAC GSE como ruta experta amplia; GCFA/GCIA como especializaciones defensivas y cursos Black Hat Training pertinentes; Blue 00–29 aporta práctica parcial.",
+  "certification_focus": "",
+  "objective": "Reducir falsos positivos con casos benignos sintéticos.",
+  "artifact": "../../src/laboratorio/blue/data/events.jsonl",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 30,
+  "prerequisites": "Conocer alertas, línea base y falsos positivos."
+}

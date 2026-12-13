@@ -1,0 +1,24 @@
+{
+  "case_id": "SYNTH-CERT-24",
+  "label": "SYNTHETIC",
+  "scope": [
+    "127.0.0.1:8080",
+    "127.0.0.1:8081",
+    "127.0.0.1:8082",
+    "127.0.0.1:8083"
+  ],
+  "services": {
+    "8080": "web-demo-practice",
+    "8081": "web-demo-reference",
+    "8082": "api-practice",
+    "8083": "api-reference"
+  },
+  "policy": {
+    "web_public_config": "not exposed",
+    "record_owner_read": "allow",
+    "cross_owner_read": "deny",
+    "anonymous_read": "deny"
+  },
+  "identities": ["alice", "bob", "anonymous"],
+  "data_is_fictional": true
+}

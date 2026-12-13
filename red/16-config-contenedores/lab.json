@@ -1,0 +1,19 @@
+{
+  "team": "red",
+  "number": "16",
+  "folder": "16-config-contenedores",
+  "title": "Configuración de contenedores",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300 y cursos Black Hat Training con examen opcional cuando se ofrezca; Red 00–29 es complemento, no preparación completa.",
+  "certification_focus": "",
+  "objective": "Inspeccionar configuración local de Compose.",
+  "artifact": "",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D2",
+  "difficulty_label": "Aplicado: evidencia acotada y alternativas limitadas",
+  "professional_depth": "T1",
+  "professional_depth_label": "Muestra de trabajo: análisis acotado; la operación completa no se demuestra",
+  "estimated_minutes": 30,
+  "prerequisites": "Conocer imágenes, puertos y capacidades de contenedores."
+}

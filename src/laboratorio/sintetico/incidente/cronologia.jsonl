@@ -1,0 +1,6 @@
+{"case_id":"HIJACKED-DAY-01","time":"09:00","event":"exercise_started","detail":"Alerta ficticia recibida por el equipo"}
+{"case_id":"HIJACKED-DAY-01","time":"09:05","event":"synthetic_web_signal","detail":"Tres rutas desconocidas en el conjunto de flujos de práctica"}
+{"case_id":"HIJACKED-DAY-01","time":"09:12","event":"triage","detail":"Blue confirma que todos los datos están etiquetados SYNTHETIC"}
+{"case_id":"HIJACKED-DAY-01","time":"09:20","event":"red_observation","detail":"Red documenta exposición de configuración de ejemplo en el objetivo local"}
+{"case_id":"HIJACKED-DAY-01","time":"09:35","event":"purple_validation","detail":"Purple contrasta observación, registro y criterio de detección"}
+{"case_id":"HIJACKED-DAY-01","time":"09:50","event":"exercise_closed","detail":"Se asignan corrección ficticia, responsable y fecha de retest"}

@@ -1,0 +1,22 @@
+{
+  "team": "purple",
+  "number": "20",
+  "folder": "20-ciclo-api-registro",
+  "title": "Ciclo API: prueba, evento y corrección",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology y validación cruzada Red/Blue; Purple 00–29 aporta práctica metodológica, no equivalencia.",
+  "certification_focus": "",
+  "objective": "Demostrar el ciclo Red→Blue→Purple en una API local de datos ficticios.",
+  "artifact": "../../src/laboratorio/api-lab/README.md",
+  "compose_profile": "purple-20",
+  "services": [
+    "api-practice",
+    "api-reference"
+  ],
+  "mode": "container",
+  "difficulty": "D3",
+  "difficulty_label": "Práctico: varios pasos independientes y resolución de problemas",
+  "professional_depth": "T2",
+  "professional_depth_label": "Operativo local: tarea ejecutable con resultado y verificación reproducibles",
+  "estimated_minutes": 120,
+  "prerequisites": "HTTP, lectura de JSON logs, pruebas automatizadas y los laboratorios Red/Blue 20."
+}
