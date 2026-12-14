@@ -59,3 +59,12 @@ Cross-validate the full campaign: confirm this rule, plus the Blue 30 ransomware
 detection and Blue 31 worm signal, all fire on malicious input and stay silent on
 the benign events. Write the retest matrix (rule, positive case, negative case,
 result) and a residual-risk note on what jitter range would evade your thresholds.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — the rule flags the C2 destination (`recall=1.00`) and
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

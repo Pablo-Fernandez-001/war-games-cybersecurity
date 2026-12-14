@@ -56,3 +56,12 @@ Produce the full incident report (technical + executive) and a detection-enginee
 appendix: one detection per kill-chain stage, each with a positive and a negative test,
 and the single control whose absence allowed 17 days of dwell. Cross-check your
 detections against Red 31's evasion appendix.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — all five facts correct. Then write the executive summary:
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

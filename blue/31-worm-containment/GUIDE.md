@@ -46,3 +46,12 @@ Containing patient zero works only if you catch it early. Write: (a) the earlies
 telemetry signal that distinguishes worm propagation from the `ADMIN` push, (b) a
 segmentation control that would cap blast radius even if you miss patient zero,
 and (c) a one-line detection rule. Hand the rule to Purple 30 for validation.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — patient zero is correct *and* the verifier shows the
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

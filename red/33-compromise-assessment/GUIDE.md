@@ -56,3 +56,12 @@ Write the assessment as a client deliverable: confirmed footholds with evidence,
 decrypted C2 and what it reveals about the campaign, the blast radius if unremediated,
 and the prioritized eradication order you recommend to Blue (handoff to Purple 33 for
 validation).
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — no footholds missed, **no false accusations**, and the config
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

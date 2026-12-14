@@ -57,3 +57,12 @@ are restored, and nothing legitimate was harmed — verified independently, not 
 Define the re-compromise check: after remediation, which single surviving artifact
 (persistence, credential, or open firewall) would let the botnet return, and the
 monitoring that would catch re-infection within minutes.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — missed IOCs: none, collateral damage: none.
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

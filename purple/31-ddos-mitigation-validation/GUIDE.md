@@ -45,3 +45,12 @@ still evade this rule, and the next control you would add.
 
 Define the SLO: maximum acceptable false-positive rate on legitimate users during an
 active mitigation, and the monitoring that proves you stay within it in production.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` with zero "wrongly blocked" and zero "missed". Then run two
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

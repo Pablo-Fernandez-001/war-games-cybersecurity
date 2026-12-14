@@ -43,3 +43,12 @@ For the BEC email (e2), explain why technical controls alone are insufficient an
 **process** control (out-of-band verification for any wire/gift-card request) closes the
 gap. Define a metric that proves the program works over time (report rate, click rate on
 simulations, time-to-takedown).
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — no required control missing.
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

@@ -1,0 +1,23 @@
+{
+  "team": "final-boss",
+  "number": "03",
+  "folder": "03-wildfire",
+  "title": "Wildfire - worm outbreak (parallel ops)",
+  "certification_track": "Integrated capstone across OffSec (OSCP/OSWE/OSEP), GIAC (GREM/GCFA/GCIH/GXPN) and CREST (CCRTS) domains; a training gauntlet, not an exam or an equivalence claim.",
+  "certification_focus": "Operate as red, blue and purple in gated phases on one incident: breach/assess, detect/eradicate/recover (with decryption), and validate/document - the full professional loop.",
+  "objective": "RED and BLUE work IN PARALLEL (independent): RED finds patient zero, BLUE sizes the blast radius and picks containment. PURPLE (gated on both) proves it halts.",
+  "artifact": "../../src/labs/final-boss/mission.py",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 210,
+  "prerequisites": "Blue 31, Purple 30.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Maximum tier of this range; a gauntlet, not a certification equivalence"
+  }
+}

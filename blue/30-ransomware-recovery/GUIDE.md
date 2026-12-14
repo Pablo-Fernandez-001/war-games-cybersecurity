@@ -66,3 +66,12 @@ restores all four synthetic files.
 Write a one-page incident report: timeline, scope, the containment decision and
 why it protects `BACKUP-01`, a detection rule that would have fired at step 2,
 and the residual-risk statement. Hand the detection to Purple 30 for validation.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: the verifier prints `PASS` — every answer correct *and* your key
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

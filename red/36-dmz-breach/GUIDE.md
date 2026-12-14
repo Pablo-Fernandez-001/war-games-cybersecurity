@@ -48,3 +48,12 @@ Write the finding as a bug-bounty/pentest report: title, severity (broken object
 authorization reachable through a DMZ gateway), reproduction, impact, and the exact
 remediation you expect the reference to implement. Chain it with Red 32's web findings
 into one assessment narrative.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `verify_matrix.py --mode practice` reproduces the cross-owner `200`, and
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

@@ -9,7 +9,8 @@ An original, self-contained cybersecurity learning range for practicing from thr
 ## What is included
 
 - **90 original labs:** 30 per team, numbered `00–29`, from guided fundamentals to multi-component capstones.
-- **20 advanced extension labs** (`30+`): malware-behavior campaign, web exploit-and-patch, incident-response & recovery, SOC detection, social-engineering defense, malware triage, a Cicada-style puzzle, and DMZ build-and-breach — see [Extension labs](#extension-labs-advanced).
+- **21 advanced extension labs** (`30+`): malware-behavior campaign, web exploit-and-patch, incident-response & recovery, SOC detection & IOC cataloguing, social-engineering defense, malware triage, a Cicada-style puzzle, and DMZ build-and-breach — see [Extension labs](#extension-labs-advanced).
+- **The Final Boss** (`final-boss/`): 8 escalating, D4/T3, military-grade missions where you run **all three teams at once** in gated phases — see [Final boss](#final-boss).
 - A guided **[curriculum](src/CURRICULUM.md)** (zero → red/blue/purple, mapped to OSCP/OSEP/OSWE/GXPN/GCFA/GCIH/CCRTS and more) and a **[disclaimer](DISCLAIMER.md)**.
 - **A guide, metadata, and spoiler solution for every lab:** `GUIDE.md`, `lab.json`, and `surrender/SOLUTION.md`; every guide includes an optional provisional D4/T3 expert gauntlet with a step-by-step walkthrough.
 - **One-lab-at-a-time launcher:** it shows each lab's difficulty, demonstrated depth, prerequisites, and certification focus before starting its Compose profile.
@@ -79,6 +80,7 @@ target (real SQLi, IDOR, path traversal, reflected injection — synthetic, loop
 | Lab | You must |
 |---|---|
 | [`blue/35`](blue/35-web-attack-detection/GUIDE.md) | write SIEM rules that catch the Red 32 attacks in logs with no false positives |
+| [`blue/37`](blue/37-ioc-detection/GUIDE.md) | build one IOC catalog that detects every compromised host with zero false positives |
 | [`blue/36`](blue/36-phishing-analysis/GUIDE.md) | triage synthetic phishing emails and extract the social-engineering indicators |
 | [`purple/34`](purple/34-phishing-controls/GUIDE.md) | design the layered control program that stops those lures |
 | [`red/34`](red/34-malware-triage/GUIDE.md) | classify a sample's family and capabilities from its behavior report |
@@ -96,6 +98,45 @@ no network, no host file access, no disk writes, no child processes; the sole ci
 operation is a reversible XOR over synthetic strings it generates itself, with no
 file-targeting ability. Detonating a scenario only prints JSON. Self-check:
 `python -m unittest discover -s src\labs\malware-range\tests`.
+
+## Final boss
+
+The team folders (`red/`, `blue/`, `purple/`) are where you specialize. **The Final Boss is
+the confirmation of all three at once.** It is eight escalating missions (`00`–`07`), every
+one rated **D4/T3** — the hardest tier — in the spirit of the Spartan maxim that *training
+must be harder than the war*. Clear these and the certifications should feel like a rest.
+
+Each mission is worked as **RED → BLUE → PURPLE** in **phases**, and the phases are **gated**:
+a phase is not scored until the phases it depends on pass — RED breaches/assesses, BLUE
+detects/eradicates/recovers (decryption included), PURPLE validates and documents. (Mission
+`03` deliberately runs RED and BLUE in parallel, with PURPLE gated on both, to show
+independent vs. dependent phases.) A single runner enforces the gates, grades every phase
+against the range's own engines (so results are deterministic and offline), and prints a
+**checklist** of what is required and what you got right.
+
+```powershell
+python .\src\labs\final-boss\mission.py --list                 # the eight missions
+python .\src\labs\final-boss\mission.py 05 --brief             # brief + checklist skeleton
+python .\src\labs\final-boss\mission.py 05 --submit answers.json
+```
+
+| # | Mission | The gauntlet |
+|---|---|---|
+| 00 | First Blood | recover one ransomware-locked host end to end (assess → eradicate+decrypt → validate) |
+| 01 | Glass Cannon | exploit the web app, detect it, and specify the fix |
+| 02 | Siege | breach the DMZ, correlate the fix, validate segmentation + authorization |
+| 03 | Wildfire | worm outbreak worked RED/BLUE in parallel, PURPLE proves containment |
+| 04 | Hive | map a botnet's C2, eradicate it, validate detection beats the NTP near-miss |
+| 05 | Hijacked Day | long-dwell APT: emulate, reconstruct the kill chain, validate detection |
+| 06 | Trojan Horse | phishing → ransomware chain: triage, recover, and build the control program |
+| 07 | **Mordor** | everything at once — phishing → web → DMZ → ransomware → exfil, strict gates |
+
+Each mission has its own `GUIDE.md` (with the Kali toolchain for producing each answer) and a
+`surrender/SOLUTION.md`. Self-check: `python -m unittest discover -s src\labs\final-boss\tests`.
+
+> The Final Boss forces balance: you cannot clear a mission by only attacking or only
+> defending. It is deliberately harder than the per-team labs — and, like everything here,
+> entirely synthetic and loopback-only.
 
 ## Requirements
 

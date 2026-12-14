@@ -42,3 +42,12 @@ Explain why normalization matters: give one encoding (double URL-encoding, mixed
 inline comments like `UNI/**/ON`) that would evade a naive substring rule, and the
 preprocessing a production detection needs to stay robust. Map each rule to the Red 32
 finding it detects.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — recall `1.00` (every attack caught) and precision `1.00` (no
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

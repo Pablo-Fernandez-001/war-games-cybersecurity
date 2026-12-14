@@ -44,3 +44,12 @@ python .\src\labs\phishing\phishing.py --verdict answers.json
 Write the triage note you would send the user and the SOC: why each email is or is not
 phishing, the single most convincing indicator in each, and what to do next (report,
 don't click, don't reply). Hand the control requirements to Purple 34.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — correct phishing set, no missed indicators, none over-claimed.
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

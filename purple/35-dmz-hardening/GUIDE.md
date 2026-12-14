@@ -45,3 +45,12 @@ denied on the reference, owner preserved, and backend unpublished.
 Add a defense-in-depth note: even with authorization fixed, what gateway-level control
 (rate limiting, request validation, mTLS to the backend) further reduces risk, and how
 you would detect an attacker probing the gateway for the next flaw.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `verify_matrix.py --mode full` passes, and your matrix shows cross-owner
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

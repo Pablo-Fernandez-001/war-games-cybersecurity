@@ -58,3 +58,12 @@ residual risk and the secure-coding standard that prevents the whole class in fu
 Add a regression test to `src/labs/vuln-web/tests/` for one finding (exploit blocked +
 feature preserved), so the fix is protected against future changes — this is how real
 teams keep a patched bug from silently returning.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — practice shows all four `VULN` *before* your patch, and after
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

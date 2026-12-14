@@ -21,6 +21,17 @@ Read `../../src/SAFETY.md`. This is an offline/tabletop lab: it needs no contain
 3. Explain impact and limits; do not test unrelated systems or devices.
 4. Propose a mitigation or detection and define how to verify the retest.
 
+## Checklist — what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Scope confirmed; time, source, and synthetic evidence recorded
+- [ ] Objective met: Validate tenant isolation, tool authorization, and data minimization using synthetic events.
+- [ ] Impact and limits explained; no unrelated systems or devices touched
+- [ ] Mitigation or detection proposed, with a defined retest
+- [ ] Result verified (the lab's verifier/acceptance passes, or your evidence is reproducible) and checked against `surrender/`
+- [ ] Deliverable written: objective, observation, evidence, risk, control, closure
+
 ## Expert gauntlet — provisional D4/T3 stretch
 
 This optional extension is intentionally harder than the base lab; its local D4/T3 rating is provisional, not a certification equivalence. First reproduce the base result. Then create a benign near-match and one missing, delayed, or contradictory evidence item in a disposable copy or worksheet—never alter source evidence or use real systems.

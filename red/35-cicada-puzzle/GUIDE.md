@@ -45,3 +45,12 @@ Write the solve-up (how a CTF player documents a chain): identify each layer fro
 fingerprint (base64 charset/padding, ROT13's letter-only shift, XOR's byte pattern), the
 tooling you'd use (CyberChef recipe or a Python chain), and one way the author could have
 made layer 3 harder (a longer key, a key not guessable from a riddle).
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS`.
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

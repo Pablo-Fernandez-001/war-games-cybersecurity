@@ -1,0 +1,249 @@
+{
+  "00": {
+    "red": {
+      "footholds": [
+        "conn:c1",
+        "defense:realtime_protection",
+        "hosts:backup.example",
+        "persist:run-updatesync",
+        "pid:4821"
+      ],
+      "seed": "3f91a2c7d05e4b16"
+    },
+    "blue": {
+      "plan": {
+        "kill_pids": [
+          4821
+        ],
+        "remove_persistence": [
+          "run-updatesync"
+        ],
+        "block_connections": [
+          "c1"
+        ],
+        "restore_hosts": true,
+        "enable_defenses": [
+          "realtime_protection"
+        ],
+        "decrypt_key": "b52d336c12e449731b52a22fdd051d1e"
+      }
+    },
+    "purple": {
+      "counterfactual": {
+        "kill_pids": [
+          4821
+        ],
+        "remove_persistence": [
+          "run-updatesync"
+        ],
+        "block_connections": [
+          "c1"
+        ],
+        "restore_hosts": true,
+        "enable_defenses": [
+          "realtime_protection"
+        ]
+      },
+      "control_gap": "no offline/immutable backups; realtime protection disabled"
+    }
+  },
+  "01": {
+    "red": {
+      "admin_token": "SYNTHETIC-admin-token-7F3A",
+      "flag": "SYNTHETIC-FLAG-7a1c9e2b"
+    },
+    "blue": {
+      "rules": [
+        "union select",
+        "' or '",
+        "../",
+        "<script"
+      ]
+    },
+    "purple": {
+      "fixes": [
+        "use parameterized queries",
+        "enforce object-level authorization by owner",
+        "normalize the path and allowlist",
+        "escape/encode output with CSP"
+      ]
+    }
+  },
+  "02": {
+    "red": {
+      "practice_status": 200,
+      "path": "client -> gateway -> internal api"
+    },
+    "blue": {
+      "reference_status": 403
+    },
+    "purple": {
+      "cross_owner_denied": 403,
+      "owner_preserved": 200,
+      "backend_unpublished": true
+    }
+  },
+  "03": {
+    "red": {
+      "patient_zero": "H3",
+      "decoy": "ADMIN"
+    },
+    "blue": {
+      "infected_count": 8,
+      "contain": "H3"
+    },
+    "purple": {
+      "contain": "H3",
+      "control": "network segmentation"
+    }
+  },
+  "04": {
+    "red": {
+      "c2": "203.0.113.47",
+      "beacon_period": 60
+    },
+    "blue": {
+      "plan": {
+        "kill_pids": [
+          2075
+        ],
+        "remove_persistence": [
+          "run-botclient"
+        ],
+        "block_connections": [
+          "b1",
+          "b2"
+        ],
+        "restore_hosts": true,
+        "enable_defenses": [
+          "firewall"
+        ]
+      }
+    },
+    "purple": {
+      "block_c2": "203.0.113.47",
+      "detection": "fixed period, low jitter, constant bytes"
+    }
+  },
+  "05": {
+    "red": {
+      "initial_access_host": "WS-07",
+      "persistence_mechanism": "scheduled_task",
+      "exfil_dest": "203.0.113.200",
+      "dwell_days": 17
+    },
+    "blue": {
+      "initial_access_host": "WS-07",
+      "dwell_days": 17,
+      "iocs": [
+        "203.0.113.200",
+        "scheduled_task UpdateSync"
+      ]
+    },
+    "purple": {
+      "detection_validated": true,
+      "control_gap": "no scheduled-task alerting; no egress baseline"
+    }
+  },
+  "06": {
+    "red": {
+      "phishing": [
+        "e1",
+        "e2"
+      ],
+      "family": "ransomware"
+    },
+    "blue": {
+      "plan": {
+        "kill_pids": [
+          4821
+        ],
+        "remove_persistence": [
+          "run-updatesync"
+        ],
+        "block_connections": [
+          "c1"
+        ],
+        "restore_hosts": true,
+        "enable_defenses": [
+          "realtime_protection"
+        ],
+        "decrypt_key": "b52d336c12e449731b52a22fdd051d1e"
+      },
+      "capabilities": [
+        "file_encryption",
+        "inhibit_recovery",
+        "persistence",
+        "ransom_note"
+      ]
+    },
+    "purple": {
+      "controls": [
+        "attachment_sandboxing",
+        "awareness_training",
+        "dmarc_spf_dkim",
+        "link_rewriting_or_url_sandboxing",
+        "mfa_phishing_resistant",
+        "user_reporting_button"
+      ]
+    }
+  },
+  "07": {
+    "red": {
+      "phishing": [
+        "e2"
+      ],
+      "admin_token": "SYNTHETIC-admin-token-7F3A",
+      "dmz_status": 200,
+      "flag": "SYNTHETIC{the_obscure_path_rewards_the_patient}"
+    },
+    "blue": {
+      "rules": [
+        "union select",
+        "' or '",
+        "../",
+        "<script"
+      ],
+      "plan": {
+        "kill_pids": [
+          4821
+        ],
+        "remove_persistence": [
+          "run-updatesync"
+        ],
+        "block_connections": [
+          "c1"
+        ],
+        "restore_hosts": true,
+        "enable_defenses": [
+          "realtime_protection"
+        ],
+        "decrypt_key": "b52d336c12e449731b52a22fdd051d1e"
+      },
+      "exfil_dest": "203.0.113.200",
+      "dwell_days": 17
+    },
+    "purple": {
+      "fixes": [
+        "use parameterized queries",
+        "enforce object-level authorization by owner",
+        "normalize the path and allowlist",
+        "escape/encode output with CSP"
+      ],
+      "dmz_hardened": 403,
+      "controls": [
+        "attachment_sandboxing",
+        "awareness_training",
+        "dmarc_spf_dkim",
+        "link_rewriting_or_url_sandboxing",
+        "mfa_phishing_resistant",
+        "user_reporting_button"
+      ],
+      "lessons": {
+        "red": "chain footholds",
+        "blue": "detect+recover",
+        "purple": "validate"
+      }
+    }
+  }
+}

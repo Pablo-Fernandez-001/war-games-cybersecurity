@@ -55,3 +55,12 @@ Write the full IR report: detection → containment → eradication → recovery
 lessons. State the one control whose absence (disabled real-time protection) let the
 encryption run, and why **offline, immutable backups** make decryption optional rather
 than your only hope.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — **no missed IOCs**, **no collateral damage**, and **files
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

@@ -53,3 +53,12 @@ Add an evasion appendix: for each detection, state one realistic behavior change
 (e.g. widening beacon jitter, slowing propagation, clearing the key from process
 args) that would defeat it, and the compensating control the defender should add.
 This closes the purple loop: your plan must survive its own evasion analysis.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: a written plan (table) covering all three scenarios with
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

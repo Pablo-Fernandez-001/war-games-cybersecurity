@@ -1,0 +1,23 @@
+{
+  "team": "final-boss",
+  "number": "07",
+  "folder": "07-mordor",
+  "title": "MORDOR - full-spectrum chain",
+  "certification_track": "Integrated capstone across OffSec (OSCP/OSWE/OSEP), GIAC (GREM/GCFA/GCIH/GXPN) and CREST (CCRTS) domains; a training gauntlet, not an exam or an equivalence claim.",
+  "certification_focus": "Operate as red, blue and purple in gated phases on one incident: breach/assess, detect/eradicate/recover (with decryption), and validate/document - the full professional loop.",
+  "objective": "Everything at once: phishing -> web exploit -> DMZ -> ransomware -> exfil, with a puzzle flag. Strict gates. RED breaches end to end; BLUE detects, eradicates, reconstructs; PURPLE hardens, controls, and signs off a balanced after-action.",
+  "artifact": "../../src/labs/final-boss/mission.py",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 420,
+  "prerequisites": "Every prior final-boss mission (00-06).",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Maximum tier of this range; a gauntlet, not a certification equivalence"
+  }
+}

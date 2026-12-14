@@ -99,6 +99,11 @@ Built so far: 90 core labs + **20 advanced extension labs** across seven deliver
 - **Wave 7 — DMZ build-and-breach (DELIVERED):** red 36 breaches the segmented DMZ,
   purple 35 validates the hardening (reuses `src/labs/dmz-range/`).
 
-Every wave shipped verified (self-check tests + launcher-discoverable labs + a Surrender
-solution). Future ideas: crash-triage/exploit-dev fundamentals (OSED), cloud-attack range,
-and a Blue detection lab for the compromised-host IOCs.
+- **Blue IOC cataloguing (DELIVERED):** `src/labs/compromised-host/detect.py` — blue 37
+  builds one IOC catalog detecting every compromised host with zero false positives.
+- **THE FINAL BOSS (DELIVERED):** `src/labs/final-boss/mission.py` + `final-boss/00..07` —
+  eight escalating D4/T3 missions worked as red + blue + purple in gated phases. The
+  capstone that confirms all three disciplines at once.
+
+Every wave shipped verified (self-check tests + a Surrender solution). Future ideas:
+crash-triage/exploit-dev fundamentals (OSED) and a cloud-attack range.

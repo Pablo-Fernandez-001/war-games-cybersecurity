@@ -1,0 +1,23 @@
+{
+  "team": "final-boss",
+  "number": "06",
+  "folder": "06-trojan-horse",
+  "title": "Trojan Horse - social engineering to ransomware",
+  "certification_track": "Integrated capstone across OffSec (OSCP/OSWE/OSEP), GIAC (GREM/GCFA/GCIH/GXPN) and CREST (CCRTS) domains; a training gauntlet, not an exam or an equivalence claim.",
+  "certification_focus": "Operate as red, blue and purple in gated phases on one incident: breach/assess, detect/eradicate/recover (with decryption), and validate/document - the full professional loop.",
+  "objective": "RED analyzes the phishing and triages the payload; BLUE eradicates/recovers and lists true capabilities; PURPLE designs the control program.",
+  "artifact": "../../src/labs/final-boss/mission.py",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 330,
+  "prerequisites": "Blue 36, Purple 34, Red 34, Blue 34.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Maximum tier of this range; a gauntlet, not a certification equivalence"
+  }
+}

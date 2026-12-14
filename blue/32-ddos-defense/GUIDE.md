@@ -59,3 +59,12 @@ Write the incident runbook: the detection signal that fires early, the layered
 mitigation (per-IP limit, connection/slow-request timeout, upstream scrubbing/anycast
 for volumetric), and the business rule that protects a legitimate flash crowd.
 Hand the thresholds to Purple 31 for independent validation.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: `PASS` — every attacker (volumetric **and** slowloris) blocked, and
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

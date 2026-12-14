@@ -51,3 +51,12 @@ expected detection per stage, and the Blue 33 handoff facts.
 Add an evasion appendix: for each detection, one realistic adversary change (spread
 exfil over more days, rename the scheduled task to mimic a real one, use DNS-over-HTTPS)
 and the compensating control. A nation-grade plan survives its own evasion review.
+## Checklist - what is required and what you got right
+
+Tick each item before you consider this lab done:
+
+- [ ] Prerequisites met; scope and synthetic evidence recorded
+- [ ] Objective completed (the steps above carried out end to end)
+- [ ] Acceptance met: a written, stage-by-stage plan with observables, ATT&CK mapping, an
+- [ ] Result checked against `surrender/SOLUTION.md`
+- [ ] Short write-up: what you did, the evidence, and the residual risk

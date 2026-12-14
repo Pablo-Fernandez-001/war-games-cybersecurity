@@ -1,0 +1,23 @@
+{
+  "team": "blue",
+  "number": "37",
+  "folder": "37-ioc-detection",
+  "title": "IOC detection catalog: alert on every compromised host, zero false positives",
+  "certification_track": "Blue Team Level (BTL1/2), GIAC GCIH/GCDA, and SOC analyst practice; Blue extension labs are supplementary, not complete preparation.",
+  "certification_focus": "GCIH/SOC topics: convert a compromised-host snapshot into a portable IOC detection catalog across four incident types (ransomware, trojan, botnet, worm) with complete coverage and no benign over-alerting.",
+  "objective": "Produce one IOC catalog that detects every malicious artifact on all four compromised-host scenarios with no missed indicator and no false positive.",
+  "artifact": "../../src/labs/compromised-host/detect.py",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T2",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
+  "estimated_minutes": 120,
+  "prerequisites": "Complete Blue 34 and Red 33; read a host snapshot (processes, persistence, connections, hosts file, defenses) and separate malicious from benign.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}
