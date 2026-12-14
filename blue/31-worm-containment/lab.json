@@ -1,0 +1,23 @@
+{
+  "team": "blue",
+  "number": "31",
+  "folder": "31-worm-containment",
+  "title": "Worm outbreak: patient zero and containment",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIH for defensive specializations and relevant Black Hat Training; Blue extension labs are supplementary practice, not complete preparation.",
+  "certification_focus": "GCIH/GCIA topics: reconstruct self-propagation from an infection graph, distinguish a worm from a benign high-fan-out host, and prove that containment halts spread. Synthetic, no real network activity.",
+  "objective": "From a synthetic infection graph, identify patient zero (not the benign fan-out decoy) and prove that isolating it stops the outbreak.",
+  "artifact": "../../src/labs/malware-range/README.md",
+  "compose_profile": "blue-31",
+  "services": ["behavior-sim-worm"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 150,
+  "prerequisites": "Complete Blue 30; read an edge list as a graph and reason about reachability and network segmentation.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "team": "purple",
+  "number": "30",
+  "folder": "30-beacon-detection-validation",
+  "title": "C2 beacon: build and validate a detection",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple extension labs provide methodological practice, not equivalence.",
+  "certification_focus": "MITRE Purple topics: engineer a detection for periodic C2 beaconing with jitter, validate it against benign traffic including a periodic near-miss, and report precision/recall. Synthetic connection logs only.",
+  "objective": "Write a detection rule that flags the C2 beacon buried in benign traffic with full recall and no false positive on the periodic NTP near-miss.",
+  "artifact": "../../src/labs/malware-range/README.md",
+  "compose_profile": "purple-30",
+  "services": ["behavior-sim-beacon"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 180,
+  "prerequisites": "Complete Blue 30 and 31; reason about inter-arrival timing, jitter, and false-positive trade-offs, and express a rule as JSON thresholds.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

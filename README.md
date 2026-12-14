@@ -4,11 +4,13 @@ An original, self-contained cybersecurity learning range for practicing from thr
 
 **Language:** English.
 
-> **Scope:** Use only the targets and synthetic artifacts included here. Network services bind to `127.0.0.1`; never direct tools or techniques from this range at an unrelated host, network, account, or device.
+> **Scope:** Use only the targets and synthetic artifacts included here. Network services bind to `127.0.0.1`; never direct tools or techniques from this range at an unrelated host, network, account, or device. For education only — see [`DISCLAIMER.md`](DISCLAIMER.md) (no warranty; authorized, synthetic targets only; the law applies to you).
 
 ## What is included
 
 - **90 original labs:** 30 per team, numbered `00–29`, from guided fundamentals to multi-component capstones.
+- **20 advanced extension labs** (`30+`): malware-behavior campaign, web exploit-and-patch, incident-response & recovery, SOC detection, social-engineering defense, malware triage, a Cicada-style puzzle, and DMZ build-and-breach — see [Extension labs](#extension-labs-advanced).
+- A guided **[curriculum](src/CURRICULUM.md)** (zero → red/blue/purple, mapped to OSCP/OSEP/OSWE/GXPN/GCFA/GCIH/CCRTS and more) and a **[disclaimer](DISCLAIMER.md)**.
 - **A guide, metadata, and spoiler solution for every lab:** `GUIDE.md`, `lab.json`, and `surrender/SOLUTION.md`; every guide includes an optional provisional D4/T3 expert gauntlet with a step-by-step walkthrough.
 - **One-lab-at-a-time launcher:** it shows each lab's difficulty, demonstrated depth, prerequisites, and certification focus before starting its Compose profile.
 - **Docker and offline exercises:** a D1–D4 synthetic behavior simulator supports Red/Blue/Purple containment and recovery practice; it has no malware or real host/network effects. Analysis/tabletop labs need no containers; local web/API and segmented-network labs run in isolated Compose profiles.
@@ -35,6 +37,65 @@ red/25-multi-zone-dmz-assessment/surrender/SOLUTION.md  # spoiler
 ### Difficulty and depth
 
 **D1–D4** describe task complexity; **T0–T3** describe the depth of work the lab demonstrates. Every lab also includes an optional D4/T3 expert gauntlet; that extension is provisional and requires student piloting. These are local rubrics, not official levels or conversions to NICE, SFIA, CREST, OffSec, or GIAC. See [`src/RUBRIC.md`](src/RUBRIC.md).
+
+## Extension labs (advanced)
+
+Eight D4/T3 labs form one **malware-behavior campaign**, sharing the synthetic
+[`src/labs/malware-range/`](src/labs/malware-range/README.md) simulator. They sit
+outside the generated `00–29` catalog (the generator does not manage them) but the
+launcher runs them like any other lab. See the [curriculum](src/CURRICULUM.md) for the
+full path and cert mapping.
+
+| Lab | Scenario | You must |
+|---|---|---|
+| [`red/30`](red/30-adversary-emulation-plan/GUIDE.md) | plan the campaign | scope the emulation, map ATT&CK, define the detections Blue/Purple must pass |
+| [`blue/30`](blue/30-ransomware-recovery/GUIDE.md) | ransomware | find patient zero, scope impact, derive the key from telemetry and **recover** the synthetic files |
+| [`blue/31`](blue/31-worm-containment/GUIDE.md) | worm | find patient zero (not the benign fan-out decoy) and **prove** containment halts spread |
+| [`purple/30`](purple/30-beacon-detection-validation/GUIDE.md) | C2 beacon | build a detection with full recall and **no false positive** on a periodic near-miss |
+| [`blue/32`](blue/32-ddos-defense/GUIDE.md) | DDoS | tell volumetric + slowloris attacks from a benign flash crowd and block **only** the attack |
+| [`purple/31`](purple/31-ddos-mitigation-validation/GUIDE.md) | DDoS validation | independently prove the mitigation has full attacker recall and zero legitimate collateral |
+| [`red/31`](red/31-apt-emulation-plan/GUIDE.md) | plan the APT | map a long-dwell intrusion to ATT&CK and set Blue's pass criteria |
+| [`blue/33`](blue/33-apt-hunt-capstone/GUIDE.md) | APT hunt | reconstruct the full kill chain across EDR/auth/netflow/DNS and measure dwell time |
+
+A second, hands-on offensive track uses the [`src/labs/vuln-web/`](src/labs/vuln-web/README.md)
+target (real SQLi, IDOR, path traversal, reflected injection — synthetic, loopback-only):
+
+| Lab | You must |
+|---|---|
+| [`red/32`](red/32-web-exploitation/GUIDE.md) | manually exploit all four classes, prove impact, and scope the damage |
+| [`purple/32`](purple/32-web-remediation/GUIDE.md) | patch each class correctly and prove every exploit fails with no feature regression |
+
+**Incident response & recovery** — repair an already-compromised synthetic host
+([`src/labs/compromised-host/`](src/labs/compromised-host/README.md)), including decryption:
+
+| Lab | You must |
+|---|---|
+| [`blue/34`](blue/34-ransomware-eradication-recovery/GUIDE.md) | eradicate a ransomware foothold, re-enable defenses, and **decrypt** the locked files |
+| [`red/33`](red/33-compromise-assessment/GUIDE.md) | enumerate every foothold on a trojaned host and **decrypt** its C2 config |
+| [`purple/33`](purple/33-eradication-validation/GUIDE.md) | validate a botnet eradication is complete with no collateral damage |
+
+**SOC detection, social engineering, triage, puzzle, DMZ** — offline analysis plus a reusable DMZ breach:
+
+| Lab | You must |
+|---|---|
+| [`blue/35`](blue/35-web-attack-detection/GUIDE.md) | write SIEM rules that catch the Red 32 attacks in logs with no false positives |
+| [`blue/36`](blue/36-phishing-analysis/GUIDE.md) | triage synthetic phishing emails and extract the social-engineering indicators |
+| [`purple/34`](purple/34-phishing-controls/GUIDE.md) | design the layered control program that stops those lures |
+| [`red/34`](red/34-malware-triage/GUIDE.md) | classify a sample's family and capabilities from its behavior report |
+| [`red/35`](red/35-cicada-puzzle/GUIDE.md) | peel a three-layer puzzle (base64 → ROT13 → XOR) to recover the flag |
+| [`red/36`](red/36-dmz-breach/GUIDE.md) | breach a segmented DMZ through its gateway and scope the blast radius |
+| [`purple/35`](purple/35-dmz-hardening/GUIDE.md) | prove the hardened DMZ denies cross-owner access while preserving the owner's |
+
+```powershell
+.\src\scripts\start-lab.ps1 -Team blue -Number 30     # detonate in an isolated container
+python .\src\labs\malware-range\verify.py ransomware --answers answers.json --key <hex>
+```
+
+**Not malware.** The simulator models behavior only. Its own `safety` block asserts
+no network, no host file access, no disk writes, no child processes; the sole cipher
+operation is a reversible XOR over synthetic strings it generates itself, with no
+file-targeting ability. Detonating a scenario only prints JSON. Self-check:
+`python -m unittest discover -s src\labs\malware-range\tests`.
 
 ## Requirements
 

@@ -1,0 +1,23 @@
+{
+  "team": "purple",
+  "number": "31",
+  "folder": "31-ddos-mitigation-validation",
+  "title": "Validate a DDoS mitigation without harming legitimate users",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple extension labs provide methodological practice, not equivalence.",
+  "certification_focus": "MITRE Purple topics: independently validate that a DDoS mitigation blocks volumetric and slowloris attackers while preserving a benign flash crowd, and document the precision/recall trade-off. Synthetic request log only.",
+  "objective": "Independently verify Blue 32's mitigation rule and prove it has full attacker recall with zero legitimate collateral.",
+  "artifact": "../../src/labs/malware-range/README.md",
+  "compose_profile": "purple-31",
+  "services": ["behavior-sim-ddos"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 120,
+  "prerequisites": "Complete Blue 32; reason about positive/negative test cases and the cost of false positives on real users.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

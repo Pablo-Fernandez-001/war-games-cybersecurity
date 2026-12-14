@@ -1,0 +1,23 @@
+{
+  "team": "blue",
+  "number": "30",
+  "folder": "30-ransomware-recovery",
+  "title": "Ransomware incident: detect, scope, and recover",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIH for defensive specializations and relevant Black Hat Training; Blue extension labs are supplementary practice, not complete preparation.",
+  "certification_focus": "GCFA/GCIH topics: reconstruct a ransomware kill chain from noisy telemetry, scope impact, and prove recovery by deriving the key from leaked key material. Synthetic, no real malware.",
+  "objective": "Reconstruct a synthetic ransomware incident, identify patient zero and encryption start, and recover the encrypted synthetic files by deriving the key from telemetry.",
+  "artifact": "../../src/labs/malware-range/README.md",
+  "compose_profile": "blue-30",
+  "services": ["behavior-sim-ransomware"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 180,
+  "prerequisites": "Complete Blue 14 and 19; read JSONL telemetry, reason about process trees and timestamp skew, and know basic hashing and XOR.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

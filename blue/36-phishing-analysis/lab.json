@@ -1,0 +1,23 @@
+{
+  "team": "blue",
+  "number": "36",
+  "folder": "36-phishing-analysis",
+  "title": "Phishing triage: spot the lures and the one legitimate email",
+  "certification_track": "GIAC GSE as a broad expert path; GCIH for incident handling and relevant Black Hat Training; Blue extension labs are supplementary practice, not complete preparation.",
+  "certification_focus": "GCIH topics: analyze emails for social-engineering indicators (lookalike domains, reply-to mismatch, urgency, credential/financial pretext, unexpected attachments), classify phishing vs legitimate, and avoid false positives. Synthetic, analysis-only.",
+  "objective": "Classify which synthetic emails are phishing and extract exactly the social-engineering indicators present, without flagging the legitimate message.",
+  "artifact": "../../src/labs/phishing/phishing.py",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T2",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
+  "estimated_minutes": 75,
+  "prerequisites": "Know email headers (From/Reply-To), URL/domain look-alikes, and common social-engineering pretexts.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

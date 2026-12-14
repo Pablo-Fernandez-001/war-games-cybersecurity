@@ -1,0 +1,23 @@
+{
+  "team": "purple",
+  "number": "32",
+  "folder": "32-web-remediation",
+  "title": "Web remediation: patch every finding and prove no regression",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and OffSec OSWE-style secure-coding validation; Purple extension labs provide methodological practice, not equivalence.",
+  "certification_focus": "OSWE/secure-coding topics: fix SQLi with parameterized queries, IDOR with object-level authorization, path traversal with normalization/allowlisting, and reflected input with output encoding; prove the exploits fail and legitimate use still works.",
+  "objective": "Patch the four vulnerabilities in vuln-web so every exploit fails while legitimate requests still succeed, validated against the hardened reference.",
+  "artifact": "../../src/labs/vuln-web/README.md",
+  "compose_profile": "purple-32",
+  "services": ["vuln-web-practice", "vuln-web-reference"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 180,
+  "prerequisites": "Complete Red 32; know parameterized queries, authorization checks, path normalization/allowlisting, and output encoding.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "team": "blue",
+  "number": "35",
+  "folder": "35-web-attack-detection",
+  "title": "Detect the web attacks in the access log (close the triangle)",
+  "certification_track": "GIAC GSE as a broad expert path; GCIA/GCIH for defensive specializations and relevant Black Hat Training; Blue extension labs are supplementary practice, not complete preparation.",
+  "certification_focus": "GCIA topics: write SIEM-style detection rules that catch the Red 32 web attacks (SQLi, path traversal, reflected XSS) in a synthetic access log, normalizing URL encoding and avoiding false positives on benign near-misses.",
+  "objective": "Write detection rules that flag every web attack in the synthetic access log with zero false positives on benign look-alikes.",
+  "artifact": "../../src/labs/web-detect/web_log.py",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T2",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
+  "estimated_minutes": 90,
+  "prerequisites": "Complete Red 32 and Purple 32; understand URL encoding and how to turn an exploit signature into a detection rule.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "team": "purple",
+  "number": "33",
+  "folder": "33-eradication-validation",
+  "title": "Validate eradication: prove the host is clean and re-compromise is blocked",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple extension labs provide methodological practice, not equivalence.",
+  "certification_focus": "MITRE Purple topics: independently validate that incident remediation removed every foothold on a botnet-compromised host, re-enabled defenses, and caused no collateral damage, and that a partial plan is correctly rejected.",
+  "objective": "Verify a remediation plan fully cleans a botnet-compromised host with no collateral, and demonstrate that an incomplete plan fails validation.",
+  "artifact": "../../src/labs/compromised-host/README.md",
+  "compose_profile": "purple-33",
+  "services": ["behavior-sim-host-botnet"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 150,
+  "prerequisites": "Complete Blue 34 and Red 33; design positive/negative validation cases and reason about complete vs. partial eradication.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

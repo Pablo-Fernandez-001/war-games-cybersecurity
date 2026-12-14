@@ -1,0 +1,23 @@
+{
+  "team": "red",
+  "number": "36",
+  "folder": "36-dmz-breach",
+  "title": "Breach the DMZ: reach the private API through the gateway",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red extension labs are supplementary, not complete preparation.",
+  "certification_focus": "CCRTS/OSEP topics: map a segmented DMZ, reach an unpublished private API only through its gateway, exploit the cross-owner authorization flaw, and scope the blast radius. Loopback-only synthetic range.",
+  "objective": "Through the DMZ gateway, demonstrate the cross-owner authorization breach against the private API and document the breach path and blast radius.",
+  "artifact": "../../src/labs/dmz-range/README.md",
+  "compose_profile": "red-25",
+  "services": ["dmz-gateway-practice", "dmz-api-practice"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T2",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
+  "estimated_minutes": 150,
+  "prerequisites": "Complete Red 25 and 32; understand Docker internal networks, a loopback-only gateway, and object-level authorization.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

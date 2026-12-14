@@ -1,0 +1,23 @@
+{
+  "team": "blue",
+  "number": "32",
+  "folder": "32-ddos-defense",
+  "title": "DDoS: separate attack from flash crowd and defend",
+  "certification_track": "GIAC GSE as a broad expert path; GCIA/GCIH for defensive specializations and relevant Black Hat Training; Blue extension labs are supplementary practice, not complete preparation.",
+  "certification_focus": "GCIA/GCIH topics: distinguish volumetric and low-and-slow (slowloris) DDoS from a benign flash crowd, then design a per-IP rate-limit and slow-request timeout that blocks only the attack. Synthetic request log, no traffic generated.",
+  "objective": "From a synthetic request log, classify volumetric and slowloris attackers versus a benign flash crowd, and write a mitigation rule that blocks only the attackers.",
+  "artifact": "../../src/labs/malware-range/README.md",
+  "compose_profile": "blue-32",
+  "services": ["behavior-sim-ddos"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 150,
+  "prerequisites": "Complete Blue 30 and 31; reason about per-IP vs global rate, request completeness, and the cost of blocking legitimate users.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

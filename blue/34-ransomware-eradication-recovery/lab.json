@@ -1,0 +1,23 @@
+{
+  "team": "blue",
+  "number": "34",
+  "folder": "34-ransomware-eradication-recovery",
+  "title": "Ransomware-locked host: eradicate, decrypt, and recover",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIH for defensive and forensic specializations and relevant Black Hat Training; Blue extension labs are supplementary practice, not complete preparation.",
+  "certification_focus": "GCFA/GCIH topics: full incident response on an already-compromised host — eradicate persistence/process/C2, restore tampered configuration, re-enable defenses, and recover data by decrypting locked synthetic files. No real malware.",
+  "objective": "Bring a ransomware-compromised synthetic host back to a clean, trusted state and decrypt the locked files, without destroying anything legitimate.",
+  "artifact": "../../src/labs/compromised-host/README.md",
+  "compose_profile": "blue-34",
+  "services": ["behavior-sim-host-ransomware"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 210,
+  "prerequisites": "Complete Blue 30 and 33; know eradication vs. containment, host-integrity restoration, and basic key recovery/decryption.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

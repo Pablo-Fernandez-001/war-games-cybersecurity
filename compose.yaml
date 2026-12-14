@@ -288,6 +288,200 @@ services:
     cpus: 0.25
     restart: "no"
 
+  behavior-sim-red-emulation:
+    build:
+      context: ./src/labs/malware-range
+    profiles:
+      - red-30
+    command: ["--scenario", "ransomware"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-ransomware:
+    build:
+      context: ./src/labs/malware-range
+    profiles:
+      - blue-30
+    command: ["--scenario", "ransomware"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-worm:
+    build:
+      context: ./src/labs/malware-range
+    profiles:
+      - blue-31
+    command: ["--scenario", "worm"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-beacon:
+    build:
+      context: ./src/labs/malware-range
+    profiles:
+      - purple-30
+    command: ["--scenario", "beacon"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-ddos:
+    build:
+      context: ./src/labs/malware-range
+    profiles:
+      - blue-32
+      - purple-31
+    command: ["--scenario", "ddos"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-apt:
+    build:
+      context: ./src/labs/malware-range
+    profiles:
+      - red-31
+      - blue-33
+    command: ["--scenario", "apt"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  vuln-web-practice:
+    build:
+      context: ./src/labs/vuln-web
+    profiles:
+      - red-32
+      - purple-32
+    command: ["--host", "0.0.0.0", "--port", "8000", "--mode", "practice"]
+    ports:
+      - "127.0.0.1:8086:8000"
+    networks:
+      - range
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 128m
+    cpus: 0.50
+    restart: "no"
+
+  vuln-web-reference:
+    build:
+      context: ./src/labs/vuln-web
+    profiles:
+      - purple-32
+    command: ["--host", "0.0.0.0", "--port", "8000", "--mode", "secure"]
+    ports:
+      - "127.0.0.1:8087:8000"
+    networks:
+      - range
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 128m
+    cpus: 0.50
+    restart: "no"
+
+  behavior-sim-host-ransomware:
+    build:
+      context: ./src/labs/compromised-host
+    profiles:
+      - blue-34
+    command: ["--scenario", "ransomware", "--show"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-host-trojan:
+    build:
+      context: ./src/labs/compromised-host
+    profiles:
+      - red-33
+    command: ["--scenario", "trojan", "--show"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
+  behavior-sim-host-botnet:
+    build:
+      context: ./src/labs/compromised-host
+    profiles:
+      - purple-33
+    command: ["--scenario", "botnet", "--show"]
+    network_mode: "none"
+    user: "10001:10001"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 32
+    mem_limit: 96m
+    cpus: 0.25
+    restart: "no"
+
 networks:
   range:
     internal: true

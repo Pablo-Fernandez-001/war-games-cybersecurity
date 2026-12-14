@@ -1,0 +1,23 @@
+{
+  "team": "red",
+  "number": "35",
+  "folder": "35-cicada-puzzle",
+  "title": "Cicada-style puzzle: peel the three veils",
+  "certification_track": "CTF and lateral-thinking practice inspired by public puzzle formats; not tied to a specific certification and not a reproduction of any real puzzle.",
+  "certification_focus": "Transferable skills: recognize encoding layers (base64, ROT13), reason from a riddle to a cipher key, and chain decodes to a flag. An original CTF-style exercise, not exam equivalence.",
+  "objective": "Decode the layered puzzle (base64, then ROT13, then XOR with an inferred key) to recover the flag.",
+  "artifact": "../../src/labs/puzzle/puzzle.py",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T1",
+  "professional_depth_label": "Work sample: bounded analysis; full operation is not demonstrated",
+  "estimated_minutes": 60,
+  "prerequisites": "Know base64, ROT13/Caesar, and XOR; be comfortable chaining decodes in Python or CyberChef-style steps.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

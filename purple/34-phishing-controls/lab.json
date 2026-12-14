@@ -1,0 +1,23 @@
+{
+  "team": "purple",
+  "number": "34",
+  "folder": "34-phishing-controls",
+  "title": "Phishing controls: design the program that stops the lures",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and security-program design; Purple extension labs provide methodological practice, not equivalence.",
+  "certification_focus": "MITRE Purple / program topics: map each phishing indicator class to a preventive or detective control (email authentication, link/attachment handling, phishing-resistant MFA, reporting, training) and validate the coverage.",
+  "objective": "Propose a control program that covers every social-engineering indicator class from Blue 36, validated for completeness.",
+  "artifact": "../../src/labs/phishing/phishing.py",
+  "compose_profile": "",
+  "services": [],
+  "mode": "offline",
+  "difficulty": "D3",
+  "difficulty_label": "Practical: multiple independent steps and problem-solving",
+  "professional_depth": "T2",
+  "professional_depth_label": "Local operational practice: executable task with reproducible result and verification",
+  "estimated_minutes": 90,
+  "prerequisites": "Complete Blue 36; know DMARC/SPF/DKIM, link rewriting/URL sandboxing, attachment detonation, phishing-resistant MFA, and reporting/training programs.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

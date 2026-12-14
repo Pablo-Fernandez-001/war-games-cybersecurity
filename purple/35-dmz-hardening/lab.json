@@ -1,0 +1,23 @@
+{
+  "team": "purple",
+  "number": "35",
+  "folder": "35-dmz-hardening",
+  "title": "Harden the DMZ: prove segmentation plus authorization closes the breach",
+  "certification_track": "MITRE ATT&CK Defender Purple Teaming Methodology and Red/Blue cross-validation; Purple extension labs provide methodological practice, not equivalence.",
+  "certification_focus": "MITRE Purple topics: validate that the hardened DMZ reference enforces object-level authorization (cross-owner denied) while preserving owner access and keeping the backend unpublished, with a reproducible acceptance test.",
+  "objective": "Validate that the hardened DMZ reference closes the Red 36 breach: cross-owner access denied, owner access preserved, backend unpublished.",
+  "artifact": "../../src/labs/dmz-range/README.md",
+  "compose_profile": "purple-25",
+  "services": ["dmz-gateway-practice", "dmz-api-practice", "dmz-gateway-reference", "dmz-api-reference"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 150,
+  "prerequisites": "Complete Red 36 and Purple 25; reason about segmentation vs. authorization and write positive/negative acceptance tests.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

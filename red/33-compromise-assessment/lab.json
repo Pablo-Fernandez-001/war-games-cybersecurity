@@ -1,0 +1,23 @@
+{
+  "team": "red",
+  "number": "33",
+  "folder": "33-compromise-assessment",
+  "title": "Compromise assessment: map the foothold and decrypt the C2 config",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red extension labs are supplementary, not complete preparation.",
+  "certification_focus": "CCRTS/OSEP topics: assess a compromised host from the attacker's perspective — enumerate every foothold that still grants control, deobfuscate the malware's encrypted C2 config, and hand a precise eradication list. No malware is written or run.",
+  "objective": "Enumerate exactly the attacker's footholds on a trojaned host (no false accusations) and decrypt its C2 configuration to reveal the infrastructure.",
+  "artifact": "../../src/labs/compromised-host/README.md",
+  "compose_profile": "red-33",
+  "services": ["behavior-sim-host-trojan"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 180,
+  "prerequisites": "Complete Red 32 and Blue 34; reason about persistence/process/C2 artifacts and decode a base64+XOR obfuscated config.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

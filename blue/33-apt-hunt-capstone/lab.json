@@ -1,0 +1,23 @@
+{
+  "team": "blue",
+  "number": "33",
+  "folder": "33-apt-hunt-capstone",
+  "title": "APT hunt capstone: reconstruct a long-dwell intrusion",
+  "certification_track": "GIAC GSE as a broad expert path; GCFA/GCIH/GREM for defensive and forensic specializations and relevant Black Hat Training; Blue extension labs are supplementary practice, not complete preparation.",
+  "certification_focus": "GCFA/GCIH topics: hunt a long-dwell intrusion across EDR, auth, netflow, and DNS; reconstruct the kill chain through exfiltration, measure dwell time, and separate the attack from heavy benign noise. Synthetic multi-source telemetry.",
+  "objective": "Reconstruct the full APT kill chain from noisy multi-source telemetry: initial access, persistence, exfiltration destination, and dwell time.",
+  "artifact": "../../src/labs/malware-range/README.md",
+  "compose_profile": "blue-33",
+  "services": ["behavior-sim-apt"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 240,
+  "prerequisites": "Complete Blue 30, 31, 32 and Red 31; correlate multi-source telemetry over weeks, separate attack from benign noise, and compute dwell time.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

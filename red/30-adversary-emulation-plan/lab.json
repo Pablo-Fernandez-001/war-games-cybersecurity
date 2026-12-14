@@ -1,0 +1,23 @@
+{
+  "team": "red",
+  "number": "30",
+  "folder": "30-adversary-emulation-plan",
+  "title": "Adversary emulation: scope a three-stage campaign",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red extension labs are supplementary, not complete preparation.",
+  "certification_focus": "CCRTS/OSEP topics: scope a safe adversary-emulation plan across ransomware, worm, and C2 behaviors, map techniques to ATT&CK, and define the detections Blue/Purple must satisfy. No payloads are written or run.",
+  "objective": "Produce a scoped emulation plan for the synthetic ransomware, worm, and beacon scenarios and specify the detections that Blue 30/31 and Purple 30 will validate.",
+  "artifact": "../../src/labs/malware-range/README.md",
+  "compose_profile": "red-30",
+  "services": ["behavior-sim-red-emulation"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 180,
+  "prerequisites": "Complete Red 18 and 19; write a scoped test plan and map observable behavior to ATT&CK tactics without writing or running payloads.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}

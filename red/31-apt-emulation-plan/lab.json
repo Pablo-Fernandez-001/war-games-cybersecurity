@@ -1,0 +1,23 @@
+{
+  "team": "red",
+  "number": "31",
+  "folder": "31-apt-emulation-plan",
+  "title": "APT emulation: plan a long-dwell intrusion",
+  "certification_track": "CREST CCRTS, OffSec OSEP/PEN-300, and relevant Black Hat Training with an optional exam where offered; Red extension labs are supplementary, not complete preparation.",
+  "certification_focus": "CCRTS/OSEP topics: plan a scoped, long-dwell adversary emulation (initial access, persistence, discovery, lateral movement, collection, exfiltration), map each stage to ATT&CK, and define the detections Blue must satisfy. No payloads written or run.",
+  "objective": "Produce a scoped emulation plan for the synthetic APT scenario and specify the detections Blue 33 will validate across the kill chain.",
+  "artifact": "../../src/labs/malware-range/README.md",
+  "compose_profile": "red-31",
+  "services": ["behavior-sim-apt"],
+  "mode": "container",
+  "difficulty": "D4",
+  "difficulty_label": "Advanced: multiple components, ambiguous evidence, and consequential decisions",
+  "professional_depth": "T3",
+  "professional_depth_label": "Integrated: evidence across systems/roles, handoff, remediation, and independent retest",
+  "estimated_minutes": 180,
+  "prerequisites": "Complete Red 30; map multi-stage behavior to ATT&CK tactics and reason about dwell time and living-off-the-land technique without writing payloads.",
+  "expert_extension": {
+    "rating": "D4/T3",
+    "status": "Provisional optional stretch; not a certification equivalence"
+  }
+}
